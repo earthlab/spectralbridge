@@ -112,7 +112,7 @@ jobs:
         run: sha256sum dist/* > SHA256SUMS
 
       - name: Upload exact release candidate and smoke runner
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: release-candidate
           if-no-files-found: error
