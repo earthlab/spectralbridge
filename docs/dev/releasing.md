@@ -40,6 +40,36 @@ Validate the candidate identity locally:
 python scripts/check_release_metadata.py --tag v2.3.0rc1
 ```
 
+## Dependency security maintenance
+
+`.github/dependabot.yml` checks the uv lockfile and GitHub Actions weekly.
+Security updates have separate groups from routine minor/patch updates; major
+version updates remain separate for review. Repository settings must also enable
+Dependabot security updates for automatic security pull requests. Alerts close
+only after GitHub scans the fixed default branch.
+
+For a targeted local fix, use `uv lock --upgrade-package PACKAGE`, review the
+lockfile diff, and run `uv lock --check`. Export all extras for an advisory check:
+
+```bash
+uv export --all-extras --frozen --no-emit-project --format requirements-txt -o /tmp/spectralbridge-requirements.txt
+uvx pip-audit -r /tmp/spectralbridge-requirements.txt --no-deps --disable-pip
+```
+
+The export retains Python/platform markers, so this audit checks dependencies
+applicable to the current interpreter and platform. Review other locked variants
+before claiming the entire cross-platform lock is clear. Validate updated packages
+in the supported Python matrix before release; a lockfile audit alone does not
+establish pipeline compatibility.
+
+The 2026-11-30 audit covers every locked registry variant. Python 3.10 still
+selects vulnerable `filelock`, `Pillow`, `soupsieve`, and `tornado` versions because
+patched releases require newer Python. Python 3.11 before 3.11.5 also retains
+vulnerable `soupsieve`. Full remediation requires upstream backports or an
+explicit supported-Python policy change; this refresh does not change that policy.
+The dated audit is recorded in
+[`provenance/dependency-security/2026-11-30.json`](https://github.com/earthlab/spectralbridge/blob/main/provenance/dependency-security/2026-11-30.json).
+
 ## One-time PyPI and GitHub configuration
 
 The repository workflow uses PyPI trusted publishing; it does not use a stored

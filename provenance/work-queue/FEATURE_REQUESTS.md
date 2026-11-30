@@ -20,6 +20,17 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Dependency security alerts (2026-11-30)
+
+- Status: Available compatible fixes completed locally; Python-version blockers remain. Owner: Codex; Started/verified: 2026-11-30; user-directed. Changes are uncommitted and unpushed.
+- Scope/outcome: Updated 20 existing locked packages, including aiohttp 3.14.3→3.14.5 and required yarl, affected notebook/network/image/file-locking dependencies, aligned OpenTelemetry packages and virtualenv discovery. Lock regeneration also includes already-declared analytics/quantile extras missing from the previous lock. Package declarations, supported Python baseline and scientific code are unchanged.
+- Maintenance: Added weekly uv/GitHub Actions Dependabot configuration with separate security and routine minor/patch groups. Major upgrades remain separately reviewable. CI path filters now include uv.lock. Added security regression checks across Linux/macOS/Windows branches for Python3.11.5/3.12 and documented audit/maintenance procedures.
+- Audit evidence: Queried PyPI advisory metadata for all275locked registry variants (257package names), excluding withdrawn advisories; dated lock hash/results in provenance/dependency-security/2026-11-30.json. The first current-platform pip-audit after aiohttp remediation found106advisory entries across13packages; these are advisory records, not necessarily unique CVEs or GitHub alert counts. Final all-variant audit retains vulnerable filelock4.1.0, Pillow12.3.0, soupsieve2.10 and tornado6.5.10 only on older Python branches. Fixed releases require Python>=3.11, or >=3.11.5 for soupsieve4.x.
+- Verification: Targeted public API, installed-artifact, release, dependency, drone, polygon and QA tests pass under Python3.12 using the patched packages in a temporary overlay. Final security regression checks pass separately. uv lock --check --offline, release metadata v2.3.0rc1, Ruff, docs links, Dependabot YAML parsing and regenerated transparency checks pass. Existing deprecation/NaN fixture warnings remain. Prompt's trailing space is retained verbatim intentionally. Existing OneDrive venv metadata timed out during installation; patched packages and their dependencies were installed in /tmp instead and import versions verified.
+- Remaining/blockers: Full Python3.10/3.11/3.12 and platform CI matrix has not run; no authenticated GitHub alert inventory or remote settings changes were available. Python3.10 retains four vulnerable packages, and Python3.11<3.11.5 retains soupsieve. No assertion that all Dependabot alerts are resolved. Repository security-update settings must be enabled for automatic security PRs.
+- Next recommended task: Review/commit/push this change, confirm CI and GitHub rescanning/security-update settings, then decide explicitly whether to raise the supported Python minimum or wait for compatible upstream backports. Do not suppress the remaining alerts or silently remove Python3.10 support.
+
+
 ### CyVerse full-drone readiness and VM notebook (2026-11-20)
 
 - Status: Initial readiness audit completed; executable integration subsequently completed below. Field activation still requires reviewed inputs and a VM pilot. Owner: Codex; Started/verified: 2026-11-20; user-directed.
