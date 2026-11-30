@@ -76,7 +76,7 @@ jobs:
           PY
           SPECTRALBRIDGE_DOCS_SITE=http://127.0.0.1:8000 pytest -q tests/test_docs_playwright.py
       - name: Upload verified website (no deployment)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: verified-documentation-site
           path: site

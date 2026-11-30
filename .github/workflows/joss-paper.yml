@@ -38,7 +38,7 @@ jobs:
       - name: Build with the official Open Journals renderer
         run: bash scripts/build_publication.sh paper
       - name: Upload paper preview and source checks
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: joss-paper-preview
           path: |
