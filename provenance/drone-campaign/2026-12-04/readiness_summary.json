@@ -23,5 +23,10 @@
   "campaign_attempted": true,
   "completed_flights": 38,
   "failed_flights": 5,
-  "local_execution_summary": "local_execution_summary.json"
+  "local_execution_summary": "local_execution_summary.json",
+  "successful_subset_status": "complete_and_delivered",
+  "successful_subset_flights": 38,
+  "successful_subset_excluded": 5,
+  "successful_subset_result": "successful_subset_result.json",
+  "successful_subset_delivery": "successful_subset_delivery.json"
 }

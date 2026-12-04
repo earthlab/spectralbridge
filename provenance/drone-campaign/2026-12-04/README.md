@@ -1,6 +1,6 @@
 # Drone campaign readiness — 2026-12-04
 
-Current status: all43 attempted locally,38 complete and five failed. The [failure investigation](failure-investigation/README.md) identifies two source-camera mismatches and three model-conditioning rejections. Full bulk/library closeout and delivery remain withheld; prepared contracts alone do not establish correct source association.
+Current status: all43 attempted locally,38 complete and five failed. The [failure investigation](failure-investigation/README.md) identifies two source-camera mismatches and three model-conditioning rejections. The original full-manifest run remains incomplete; prepared contracts alone do not establish correct source association. The user-selected [successful 38-flight subset](SUCCESSFUL_SUBSET.md) has now completed bulk/library assembly and verified Data Store delivery.
 
 All 43 manifest flights have prepared source-bound contracts. Each retains its own original raster CRS/grid, H5 wavelengths, camera metadata, terrain and byte hashes. Processing uses the common configured NIWO-derived five-band OLI brightness adjustment; NIWO metadata is not copied to other flights.
 
@@ -18,6 +18,6 @@ The local prepared snapshot is `/private/tmp/spectralbridge-drone-campaign-20261
 
 ## Completion and limitations
 
-A subsequent local run attempted all 43 flights: **38 completed and five failed scientific/source checks**. Full bulk/library assembly and real uploads remain withheld. See [local run details](LOCAL_RUN.md). The prepared workflow delivers individual products, bulk results, both intentional native/OLI spectral libraries and exact input metadata. It verifies uploaded objects and writes the completion receipt last. It never uploads raw staging as processed products.
+A subsequent local run attempted all 43 flights: **38 completed and five failed scientific/source checks**. The user subsequently selected the 38 successful flights; their bulk/library assembly and verified Data Store delivery are complete in a separate cohort. See [local run details](LOCAL_RUN.md). The prepared workflow delivers individual products, bulk results, both intentional native/OLI spectral libraries and exact input metadata. It verifies uploaded objects and writes the completion receipt last. It never uploads raw staging as processed products.
 
 The declared Metashape decoding, nearest-camera geometry, zero added height offset and dark-pixel proxy mask remain explicit operational assumptions. Mosaic contributors, vertical-datum accuracy and independent cross-site calibration accuracy remain unverified. Numerical application checks do not establish empirical calibration accuracy. Native QA display limitations remain tracked in the work queue.

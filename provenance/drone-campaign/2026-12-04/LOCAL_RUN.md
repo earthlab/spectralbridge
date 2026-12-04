@@ -30,8 +30,8 @@ The initial attempt exposed strict final-output reconciliation rejecting documen
 
 ## Investigation follow-up
 
-The [five-flight investigation](failure-investigation/README.md) traces two failures to source camera associations and reproduces the other three conditioning rejections. A CRS-only repair is not sufficient for Kremmling10 because the camera/sensor export remains mismatched. The user requested investigation; no partial cohort has been selected.
+The [five-flight investigation](failure-investigation/README.md) traces two failures to source camera associations and reproduces the other three conditioning rejections. A CRS-only repair is not sufficient for Kremmling10 because the camera/sensor export remains mismatched. The user requested investigation; the user subsequently selected the successful 38-flight cohort.
 
 ## Resume
 
-`run_local_campaign.py --work /private/tmp/spectralbridge-drone-campaign-20261204/execution` reuses valid source/processing checkpoints. Resolve the actual camera/source associations and supported BRDF strategy before promoting a full campaign. Any source/scientific changes require rebound contracts and a current pilot. A user decision is pending on retaining the full-population gate or explicitly assembling/delivering the successful 38-flight subset with truthful partial-cohort provenance. Do not silently drop the five failures.
+`run_local_campaign.py --work /private/tmp/spectralbridge-drone-campaign-20261204/execution` reuses valid source/processing checkpoints. Resolve the actual camera/source associations and supported BRDF strategy before promoting a full campaign. Any source/scientific changes require rebound contracts and a current pilot. The user explicitly selected the successful 38-flight subset on 2026-12-04. Its bulk/library assembly and verified delivery are complete; see [successful cohort](SUCCESSFUL_SUBSET.md). The original 43-flight attempt remains preserved and incomplete.

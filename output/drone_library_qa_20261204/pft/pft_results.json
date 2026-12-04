@@ -1,0 +1,175 @@
+{
+  "source_cohort": "7e506408727faa7ce0fb7a4e690c607b2102b85d7c9a096657e98e981f5e4d2c",
+  "results": {
+    "native": {
+      "source": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/bulk_products/spectral_library/drone_native_polygon_spectral_library.parquet",
+      "source_sha256": "7083cba4849801ca480134bc6884ef6afde2858bcaf015a2820a53f89533ee83",
+      "pixel_rows": 320663,
+      "polygons": 2739,
+      "flights": 35,
+      "bands": 10,
+      "tested_pairs": 20,
+      "npc_holm_significant": 20,
+      "support": [
+        {
+          "year": 2023,
+          "cover_category": "Deciduous",
+          "polygons": 45,
+          "flights": 8,
+          "pixels": 51857
+        },
+        {
+          "year": 2023,
+          "cover_category": "Evergreen",
+          "polygons": 318,
+          "flights": 12,
+          "pixels": 71269
+        },
+        {
+          "year": 2023,
+          "cover_category": "Herbaceous",
+          "polygons": 263,
+          "flights": 13,
+          "pixels": 60310
+        },
+        {
+          "year": 2023,
+          "cover_category": "Non-vegetated & dead",
+          "polygons": 164,
+          "flights": 12,
+          "pixels": 12842
+        },
+        {
+          "year": 2023,
+          "cover_category": "Woody shrub",
+          "polygons": 275,
+          "flights": 11,
+          "pixels": 36804
+        },
+        {
+          "year": 2024,
+          "cover_category": "Deciduous",
+          "polygons": 64,
+          "flights": 5,
+          "pixels": 17386
+        },
+        {
+          "year": 2024,
+          "cover_category": "Evergreen",
+          "polygons": 560,
+          "flights": 21,
+          "pixels": 39157
+        },
+        {
+          "year": 2024,
+          "cover_category": "Herbaceous",
+          "polygons": 329,
+          "flights": 16,
+          "pixels": 10828
+        },
+        {
+          "year": 2024,
+          "cover_category": "Non-vegetated & dead",
+          "polygons": 254,
+          "flights": 17,
+          "pixels": 6113
+        },
+        {
+          "year": 2024,
+          "cover_category": "Woody shrub",
+          "polygons": 467,
+          "flights": 21,
+          "pixels": 14097
+        }
+      ]
+    },
+    "oli": {
+      "source": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/bulk_products/spectral_library/drone_oli_polygon_spectral_library.parquet",
+      "source_sha256": "a3a59252764983fad567bd9b0af75aa7d6ddab731c3b2e23a68d71ec94a3ca40",
+      "pixel_rows": 320663,
+      "polygons": 2739,
+      "flights": 35,
+      "bands": 5,
+      "tested_pairs": 20,
+      "npc_holm_significant": 20,
+      "support": [
+        {
+          "year": 2023,
+          "cover_category": "Deciduous",
+          "polygons": 45,
+          "flights": 8,
+          "pixels": 51857
+        },
+        {
+          "year": 2023,
+          "cover_category": "Evergreen",
+          "polygons": 318,
+          "flights": 12,
+          "pixels": 71269
+        },
+        {
+          "year": 2023,
+          "cover_category": "Herbaceous",
+          "polygons": 263,
+          "flights": 13,
+          "pixels": 60310
+        },
+        {
+          "year": 2023,
+          "cover_category": "Non-vegetated & dead",
+          "polygons": 164,
+          "flights": 12,
+          "pixels": 12842
+        },
+        {
+          "year": 2023,
+          "cover_category": "Woody shrub",
+          "polygons": 275,
+          "flights": 11,
+          "pixels": 36804
+        },
+        {
+          "year": 2024,
+          "cover_category": "Deciduous",
+          "polygons": 64,
+          "flights": 5,
+          "pixels": 17386
+        },
+        {
+          "year": 2024,
+          "cover_category": "Evergreen",
+          "polygons": 560,
+          "flights": 21,
+          "pixels": 39157
+        },
+        {
+          "year": 2024,
+          "cover_category": "Herbaceous",
+          "polygons": 329,
+          "flights": 16,
+          "pixels": 10828
+        },
+        {
+          "year": 2024,
+          "cover_category": "Non-vegetated & dead",
+          "polygons": 254,
+          "flights": 17,
+          "pixels": 6113
+        },
+        {
+          "year": 2024,
+          "cover_category": "Woody shrub",
+          "polygons": 467,
+          "flights": 21,
+          "pixels": 14097
+        }
+      ]
+    }
+  },
+  "permutations": 9999,
+  "seed": 20261204,
+  "primary": "native; year-specific contrasts, flight-blocked whole-polygon label NPC; Holm across eligible contrasts",
+  "secondary": "OLI translation sensitivity in its own family; not independent observations",
+  "labels": "cover_category verbatim; Non-vegetated & dead is a cover comparator, not a biological PFT",
+  "limitations": "Conditional observational contrasts; polygon spatial dependence and species/region/composition confounding remain. PFT differences do not measure classification accuracy or universal functional mechanisms."
+}

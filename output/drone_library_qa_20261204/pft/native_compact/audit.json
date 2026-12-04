@@ -1,0 +1,49 @@
+{
+  "source": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/bulk_products/spectral_library/drone_native_polygon_spectral_library.parquet",
+  "source_size_bytes": 16084634,
+  "source_mtime_ns": 1796409968611116436,
+  "rows": 320663,
+  "labelled_rows": 320663,
+  "union_bands": 10,
+  "native_grids": 1,
+  "flight_sources": 35,
+  "merged_finite_fraction": 1.0,
+  "finite_bands_per_pixel_min_max": [
+    10,
+    10
+  ],
+  "plant_flight_observations": 2739,
+  "independent_labelled_plants": 2739,
+  "plants_retained": 2739,
+  "plants_lost": 0,
+  "harmonized_finite_fraction_including_excluded": 1.0,
+  "harmonized_finite_fraction_supported": 1.0,
+  "excluded_nm": [
+    [
+      1340,
+      1450
+    ],
+    [
+      1790,
+      2000
+    ]
+  ],
+  "grid_step_nm": null,
+  "max_gap_nm": 8,
+  "target_range_nm": [
+    444.0,
+    862.0
+  ],
+  "min_plants_per_species": 1,
+  "main_species": 2,
+  "spectral_stage": "raw",
+  "units": "Spectral value (native stored units; no scaling)",
+  "aggregation": "pixel median within plant/flight/source/polygon, then equal-observation median per GlobalID",
+  "validation": {
+    "conflicting_species": 0,
+    "ambiguous_native_grids": 0,
+    "blank_retained_plants": 0,
+    "pixel_weighting": false,
+    "gap_interpolation": false
+  }
+}

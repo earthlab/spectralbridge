@@ -1,6 +1,6 @@
 # Successful drone cohort bulk run — 2026-12-04
 
-Bulk analysis and both intentional half-diameter crown spectral libraries are complete for the user-selected **38 successful flights from the original 43-flight attempt**. The five failed flights are excluded explicitly; the original incomplete run and its source products remain unchanged. Remote delivery is in progress and is not yet certified complete.
+Bulk analysis and both intentional half-diameter crown spectral libraries are complete for the user-selected **38 successful flights from the original 43-flight attempt**. The five failed flights are excluded explicitly; the original incomplete run and its source products remain unchanged. **Data Store delivery is complete and verified.** All 2,073 product/metadata objects passed full remote SHA256 readback; the completion receipt was uploaded and independently read back last.
 
 ## Results
 
@@ -44,7 +44,7 @@ Destination:
 
 `i:/iplant/home/shared/earthlab/macrosystems/field-data/output/spectralbridge_processed/drone_2023_2024_successful38_of43_campaign_294e99eebca23e98`
 
-Planned payload: 2,069 objects / 17,363,479,318 bytes, plus generated transfer manifests and the completion receipt. Every object is checksum-uploaded and read back for local SHA256 comparison. Completion is certified only when `completion/campaign_complete.json` is uploaded and independently read back. Until then, presence of files at the destination does not mean verified delivery is complete.
+Planned payload: 2,069 objects / 17,363,479,318 bytes, plus generated transfer manifests and the completion receipt. Every object is checksum-uploaded and read back for local SHA256 comparison. Completion is certified only when `completion/campaign_complete.json` is uploaded and independently read back. This delivery passed those checks. The final certificate is saved in `successful_subset_delivery.json`; `successful_subset_remote_receipt.json` preserves the full verified object list.
 
 ## Reproduce or resume
 
@@ -56,4 +56,8 @@ MPLCONFIGDIR=/private/tmp/spectralbridge-mpl-cache .venv/bin/python provenance/d
 
 For an interrupted delivery, use `--upload-only --client /tmp/spectralbridge-gocmd-20261130/gocmd` with the same command; do not rerun analysis while delivery is active. The delivery helper reuses identical remote files and requires full readback before publishing completion.
 
-Eleven focused subset/post-translation tests pass, including real producer→selected cohort→bulk/library and byte-identical delivery preparation. Independent actual-output checks confirm 38 accepted / 5 excluded, 35 library-source flights, 320,663 rows per library and all 15 candidate affine relations. Ruff and documentation links pass. See `successful_subset_result.json`, `successful_subset_verification.json` and the delivery-progress record; the final receipt will be saved as `successful_subset_delivery.json` after completion.
+Eleven focused subset/post-translation tests pass, including real producer→selected cohort→bulk/library and byte-identical delivery preparation. Independent actual-output checks confirm 38 accepted / 5 excluded, 35 library-source flights, 320,663 rows per library and all 15 candidate affine relations. Ruff and documentation links pass. See `successful_subset_result.json`, `successful_subset_verification.json` and the final delivery and remote-receipt records.
+
+Completion receipt:
+
+`i:/iplant/home/shared/earthlab/macrosystems/field-data/output/spectralbridge_processed/drone_2023_2024_successful38_of43_campaign_294e99eebca23e98/completion/campaign_complete.json`

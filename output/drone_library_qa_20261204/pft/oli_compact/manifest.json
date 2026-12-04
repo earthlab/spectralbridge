@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "source_sha256": "a3a59252764983fad567bd9b0af75aa7d6ddab731c3b2e23a68d71ec94a3ca40",
+    "options": {
+      "species_field": "cover_category",
+      "spectral_stage": "micasense",
+      "grid_step_nm": null,
+      "make_figures": false,
+      "min_plants_per_species": 1
+    },
+    "implementation_sha256": "aa4b98b8c6919eac4bb9b99ec09bfcf5a3ad9097adc81d6fcc595f504ccd9248"
+  },
+  "outputs": {
+    "audit.json": "4c2c13c6f4b7b1781f19cc5633aa14ce7e7ba3d19c37f74018242ecae6a8f86f",
+    "plant_harmonized_spectra.parquet": "c649996ff960f7181d97fd84ae0379ef2c6010b84702a2d192e608e3eff16e37",
+    "species_median_spectra.parquet": "8dfe19265950bed7679d4d794ec708c49a8aef82b7ec54ba80e54c4d0babc4ed",
+    "band_extremes.csv": "c3529257b84c43bd743d3af4b7f68313b20ecda81e6aaf727d2c9a93089ad07a",
+    "species_sample_sizes.csv": "31e82ee33966c9a02d7fbe8c77483777b7248de10969446d3385a416baec1517",
+    "flight_source_grids.csv": "19b2dd8759fabcef0ef0d487147fff482576693d4b5ace027e8d6cb0062760d8",
+    "plant_flight_spectra.parquet": "5cf8473d9ea63a65e764ee97a6bd91dd44589d1baf0fd1fd0c92d68e131d2b43",
+    "native_band_statistics.csv": "a881c8830d4ae4c38b7dcac6443b25db075c2e888cb6e6122c53dc14f4aa95ff",
+    "plant_flight_native_spectra.parquet": "eda45b45e14db10446acbf7bd8b5d40d8daf39b6e1e8fa003053ac075f515d16",
+    "species_flight_counts.csv": "97a0f82c74f6f64878c98386bede3679a7fd8268e7d2e0f365abcf36ac92bace",
+    "common_coverage.csv": "159eee731caab7aacc94a320035c133b64c4cbe6e45ead499d48d2a5322609d8"
+  }
+}

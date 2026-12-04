@@ -20,15 +20,21 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Drone PFT library report and complete flightline visual QA (2026-12-04)
+
+- Status: In progress; Owner: Codex; user-directed.
+- Plan: Use immutable selected38-flight native/OLI libraries and canonical researcher cover_category labels; summarize polygon-level PFT spectra, blocked between-category comparisons using established methods, support/composition and limits. Surface existing per-flight QA reports and build readable confirmatory imagery for all43 attempted flightlines (38 included plus five visibly excluded), with source/corrected views, own-grid alignment, source hashes and QA flags. Create separate report artifacts; do not mutate or republish the verified cohort.
+
+
 ### User-selected successful-flight drone bulk cohort (2026-12-04)
 
-- Status: Bulk/library complete; verified delivery in progress. Owner: Codex; user explicitly excludes failed flights.
-- Plan: Preserve original43-flight incomplete run, validate exact38 completed /five failed cohort, run compact bulk and intentional native/OLI half-diameter libraries from immutable source products, record exclusions and subset identity, and checksum/readback-deliver successful individual and bulk products using existing upload helper. No scientific fallback or ordinary pixel cache.
+- Status: Complete; bulk/library and verified Data Store delivery finished. Owner: Codex; verified 2026-12-04; user explicitly excludes failed flights.
+- Plan: Preserve original 43-flight incomplete run, validate exact38 completed /five failed cohort, run compact bulk and intentional native/OLI half-diameter libraries from immutable source products, record exclusions and subset identity, and checksum/readback-deliver successful individual and bulk products using existing upload helper. No scientific fallback or ordinary pixel cache.
 - Exclusions: Ruby2023, BeartoothManual1, Kremmling10, Kremmling22 and MTST5. User selection supersedes the pending full-versus-partial cohort decision.
 - Actual run: Selected38_of43 signature7e506408727faa7c; compact bulk accepted38/rejected5 and analyzed74,801,459 raster observations. Native/OLI half-diameter libraries each320,663 rows from35 overlapping flights; three no-crown flights retained. All15 global candidate fits reproduce registry-plus-brightness coefficients within tolerance. Original43-flight run and source products preserved.
 - Verification: Eleven targeted subset/post-translation tests pass, including real producer→subset→bulk/library and durable byte-identical delivery copies. Ruff/docs links pass. Normal bulk remains compact; largest analysis Parquet has2,828 rows.
-- Delivery in progress: 2,069 planned payload files,17,363,479,318 bytes, plus transfer manifests. Destination spectralbridge_processed/drone_2023_2024_successful38_of43_campaign_294e99eebca23e98. Wait for full SHA256 readback and completion receipt; do not claim verified upload yet.
-- Resume: run_successful_subset.py --upload-only with the configured gocmd client; do not rerun scientific processing while delivery is active. Local delivery log /private/tmp/drone_successful_subset_delivery_20261204.log.
+- Verified delivery: 2,073 product/metadata objects passed full remote SHA256 readback; completion receipt uploaded and independently read back last. Destination spectralbridge_processed/drone_2023_2024_successful 38_of43_campaign_294e99eebca23e98. Exactly 38 delivered flight directories, both libraries and all bulk outputs verified; original 43-flight attempt and five exclusions preserved. Full evidence in SUCCESSFUL_SUBSET.md, successful_subset_delivery.json and successful_subset_remote_receipt.json.
+- Next: Review/use the delivered 38-flight dataset and compact reports. Any future inclusion of the five failures requires source-camera recovery/scientific review; not required for this completed cohort. Local delivery log /private/tmp/drone_successful_subset_delivery_20261204.log.
 
 
 ### Investigate five local drone failures (2026-12-04)
@@ -44,12 +50,12 @@ left incomplete so the next agent can resume immediately.
 
 ### Local full drone campaign execution and delivery (2026-12-04)
 
-- Status: All 43 attempted locally; 38 completed, five blocked/failed; user-selected successful subset bulk complete and delivery in progress. Owner: Codex; verified 2026-12-04.
+- Status: All 43 attempted locally; 38 completed, five blocked/failed; user-selected successful subset bulk/library and verified delivery complete. Owner: Codex; verified 2026-12-04.
 - Plan: Reuse authenticated staged sources and 43 source-specific contracts, enforce current pilot, run every flight sequentially, assemble native/OLI crown libraries and compact bulk outputs, then verified Data Store delivery. Preserve failures and source bytes; do not relax model/science gates.
 - Local work: /private/tmp/spectralbridge-drone-campaign-20261204/execution; 3.2 TiB free at start.
 - Fix/verification: Campaign explicitly opts into no-crown completion while public default remains strict; four targeted regressions and two real-producer integration cases pass. Updated real pilot passes. All 38 completed flights independently verified across every valid translated pixel and all native/OLI polygon rows; 320,663 rows per library distributed across individual products.
 - Failures: Ruby, Kremmling22 and MtSt5 have insufficiently conditioned BRDF angular designs. BeartoothManual1 and Kremmling10 declared cameras are approximately26km/2127km from imagery; no pixels satisfy the85° geometry bound. No scientific thresholds, masks or source coordinates relaxed.
-- Delivery status: Full compact bulk and merged libraries NOT run; no real upload or completion receipt. Full population gate retained. Evidence: provenance/drone-campaign/2026-12-04/LOCAL_RUN.md, local_execution_summary.json, local_value_verification.json.
+- Original full-population status:43-flight bulk closeout was not run. The user subsequently selected38 successful flights; their bulk/library assembly and verified delivery are complete in the separate cohort above. Evidence: provenance/drone-campaign/2026-12-04/LOCAL_RUN.md, local_execution_summary.json, local_value_verification.json.
 - Next: User selected investigation of the failures; full-population gate retained. Obtain matching M300 camera exports for the two mismatches and review BRDF geometry/strategy for the three conditioning failures. No partial cohort selected. Preserve17GiB run tree under signature90a2a872b2796d70.
 
 
@@ -246,7 +252,7 @@ left incomplete so the next agent can resume immediately.
 
 ### Confirm live CyVerse drone source and camera locations (2026-11-30)
 
-- Status: Completed; Owner: Codex; verified2026-11-30; user-directed. Read-only Data Store metadata access; no imagery/camera-content downloads or remote changes.
+- Status: Completed; Owner: Codex; verified 2026-11-30; user-directed. Read-only Data Store metadata access; no imagery/camera-content downloads or remote changes.
 - Live evidence: Authenticated GoCommands v0.12.5 using the existing iRODS session; listed90package collections (43original,43derivative,4top-level AOP), four year roots/output root and separately noted ancillary collections. All17summer2023 and26summer2024 packages contain one nonempty camera CSV in `output/summer-{year}/<ExportPackage>/`. All43corresponding `output/summer-{year}-10cm-10k/<ExportPackage>/` folders contain H5, aligned orthomosaic, slope, aspect and DEM. All43 package identities match the bundled valid manifest entries. Default notebook raster/camera/output roots are correct.
 - Delivered: Full exact-file path/size map, raw listing snapshots, manifest associations, client/source verification hashes and concise scope report at provenance/drone-datastore-locations/2026-11-30/. Reproducible offline builder scripts/build_drone_location_catalog.py. Production notebook now reads that dated catalog and writes a dated contract template with exact camera filename and source paths, preserving any reviewed contracts. Both notebooks and nearest drone guide show the verified mapping/limitations.
 - Caveats: One filename-date discrepancy: CW1 folder08-08-23 versus camera08-16-23; association/clock not validated. Original CW1 folder lacks the orthomosaic but its derivative has it. Other camera naming differences are formatting only. Four root-level AOP duplicates are not notebook input roots. Additional Table Mountain is under other-10cm-10k and outside default year mapping; no top-level camera file there, nested input not inspected. Located DEMs are not approved physical-height surfaces. Notebook's tracked polygon input remains Niwot AOP; separate Data Store UAS polygon candidates under analysis_ready_polygons require deliberate whole-campaign coverage review rather than a silent dataset swap.

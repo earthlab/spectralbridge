@@ -8,7 +8,9 @@
   "value_verification": "local_value_verification.json",
   "bulk": "Not run: full campaign completeness gate retained",
   "delivery": "Not run: incomplete campaign must not be delivered as complete",
-  "next": "User explicitly excluded five failures. Successful subset bulk/library complete; verified delivery in progress. Original43-flight attempt remains incomplete.",
+  "next": "User-selected successful38-of43 cohort bulk/library and Data Store delivery complete. Original43-flight attempt remains incomplete; five errors explicitly excluded.",
   "investigation": "failure-investigation/README.md",
-  "successful_subset_result": "successful_subset_result.json"
+  "successful_subset_result": "successful_subset_result.json",
+  "successful_subset_status": "complete_and_delivered",
+  "successful_subset_delivery": "successful_subset_delivery.json"
 }
