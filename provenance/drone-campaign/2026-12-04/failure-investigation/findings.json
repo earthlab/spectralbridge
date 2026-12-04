@@ -1,0 +1,52 @@
+{
+  "status": "investigation_complete_inputs_and_science_decision_required",
+  "production_products_modified": false,
+  "thresholds_changed": false,
+  "source_files_modified": false,
+  "alternate_models_approved": false,
+  "camera_exports_freshly_reverified": [
+    {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1-07-29-24-camera-locations.csv",
+      "path": "provenance/drone-campaign/2026-12-04/failure-investigation/fresh_camera_exports/beartoothManual_1-07-29-24-camera-locations.csv",
+      "sha256": "3d1a24a39aebe24a5b8ca287800cc1a8f86111678a4ebd50b67b20b1c7327f33",
+      "previous_sha256": "3d1a24a39aebe24a5b8ca287800cc1a8f86111678a4ebd50b67b20b1c7327f33",
+      "unchanged": true
+    },
+    {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_10-06-05-24-ExportPackage/kremmling_10-06-05-24-camera-locations.csv",
+      "path": "provenance/drone-campaign/2026-12-04/failure-investigation/fresh_camera_exports/kremmling_10-06-05-24-camera-locations.csv",
+      "sha256": "9e406f5ae0622758d47c77691e541ceeb8c6df605caf3290d026939e113f76e9",
+      "previous_sha256": "9e406f5ae0622758d47c77691e541ceeb8c6df605caf3290d026939e113f76e9",
+      "unchanged": true
+    }
+  ],
+  "findings": [
+    {
+      "flight": "beartoothManual_1",
+      "category": "camera_mosaic_mismatch",
+      "evidence": "Raster and own mission boundary agree; supplied camera trajectory is about26km away in Manual7 area; camera row count2720 differs from own report2760. Not an identified correct replacement.",
+      "required": "Matching M300 aligned-camera export from exact project/chunk used for beartoothManual_1-08-01-24_M300_ORTHO.tif, with actual acquisition times and CRS/height provenance."
+    },
+    {
+      "flight": "kremmling_10",
+      "category": "camera_crs_and_sensor_association_mismatch",
+      "evidence": "CSV declares EPSG5070 but X/Y are lon/lat. Geographic interpretation aligns spatially, yet178 DJI camera rows do not match2740 aligned M300 RedEdge cameras. Likely RGB/Mini export; do not promote CRS-only repair.",
+      "required": "Matching M300 aligned-camera export for kremmling_10-07-11-24_M300_ORTHO.tif, with actual acquisition times and CRS/height provenance."
+    },
+    {
+      "flights": [
+        "AOP_Ruby",
+        "kremmling_22",
+        "mtst_5"
+      ],
+      "category": "conditioning_failure_under_nearest_camera_scenario",
+      "evidence": "Matching CRS, plausible100\u2013140m heights, full numeric rank3, narrow near-nadir scenario geometry and condition numbers above unchanged2896.309 limit. Float64 angle conversion does not recover support.",
+      "required": "Recover actual M300 mosaic contributors/view geometry and evaluate support, or explicitly review a different BRDF model/precision policy or consistent no-BRDF strategy; no automatic fallback."
+    }
+  ],
+  "additional_issues": [
+    "Kremmling10/22 folder and Metadata.txt dates June5 conflict with original M300 product names July11. Beartooth1/7 folder dates July29 conflict with original products August1. Do not substitute filenames for verified exposure timestamps.",
+    "MTST metadata says Montana State Trust lands; previous Mount St Helens expansion was incorrect."
+  ],
+  "search_limits": "Reviewed six original report/Metadata collections, paired original-year camera listings, field-data/source/output/To_Correct collection inventories and existing metadata investigations. No correct replacement camera export located in inspected collections; not a claim about all Data Store contents. Referenced Google Sheet was inaccessible via web tool."
+}

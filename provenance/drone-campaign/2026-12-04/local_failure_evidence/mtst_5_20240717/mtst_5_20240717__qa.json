@@ -1,0 +1,564 @@
+{
+  "platform": "drone",
+  "provenance": {
+    "flightline_id": "mtst_5_20240717",
+    "created_utc": "2026-12-04T18:07:00Z",
+    "package_version": "2.3.0rc1",
+    "git_sha": "f65fc0e87e3436a6d193b4e724c329b4e0c59309",
+    "input_hashes": {
+      "mtst_5_20240717__envi.img": "355bb251cac4373be2996cb1d121fe8faa3c78a398b464948654eb63b33ace08",
+      "mtst_5_20240717__corrected.img": "5ebb169c3d68d15aae140b916ee5d60b81fc31e5704d28b422ddb6566dfd2fb8"
+    }
+  },
+  "header": {
+    "n_bands": 10,
+    "wavelength_source": "header",
+    "first_nm": 444.0,
+    "last_nm": 862.0,
+    "wavelengths_monotonic": true
+  },
+  "band_map": {
+    "blue": {
+      "index": 0,
+      "wavelength": 444.0
+    },
+    "green": {
+      "index": 3,
+      "wavelength": 560.0
+    },
+    "red": {
+      "index": 4,
+      "wavelength": 650.0
+    },
+    "nir": {
+      "index": 9,
+      "wavelength": 862.0
+    }
+  },
+  "nodata": {
+    "nodata_value": NaN,
+    "raw_nodata_pct": 0.7516794631635965,
+    "corrected_nodata_pct": 1.654187993019943
+  },
+  "debug_sampling": {
+    "scene_id": "mtst_5_20240717",
+    "raw_cube_shape": [
+      10,
+      1103,
+      1103
+    ],
+    "corr_cube_shape": [
+      10,
+      1103,
+      1103
+    ],
+    "wavelength_count": 10,
+    "raw_valid_pct": 99.2483205368364,
+    "corr_valid_pct": 98.34581200698005,
+    "both_valid_pct": 98.34581200698005,
+    "sample_shape": [
+      10,
+      250000
+    ],
+    "sample_mask_shape": [
+      10,
+      250000
+    ],
+    "scene_classification": [
+      "healthy_correction"
+    ],
+    "bands_with_any_support": 10,
+    "bands_with_gt10_support": 10,
+    "bands_with_gt100_support": 10,
+    "band_support_pct": {
+      "any": 100.0,
+      "gt10": 100.0,
+      "gt100": 100.0
+    },
+    "sample_valid_counts_summary": {
+      "min": 250000,
+      "median": 250000.0,
+      "max": 250000
+    },
+    "support_wavelength_ranges_nm": {
+      "any": "444.0-862.0 nm (10 bands)",
+      "gt10": "444.0-862.0 nm (10 bands)",
+      "gt100": "444.0-862.0 nm (10 bands)"
+    },
+    "weak_support_wavelengths_preview": [],
+    "zero_support_wavelengths_preview": [],
+    "global_mean_abs_diff": 6.267848968505859,
+    "global_median_abs_diff": 4.6641387939453125,
+    "global_p95_abs_diff": 17.519546508789062,
+    "global_max_abs_diff": 87.57522583007812,
+    "finite_comparison_count": 11964840,
+    "fraction_above_change_threshold": 99.87162385790366,
+    "pixels_with_any_nontrivial_change_pct": 98.26821928820188,
+    "comparisons_above_change_threshold": 11949480,
+    "n_abs_diff_gt_1": 10354639,
+    "n_abs_diff_gt_10": 2480625,
+    "n_abs_diff_gt_100": 0,
+    "top_outlier_bands": [
+      "b9@862.0nm=87.5752",
+      "b8@740.0nm=79.7889",
+      "b7@717.0nm=58.2514"
+    ],
+    "change_threshold": 0.01,
+    "total_pixels": 1216609,
+    "eligible_pixels_for_sampling": 1196484,
+    "eligible_pixel_pct": 98.34581200698005,
+    "sampled_pixels": 250000,
+    "sampled_vs_eligible_pct": 20.894554377659876,
+    "min_valid_band_fraction_for_sampling": 0.25,
+    "sample_valid_counts_per_band_summary": {
+      "min": 250000,
+      "median": 250000.0,
+      "max": 250000
+    },
+    "bands_with_any_sample_support": 10
+  },
+  "correction": {
+    "delta_median": [
+      0.24095535278320312,
+      0.2807579040527344,
+      0.34102630615234375,
+      0.3613739013671875,
+      0.3733959197998047,
+      0.37447357177734375,
+      0.4836578369140625,
+      0.52899169921875,
+      0.577880859375,
+      0.636566162109375
+    ],
+    "delta_iqr": [
+      5.842437744140625,
+      6.80622673034668,
+      7.993370056152344,
+      8.457603454589844,
+      8.978437423706055,
+      9.111806869506836,
+      11.228767395019531,
+      12.103462219238281,
+      13.106937408447266,
+      14.405380249023438
+    ],
+    "delta_q10": [
+      -5.900930881500244,
+      -6.86190128326416,
+      -7.9573564529418945,
+      -8.368749618530273,
+      -8.98709774017334,
+      -9.138254165649414,
+      -10.983087539672852,
+      -11.818037033081055,
+      -12.946054458618164,
+      -14.182843208312988
+    ],
+    "delta_q25": [
+      -2.707836151123047,
+      -3.1546192169189453,
+      -3.6943492889404297,
+      -3.9042320251464844,
+      -4.131757736206055,
+      -4.189643859863281,
+      -5.14727783203125,
+      -5.547569274902344,
+      -6.042881011962891,
+      -6.654090881347656
+    ],
+    "delta_q75": [
+      3.134601593017578,
+      3.6516075134277344,
+      4.299020767211914,
+      4.553371429443359,
+      4.8466796875,
+      4.922163009643555,
+      6.081489562988281,
+      6.5558929443359375,
+      7.064056396484375,
+      7.751289367675781
+    ],
+    "delta_q90": [
+      6.655320644378662,
+      7.735012054443359,
+      8.942065238952637,
+      9.450304985046387,
+      10.25330638885498,
+      10.45770263671875,
+      12.527671813964844,
+      13.389823913574219,
+      14.381753921508789,
+      15.767084121704102
+    ],
+    "delta_abs_median": [
+      2.9153213500976562,
+      3.3977088928222656,
+      3.991790771484375,
+      4.223663330078125,
+      4.49163818359375,
+      4.550601959228516,
+      5.6147308349609375,
+      6.059104919433594,
+      6.560798645019531,
+      7.214263916015625
+    ],
+    "largest_delta_indices": [
+      9,
+      8,
+      7
+    ],
+    "spatial_abs_delta_median": 4.626300811767578,
+    "spatial_abs_delta_p95": 15.921703338623047,
+    "spatial_abs_delta_p90": 6.6663429737091064,
+    "spatial_abs_delta_max": 45.544708251953125,
+    "pixels_above_change_threshold_pct": 98.26821928820188,
+    "spatial_changed_frac_median": 100.0,
+    "spatial_changed_frac_p95": 100.0,
+    "median_valid_bands_per_pixel": 10.0,
+    "median_valid_band_fraction_per_pixel": 100.0,
+    "display_vmax": 15.921703338623047,
+    "display_percentile": 95.0,
+    "change_threshold": 0.01,
+    "global_mean_abs_diff": 6.267848968505859,
+    "global_median_abs_diff": 4.6641387939453125,
+    "global_p95_abs_diff": 17.519546508789062,
+    "global_max_abs_diff": 87.57522583007812,
+    "fraction_above_change_threshold": 99.87162385790366,
+    "pixels_with_any_nontrivial_change_pct": 98.26821928820188,
+    "n_abs_diff_gt_1": 10354639,
+    "n_abs_diff_gt_10": 2480625,
+    "n_abs_diff_gt_100": 0,
+    "bands_with_any_support": 10,
+    "bands_with_gt10_support": 10,
+    "bands_with_gt100_support": 10,
+    "sample_valid_counts_summary": {
+      "min": 250000,
+      "median": 250000.0,
+      "max": 250000
+    },
+    "scene_classification": [
+      "healthy_correction"
+    ],
+    "topo_requested": true,
+    "brdf_requested": true,
+    "topo_applied": true,
+    "brdf_applied": false,
+    "reused_existing_corrected": false,
+    "correction_failed": true,
+    "status_source": "live_run",
+    "observed_change": true,
+    "observed_change_threshold": 1e-06
+  },
+  "polygon": {
+    "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/inputs/drone_campaign_half_diameter_crowns.geojson",
+    "warning": null
+  },
+  "merged_preview": {
+    "path": null,
+    "rows_total": 0,
+    "rows_previewed": 0,
+    "columns_previewed": [],
+    "filter_applied": null
+  },
+  "audit": {
+    "platform": "drone",
+    "flight_stem": "mtst_5_20240717",
+    "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/mtst_5_20240717",
+    "source_package": "mtst_5-07-17-24-ExportPackage",
+    "source_package_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2024/mtst_5-07-17-24-ExportPackage",
+    "input_source_type": "tiff",
+    "input_source_filename": "verified_reflectance.tif",
+    "input_source_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2024/mtst_5-07-17-24-ExportPackage/verified_reflectance.tif",
+    "drone_manifest_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/reviewed_manifest.csv",
+    "manifest_flight_datetime": "2024-07-17T18:42:43+00:00",
+    "acquisition_timezone": "UTC",
+    "acquisition_datetime_source": "drone_manifest",
+    "input_h5_filename": null,
+    "input_h5_path": null,
+    "base_name": "mtst_5_20240717",
+    "flags": {
+      "topo_requested": true,
+      "brdf_requested": true,
+      "ndvi_brdf_bins_enabled": false,
+      "topo_ready": true,
+      "brdf_ready": true,
+      "correction_failed": true,
+      "brightness_requested": true,
+      "brightness_applied": false,
+      "cloud_applied": false,
+      "translation_requested": true,
+      "translation_applied": false,
+      "camera_geometry_applied": true,
+      "processing_mask_applied": true,
+      "topo_applied": true,
+      "brdf_applied": false,
+      "reused_existing_corrected": false,
+      "topo_fallback_due_to_nodata": false,
+      "brdf_fallback_due_to_nodata": false
+    },
+    "working_h5_filename": "mtst_5_20240717__working.h5",
+    "working_h5_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/mtst_5_20240717/mtst_5_20240717__working.h5",
+    "working_raster": "mtst_5_20240717__envi.img",
+    "working_raster_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/mtst_5_20240717/mtst_5_20240717__envi.img",
+    "corrected_raster": "mtst_5_20240717__corrected.img",
+    "corrected_raster_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/mtst_5_20240717/mtst_5_20240717__corrected.img",
+    "polygon_filename": "mtst_5_20240717__polygons.parquet",
+    "polygon_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/mtst_5_20240717/mtst_5_20240717__polygons.parquet",
+    "polygon_csv_filename": null,
+    "polygon_csv_path": null,
+    "polygon_csv_error": null,
+    "polygon_index_filename": "mtst_5_20240717__polygon_index.parquet",
+    "polygon_index_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/mtst_5_20240717/mtst_5_20240717__polygon_index.parquet",
+    "overlay_debug_filename": "mtst_5_20240717__overlay_debug.png",
+    "overlay_debug_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/mtst_5_20240717/mtst_5_20240717__overlay_debug.png",
+    "qa_plot_filename": "mtst_5_20240717__qa.png",
+    "qa_json_filename": "mtst_5_20240717__qa.json",
+    "qa_plot_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/mtst_5_20240717/mtst_5_20240717__qa.png",
+    "qa_json_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/mtst_5_20240717/mtst_5_20240717__qa.json",
+    "merged_filename": null,
+    "merged_csv_filename": null,
+    "merged_csv_path": null,
+    "merged_csv_error": null,
+    "correction_failure_reason": "BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+    "correction_status_source": "live_run",
+    "polygon_extraction_attempted": false,
+    "polygon_extraction_ran": false,
+    "polygon_extraction_skipped_reason": null,
+    "full_extraction_filename": null,
+    "full_extraction_path": null,
+    "full_extraction_csv_filename": null,
+    "full_extraction_csv_path": null,
+    "full_extraction_csv_error": null,
+    "extraction_mode": "polygon",
+    "translation_products": [],
+    "matched_source_products": [],
+    "translated_library_paths": [],
+    "translation_qa_paths": [],
+    "publication_figure_paths": [],
+    "status": "blocked_scientific",
+    "prepared_h5_filename": "mtst_5_20240717__working.h5",
+    "prepared_h5_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/mtst_5_20240717/mtst_5_20240717__working.h5",
+    "nodata_patch_applied": false,
+    "solar_geometry_source": "manifest_computed",
+    "acquisition_datetime_used": "2024-07-17T18:42:43",
+    "solar_zenith_mean": 28.050259432397183,
+    "solar_zenith_min": 28.04962730407715,
+    "solar_zenith_max": 28.050891876220703,
+    "solar_azimuth_mean": 149.4824621067586,
+    "solar_azimuth_min": 149.48086547851562,
+    "solar_azimuth_max": 149.4840545654297,
+    "solar_geometry_consistency": {
+      "solar_geometry_source": "manifest_computed",
+      "acquisition_datetime_used": "2024-07-17T18:42:43",
+      "solar_zenith_mean": 28.050259432397183,
+      "solar_zenith_min": 28.04962730407715,
+      "solar_zenith_max": 28.050891876220703,
+      "solar_azimuth_mean": 149.4824621067586,
+      "solar_azimuth_min": 149.48086547851562,
+      "solar_azimuth_max": 149.4840545654297,
+      "h5_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/mtst_5_20240717/mtst_5_20240717__working.h5",
+      "acquisition_datetime": "2024-07-17T18:42:43+00:00",
+      "datetime_timezone_interpretation": "timezone-aware",
+      "scene_center_latitude": 46.44650812670682,
+      "scene_center_longitude": -113.97981849164434,
+      "source_solar_zenith": {
+        "path": "/mtst_5-07-17-24-ExportPackage/Reflectance/Metadata/Solar_Zenith_Angle",
+        "dtype": "float32",
+        "shape": [
+          1103,
+          1103
+        ],
+        "attributes": {}
+      },
+      "source_solar_azimuth": {
+        "path": "/mtst_5-07-17-24-ExportPackage/Reflectance/Metadata/Solar_Azimuth_Angle",
+        "dtype": "float32",
+        "shape": [
+          1103,
+          1103
+        ],
+        "attributes": {}
+      },
+      "expected_solar_zenith_deg": 28.050260543823242,
+      "expected_solar_azimuth_deg": 149.4824676513672,
+      "solar_zenith_difference_deg": -1.1114260587419267e-06,
+      "solar_azimuth_difference_deg": -5.544608598029299e-06,
+      "supplied_solar_azimuth_circular_mean_deg": 149.4824621067586,
+      "candidate_positions": {
+        "timezone-aware": {
+          "datetime_utc": "2024-07-17T18:42:43+00:00",
+          "zenith_deg": 28.050260543823242,
+          "azimuth_deg": 149.4824676513672,
+          "zenith_difference_deg": -1.1114260587419267e-06,
+          "azimuth_difference_deg": -5.544608598029299e-06
+        }
+      },
+      "solar_geometry_consistency_status": "PASS",
+      "solar_geometry_consistency_reason": "Provisional scene-center comparison: maximum angular residual 0.00 degrees (review bands 5/20 degrees; correction geometry unchanged)"
+    },
+    "campaign_inputs": {
+      "actual_mosaic_contributors": "UNKNOWN",
+      "camera_metadata": {
+        "actual_contributors": "UNVERIFIED",
+        "adopted_crs": "EPSG:5070",
+        "crs_overridden": false,
+        "crs_override_provenance": null,
+        "declared_crs": "EPSG:5070",
+        "distinct_positions": 280,
+        "duplicate_photo_id_rows": 0,
+        "maximum_rotation_orthogonality_error": 4.9273191376109256e-08,
+        "orientation_convention": "UNVERIFIED",
+        "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2024_mtst_5-07-17-24-ExportPackage/camera/mtst_5-07-17-24-camera-locations.csv",
+        "photo_rows": 2800,
+        "rotation_determinant_range": [
+          0.9999999986216006,
+          1.000000001463466
+        ],
+        "row_identity": "original_csv_row_order",
+        "source_sha256": "eca9d1cb89e1a2a96725a2147ea0cbc0f6e9c323571489cecd102e3811ecd916",
+        "timestamps": "NOT_PRESENT_IN_THIS_CONTRACT",
+        "vertical_datum": "UNVERIFIED"
+      },
+      "inputs": {
+        "camera_geometry": {
+          "assignment_policy": "nearest_camera_scenario",
+          "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+          "camera_locations": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2024_mtst_5-07-17-24-ExportPackage/camera/mtst_5-07-17-24-camera-locations.csv",
+          "camera_locations_identity": {
+            "modified_time_ns": 1796400287263418511,
+            "size_bytes": 551423
+          },
+          "camera_sha256": "eca9d1cb89e1a2a96725a2147ea0cbc0f6e9c323571489cecd102e3811ecd916",
+          "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+          "max_view_zenith_deg": 85,
+          "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed.",
+          "surface": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2024_mtst_5-07-17-24-ExportPackage/auxiliary/surface/aligned_dem.tif",
+          "surface_identity": {
+            "modified_time_ns": 1796400348312880587,
+            "size_bytes": 3881158
+          }
+        },
+        "processing_mask": {
+          "allowed_values": [
+            0,
+            1,
+            255
+          ],
+          "keep_value": 0,
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/masks/mtst_5_20240717.tif",
+          "path_identity": {
+            "modified_time_ns": 1796400348814818823,
+            "size_bytes": 68768
+          },
+          "provenance": "Existing fixed relative-visible brightness exclusion at 0.1 of pre-correction positive-mean p95; candidate dark pixels, not verified shade. Policy SHA256 bdedcb6e68731d3b44c5ede1a3fbcaa4922518a5c8d37074ed8d8bba58c740b1; source SHA256 a0a3ea3680c1cc09a622cc5f38440c68898d672e847a7e49057e30a22b62d2bb"
+        }
+      },
+      "interpretation": "Declared operational geometry; not independent reflectance validation",
+      "keep_mask_path": "/mtst_5-07-17-24-ExportPackage/Reflectance/Metadata/Campaign_Keep_Mask",
+      "retained_pixels": 1207464,
+      "schema_version": 1,
+      "total_pixels": 1216609
+    },
+    "qa_warnings": [
+      "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+    ],
+    "translation_naming_style": "micasense",
+    "radiometry": {
+      "scale": 0.0001999969482421875,
+      "offset": 0.0,
+      "status": "VALID",
+      "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+      "convention": "physical = scale * stored + offset",
+      "encoding": {
+        "kind": "scaled_physical_reflectance",
+        "source_units": "fractional physical reflectance",
+        "stored_units": "scaled physical reflectance",
+        "scale_direction": "multiplier",
+        "physical_calibration_status": "VERIFIED",
+        "valid_numerical_range": null,
+        "source_units_attribute": "not supplied",
+        "source_dtype": "float32",
+        "nodata": "NaN",
+        "saturation": {
+          "status": "NOT_PROVIDED"
+        },
+        "quality_mask": {
+          "status": "DOCUMENTED",
+          "provenance": "TIFF per-band GDAL masks and declared alpha; finite source samples",
+          "convention": "true means valid"
+        },
+        "source_valid_mask_path": "/mtst_5-07-17-24-ExportPackage/Reflectance/Metadata/Source_Valid_Mask",
+        "input_encoding": "explicit_calibrated_affine",
+        "source_encoding_contract": {
+          "schema_version": 1,
+          "input_encoding": "explicit_calibrated_affine",
+          "verification_status": "VERIFIED_ENCODING",
+          "processing_state": "calibrated_reflectance",
+          "scale": 0.0001999969482421875,
+          "offset": 0.0,
+          "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+          "independent_physical_accuracy": "UNVERIFIED",
+          "wavelengths_nm": [
+            444.0,
+            475.0,
+            531.0,
+            560.0,
+            650.0,
+            668.0,
+            705.0,
+            717.0,
+            740.0,
+            862.0
+          ]
+        },
+        "encoding_verification_status": "VERIFIED_ENCODING",
+        "independent_physical_accuracy": "UNVERIFIED",
+        "processing_state": "calibrated_reflectance",
+        "calibration_operations": "Already performed upstream; affine decoding only",
+        "source_spectral_band_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source_alpha_band_indices": []
+      }
+    },
+    "resolved_band_map": {
+      "blue": {
+        "index": 0,
+        "wavelength": 444.0
+      },
+      "green": {
+        "index": 3,
+        "wavelength": 560.0
+      },
+      "red": {
+        "index": 4,
+        "wavelength": 650.0
+      },
+      "nir": {
+        "index": 9,
+        "wavelength": 862.0
+      }
+    },
+    "metadata": {
+      "lines": 1103,
+      "samples": 1103,
+      "bands": 10,
+      "wavelength_units": "nanometers",
+      "nodata": NaN
+    },
+    "brdf_status": "UNSUPPORTED",
+    "error": "BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+    "execution_status": "completed",
+    "scientific_qa_status": "blocked",
+    "elapsed_seconds": 3.196
+  }
+}

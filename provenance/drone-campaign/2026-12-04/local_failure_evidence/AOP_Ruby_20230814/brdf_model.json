@@ -1,0 +1,450 @@
+{
+  "source_identity": "be68f8c57a496085c948598964d137624b9b807c8e24aef8c99bd6f5ffa11aa0",
+  "radiometry": {
+    "scale": 0.0001999969482421875,
+    "offset": 0.0,
+    "status": "VALID",
+    "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+    "convention": "physical = scale * stored + offset",
+    "encoding": {
+      "kind": "scaled_physical_reflectance",
+      "source_units": "fractional physical reflectance",
+      "stored_units": "scaled physical reflectance",
+      "scale_direction": "multiplier",
+      "physical_calibration_status": "VERIFIED",
+      "valid_numerical_range": null,
+      "source_units_attribute": "not supplied",
+      "source_dtype": "float32",
+      "nodata": "NaN",
+      "saturation": {
+        "status": "NOT_PROVIDED"
+      },
+      "quality_mask": {
+        "status": "DOCUMENTED",
+        "provenance": "TIFF per-band GDAL masks and declared alpha; finite source samples",
+        "convention": "true means valid"
+      },
+      "source_valid_mask_path": "/AOP-Ruby-08-14-23-ExportPackage/Reflectance/Metadata/Source_Valid_Mask",
+      "input_encoding": "explicit_calibrated_affine",
+      "source_encoding_contract": {
+        "schema_version": 1,
+        "input_encoding": "explicit_calibrated_affine",
+        "verification_status": "VERIFIED_ENCODING",
+        "processing_state": "calibrated_reflectance",
+        "scale": 0.0001999969482421875,
+        "offset": 0.0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+        "independent_physical_accuracy": "UNVERIFIED",
+        "wavelengths_nm": [
+          444.0,
+          475.0,
+          531.0,
+          560.0,
+          650.0,
+          668.0,
+          705.0,
+          717.0,
+          740.0,
+          862.0
+        ]
+      },
+      "encoding_verification_status": "VERIFIED_ENCODING",
+      "independent_physical_accuracy": "UNVERIFIED",
+      "processing_state": "calibrated_reflectance",
+      "calibration_operations": "Already performed upstream; affine decoding only",
+      "source_spectral_band_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_alpha_band_indices": []
+    }
+  },
+  "kernel_config": {
+    "volume_kernel": "RossThick",
+    "geom_kernel": "LiDenseR",
+    "b_r": 10.0,
+    "h_b": 2.0,
+    "solar_zn_type": "scene"
+  },
+  "ndvi_config": {
+    "enabled": false,
+    "ndvi_min": 0.05,
+    "ndvi_max": 1.0,
+    "n_bins": 25,
+    "perc_min": 10.0,
+    "perc_max": 95.0
+  },
+  "rho_min": 0.0,
+  "rho_max": 2.0,
+  "schema_version": 2,
+  "kernel_math_version": "ross-li-reciprocal-f64-v1",
+  "validation_policy": "source-footprint-resolved-predictions-v1",
+  "wavelengths_nm": [
+    444.0,
+    475.0,
+    531.0,
+    560.0,
+    650.0,
+    668.0,
+    705.0,
+    717.0,
+    740.0,
+    862.0
+  ],
+  "apply_topography": true,
+  "source_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/AOP_Ruby_20230814/AOP_Ruby_20230814__working.h5",
+  "source_shape": [
+    1035,
+    1960,
+    10
+  ],
+  "reference_geometry": {
+    "solar_zenith_deg": 45.0,
+    "view_zenith_deg": 0.0,
+    "relative_azimuth_deg": 0.0
+  },
+  "coefficient_provenance": "scene ordinary least squares; shared Ross-Li v2; coefficients absent unless VALID",
+  "fitting_population": {
+    "total_image_pixels": 2028600,
+    "available_spatial": 1622759,
+    "explicit_source_footprint_pixels": 1622759,
+    "source_footprint_status": "DOCUMENTED_MASK",
+    "eligibility_units": "verified fractional physical reflectance only",
+    "eligible": null,
+    "status": "EVALUATED_PER_BAND_STRATUM",
+    "source_footprint_valid": 1622759,
+    "numerical_angular_valid": 1622759
+  },
+  "angular_support": {
+    "solar_zn": {
+      "count": 1622759,
+      "min_rad": 0.4538145959377289,
+      "max_rad": 0.4538343846797943,
+      "std_rad": 4.789863370132961e-06
+    },
+    "solar_az": {
+      "count": 1622759,
+      "min_rad": 3.008104085922241,
+      "max_rad": 3.0081965923309326,
+      "std_rad": 2.450899020459767e-05
+    },
+    "sensor_zn": {
+      "count": 1622759,
+      "min_rad": 8.571369107812643e-07,
+      "max_rad": 0.052123501896858215,
+      "std_rad": 0.009284717565734034
+    },
+    "sensor_az": {
+      "count": 1622759,
+      "min_rad": 5.468023118737619e-06,
+      "max_rad": 6.283160209655762,
+      "std_rad": 1.764745676472065
+    }
+  },
+  "rank_conditioning_status": "EVALUATED_PER_BAND_STRATUM",
+  "correction_factor_diagnostics_status": "EVALUATED_PER_SUPPORTED_FIT",
+  "validation": {
+    "status": "UNSUPPORTED",
+    "fits": [
+      {
+        "band": 0,
+        "bin": 0,
+        "available": 1622759,
+        "source_nodata_quality_valid": 1620676,
+        "radiometrically_eligible_before_geometry": 1620675,
+        "eligible": 1620675,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 2083,
+        "excluded_below_min": 0,
+        "excluded_above_max": 1,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 2,
+        "status": "UNSUPPORTED",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          1784.6878457206908,
+          116.11602811280513,
+          0.5824188143381536
+        ],
+        "condition_number": 3064.268876253193,
+        "stable_rank_tolerance": 0.61619379863668,
+        "reason": "Rank-deficient or insufficiently conditioned angular design"
+      },
+      {
+        "band": 1,
+        "bin": 0,
+        "available": 1622759,
+        "source_nodata_quality_valid": 1620676,
+        "radiometrically_eligible_before_geometry": 1620676,
+        "eligible": 1620676,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 2083,
+        "excluded_below_min": 0,
+        "excluded_above_max": 0,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 2,
+        "status": "UNSUPPORTED",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          1784.688474375028,
+          116.11606652982717,
+          0.5824189591545612
+        ],
+        "condition_number": 3064.2691937186933,
+        "stable_rank_tolerance": 0.6161940156902701,
+        "reason": "Rank-deficient or insufficiently conditioned angular design"
+      },
+      {
+        "band": 2,
+        "bin": 0,
+        "available": 1622759,
+        "source_nodata_quality_valid": 1620676,
+        "radiometrically_eligible_before_geometry": 1620672,
+        "eligible": 1620672,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 2083,
+        "excluded_below_min": 0,
+        "excluded_above_max": 4,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 2,
+        "status": "UNSUPPORTED",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          1784.6859288857593,
+          116.11588104756665,
+          0.5824189444518122
+        ],
+        "condition_number": 3064.2649005271487,
+        "stable_rank_tolerance": 0.616193136816855,
+        "reason": "Rank-deficient or insufficiently conditioned angular design"
+      },
+      {
+        "band": 3,
+        "bin": 0,
+        "available": 1622759,
+        "source_nodata_quality_valid": 1620676,
+        "radiometrically_eligible_before_geometry": 1620676,
+        "eligible": 1620676,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 2083,
+        "excluded_below_min": 0,
+        "excluded_above_max": 0,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 2,
+        "status": "UNSUPPORTED",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          1784.688474375028,
+          116.11606652982717,
+          0.5824189591545612
+        ],
+        "condition_number": 3064.2691937186933,
+        "stable_rank_tolerance": 0.6161940156902701,
+        "reason": "Rank-deficient or insufficiently conditioned angular design"
+      },
+      {
+        "band": 4,
+        "bin": 0,
+        "available": 1622759,
+        "source_nodata_quality_valid": 1620676,
+        "radiometrically_eligible_before_geometry": 1620605,
+        "eligible": 1620605,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 2083,
+        "excluded_below_min": 0,
+        "excluded_above_max": 71,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 2,
+        "status": "UNSUPPORTED",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          1784.6473986688754,
+          116.11461431141196,
+          0.5824064843421565
+        ],
+        "condition_number": 3064.264301048574,
+        "stable_rank_tolerance": 0.6161798336048895,
+        "reason": "Rank-deficient or insufficiently conditioned angular design"
+      },
+      {
+        "band": 5,
+        "bin": 0,
+        "available": 1622759,
+        "source_nodata_quality_valid": 1620676,
+        "radiometrically_eligible_before_geometry": 1620599,
+        "eligible": 1620599,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 2083,
+        "excluded_below_min": 0,
+        "excluded_above_max": 77,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 2,
+        "status": "UNSUPPORTED",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          1784.6430027680128,
+          116.11410862824573,
+          0.5824081519870956
+        ],
+        "condition_number": 3064.2479791518354,
+        "stable_rank_tolerance": 0.616178315845435,
+        "reason": "Rank-deficient or insufficiently conditioned angular design"
+      },
+      {
+        "band": 6,
+        "bin": 0,
+        "available": 1622759,
+        "source_nodata_quality_valid": 1620676,
+        "radiometrically_eligible_before_geometry": 1620676,
+        "eligible": 1620676,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 2083,
+        "excluded_below_min": 0,
+        "excluded_above_max": 0,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 2,
+        "status": "UNSUPPORTED",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          1784.688474375028,
+          116.11606652982717,
+          0.5824189591545612
+        ],
+        "condition_number": 3064.2691937186933,
+        "stable_rank_tolerance": 0.6161940156902701,
+        "reason": "Rank-deficient or insufficiently conditioned angular design"
+      },
+      {
+        "band": 7,
+        "bin": 0,
+        "available": 1622759,
+        "source_nodata_quality_valid": 1620676,
+        "radiometrically_eligible_before_geometry": 1620676,
+        "eligible": 1620676,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 2083,
+        "excluded_below_min": 0,
+        "excluded_above_max": 0,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 2,
+        "status": "UNSUPPORTED",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          1784.688474375028,
+          116.11606652982717,
+          0.5824189591545612
+        ],
+        "condition_number": 3064.2691937186933,
+        "stable_rank_tolerance": 0.6161940156902701,
+        "reason": "Rank-deficient or insufficiently conditioned angular design"
+      },
+      {
+        "band": 8,
+        "bin": 0,
+        "available": 1622759,
+        "source_nodata_quality_valid": 1620676,
+        "radiometrically_eligible_before_geometry": 1620676,
+        "eligible": 1620676,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 2083,
+        "excluded_below_min": 0,
+        "excluded_above_max": 0,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 2,
+        "status": "UNSUPPORTED",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          1784.688474375028,
+          116.11606652982717,
+          0.5824189591545612
+        ],
+        "condition_number": 3064.2691937186933,
+        "stable_rank_tolerance": 0.6161940156902701,
+        "reason": "Rank-deficient or insufficiently conditioned angular design"
+      },
+      {
+        "band": 9,
+        "bin": 0,
+        "available": 1622759,
+        "source_nodata_quality_valid": 1620676,
+        "radiometrically_eligible_before_geometry": 1620676,
+        "eligible": 1620676,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 2083,
+        "excluded_below_min": 0,
+        "excluded_above_max": 0,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 2,
+        "status": "UNSUPPORTED",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          1784.688474375028,
+          116.11606652982717,
+          0.5824189591545612
+        ],
+        "condition_number": 3064.2691937186933,
+        "stable_rank_tolerance": 0.6161940156902701,
+        "reason": "Rank-deficient or insufficiently conditioned angular design"
+      }
+    ],
+    "reasons": [],
+    "condition_limit": 2896.309326171875
+  },
+  "topographic_c": [
+    0.030405689030885696,
+    0.009620088152587414,
+    0.2566687762737274,
+    0.278464138507843,
+    -0.15174472332000732,
+    -0.21181567013263702,
+    0.29774630069732666,
+    0.8806011080741882,
+    3.6749801635742188,
+    5.641986846923828
+  ],
+  "fit_input_stage": "topographic_only",
+  "scene_solar_zenith_rad": 0.45382457737835075,
+  "reference_design": [
+    1.0,
+    -0.04586202988221,
+    -1.0
+  ],
+  "ndvi_edges": [
+    -1.0,
+    1.0
+  ],
+  "ndvi_binning_enabled": false,
+  "volume_kernel": "RossThick",
+  "geom_kernel": "LiDenseR",
+  "b_r": 10.0,
+  "h_b": 2.0,
+  "solar_zn_type": "scene"
+}

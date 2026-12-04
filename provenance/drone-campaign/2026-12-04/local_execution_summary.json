@@ -1,0 +1,571 @@
+{
+  "status": "incomplete",
+  "expected_flights": 43,
+  "attempted_flights": 43,
+  "completed_flights": 38,
+  "failed_flights": [
+    {
+      "package": "AOP-Ruby-08-14-23-ExportPackage",
+      "flight_id": "AOP_Ruby_20230814",
+      "status": "blocked_scientific",
+      "reason": "BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+      "pipeline_result": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/pipeline_result.json",
+      "brdf_validation_status": "UNSUPPORTED",
+      "brdf_fits": [
+        {
+          "band": 0,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1784.6878457206908,
+            116.11602811280513,
+            0.5824188143381536
+          ],
+          "condition_number": 3064.268876253193,
+          "stable_rank_tolerance": 0.61619379863668,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 1,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1784.688474375028,
+            116.11606652982717,
+            0.5824189591545612
+          ],
+          "condition_number": 3064.2691937186933,
+          "stable_rank_tolerance": 0.6161940156902701,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 2,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1784.6859288857593,
+            116.11588104756665,
+            0.5824189444518122
+          ],
+          "condition_number": 3064.2649005271487,
+          "stable_rank_tolerance": 0.616193136816855,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 3,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1784.688474375028,
+            116.11606652982717,
+            0.5824189591545612
+          ],
+          "condition_number": 3064.2691937186933,
+          "stable_rank_tolerance": 0.6161940156902701,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 4,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1784.6473986688754,
+            116.11461431141196,
+            0.5824064843421565
+          ],
+          "condition_number": 3064.264301048574,
+          "stable_rank_tolerance": 0.6161798336048895,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 5,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1784.6430027680128,
+            116.11410862824573,
+            0.5824081519870956
+          ],
+          "condition_number": 3064.2479791518354,
+          "stable_rank_tolerance": 0.616178315845435,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 6,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1784.688474375028,
+            116.11606652982717,
+            0.5824189591545612
+          ],
+          "condition_number": 3064.2691937186933,
+          "stable_rank_tolerance": 0.6161940156902701,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 7,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1784.688474375028,
+            116.11606652982717,
+            0.5824189591545612
+          ],
+          "condition_number": 3064.2691937186933,
+          "stable_rank_tolerance": 0.6161940156902701,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 8,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1784.688474375028,
+            116.11606652982717,
+            0.5824189591545612
+          ],
+          "condition_number": 3064.2691937186933,
+          "stable_rank_tolerance": 0.6161940156902701,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 9,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1784.688474375028,
+            116.11606652982717,
+            0.5824189591545612
+          ],
+          "condition_number": 3064.2691937186933,
+          "stable_rank_tolerance": 0.6161940156902701,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        }
+      ]
+    },
+    {
+      "package": "beartoothManual_1-07-29-24-ExportPackage",
+      "flight_id": "beartoothManual_1_20240729",
+      "status": "failed_other",
+      "reason": "Camera/processing mask leaves no eligible pixels",
+      "pipeline_result": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/pipeline_result.json",
+      "geometry_diagnostic": {
+        "counts": {
+          "processing_mask_kept": 1193742,
+          "surface_valid_and_mask_kept": 1185831,
+          "positive_camera_height_and_mask_kept": 1185831,
+          "view_angle_accepted_and_mask_kept": 0
+        },
+        "ranges": {
+          "horizontal_distance_m": [
+            26184.632765528724,
+            26325.14487939229
+          ],
+          "camera_minus_surface_height_m": [
+            808.5826824218748,
+            833.0504558593748
+          ],
+          "zenith_deg": [
+            88.1806575355725,
+            88.24064431095715
+          ]
+        },
+        "camera_crs": "EPSG:5070",
+        "raster_crs": "EPSG:5070",
+        "camera_sha256": "3d1a24a39aebe24a5b8ca287800cc1a8f86111678a4ebd50b67b20b1c7327f33",
+        "surface_sha256": "0f15142f313ff885164b8bebed19476476fcc1526b0a9ecf0b22ea402ff8164e",
+        "interpretation": "Diagnostic replay of configured nearest-camera scenario; no coordinate shifts or height changes"
+      }
+    },
+    {
+      "package": "kremmling_10-06-05-24-ExportPackage",
+      "flight_id": "kremmling_10_20240605",
+      "status": "failed_other",
+      "reason": "Camera/processing mask leaves no eligible pixels",
+      "pipeline_result": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_kremmling_10-06-05-24-ExportPackage/pipeline_result.json",
+      "geometry_diagnostic": {
+        "counts": {
+          "processing_mask_kept": 1216601,
+          "surface_valid_and_mask_kept": 1207437,
+          "positive_camera_height_and_mask_kept": 1207437,
+          "view_angle_accepted_and_mask_kept": 0
+        },
+        "ranges": {
+          "horizontal_distance_m": [
+            2127126.9416886442,
+            2127266.435041824
+          ],
+          "camera_minus_surface_height_m": [
+            100.56851057812491,
+            110.36904768749991
+          ],
+          "zenith_deg": [
+            89.99702714093536,
+            89.99729124060214
+          ]
+        },
+        "camera_crs": "EPSG:5070",
+        "raster_crs": "EPSG:5070",
+        "camera_sha256": "9e406f5ae0622758d47c77691e541ceeb8c6df605caf3290d026939e113f76e9",
+        "surface_sha256": "bf63f5b5e3cc61dae19b9d78eb30b251d0043e03898d6a7a464544e24fd7de8f",
+        "interpretation": "Diagnostic replay of configured nearest-camera scenario; no coordinate shifts or height changes"
+      }
+    },
+    {
+      "package": "kremmling_22-06-05-24-ExportPackage",
+      "flight_id": "kremmling_22_20240605",
+      "status": "blocked_scientific",
+      "reason": "BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+      "pipeline_result": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_kremmling_22-06-05-24-ExportPackage/pipeline_result.json",
+      "brdf_validation_status": "UNSUPPORTED",
+      "brdf_fits": [
+        {
+          "band": 0,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1521.3586865367188,
+            112.7298299352017,
+            0.5157847462709001
+          ],
+          "condition_number": 2949.599997937263,
+          "stable_rank_tolerance": 0.5252749327529657,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 1,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1521.3586865367188,
+            112.7298299352017,
+            0.5157847462709001
+          ],
+          "condition_number": 2949.599997937263,
+          "stable_rank_tolerance": 0.5252749327529657,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 2,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1521.3586865367188,
+            112.7298299352017,
+            0.5157847462709001
+          ],
+          "condition_number": 2949.599997937263,
+          "stable_rank_tolerance": 0.5252749327529657,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 3,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1521.3586865367188,
+            112.7298299352017,
+            0.5157847462709001
+          ],
+          "condition_number": 2949.599997937263,
+          "stable_rank_tolerance": 0.5252749327529657,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 4,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1521.3586865367188,
+            112.7298299352017,
+            0.5157847462709001
+          ],
+          "condition_number": 2949.599997937263,
+          "stable_rank_tolerance": 0.5252749327529657,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 5,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1521.3586865367188,
+            112.7298299352017,
+            0.5157847462709001
+          ],
+          "condition_number": 2949.599997937263,
+          "stable_rank_tolerance": 0.5252749327529657,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 6,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1521.3586865367188,
+            112.7298299352017,
+            0.5157847462709001
+          ],
+          "condition_number": 2949.599997937263,
+          "stable_rank_tolerance": 0.5252749327529657,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 7,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1521.3586865367188,
+            112.7298299352017,
+            0.5157847462709001
+          ],
+          "condition_number": 2949.599997937263,
+          "stable_rank_tolerance": 0.5252749327529657,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 8,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1521.3586865367188,
+            112.7298299352017,
+            0.5157847462709001
+          ],
+          "condition_number": 2949.599997937263,
+          "stable_rank_tolerance": 0.5252749327529657,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 9,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1521.3586865367188,
+            112.7298299352017,
+            0.5157847462709001
+          ],
+          "condition_number": 2949.599997937263,
+          "stable_rank_tolerance": 0.5252749327529657,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        }
+      ]
+    },
+    {
+      "package": "mtst_5-07-17-24-ExportPackage",
+      "flight_id": "mtst_5_20240717",
+      "status": "blocked_scientific",
+      "reason": "BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+      "pipeline_result": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_5-07-17-24-ExportPackage/pipeline_result.json",
+      "brdf_validation_status": "UNSUPPORTED",
+      "brdf_fits": [
+        {
+          "band": 0,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1533.9651365581713,
+            104.61948803384813,
+            0.529311056454294
+          ],
+          "condition_number": 2898.040987153702,
+          "stable_rank_tolerance": 0.5296275237927199,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 1,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1533.9651365581713,
+            104.61948803384813,
+            0.529311056454294
+          ],
+          "condition_number": 2898.040987153702,
+          "stable_rank_tolerance": 0.5296275237927199,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 2,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1533.9651365581713,
+            104.61948803384813,
+            0.529311056454294
+          ],
+          "condition_number": 2898.040987153702,
+          "stable_rank_tolerance": 0.5296275237927199,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 3,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1533.9651365581713,
+            104.61948803384813,
+            0.529311056454294
+          ],
+          "condition_number": 2898.040987153702,
+          "stable_rank_tolerance": 0.5296275237927199,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 4,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1533.9651365581713,
+            104.61948803384813,
+            0.529311056454294
+          ],
+          "condition_number": 2898.040987153702,
+          "stable_rank_tolerance": 0.5296275237927199,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 5,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1533.9651365581713,
+            104.61948803384813,
+            0.529311056454294
+          ],
+          "condition_number": 2898.040987153702,
+          "stable_rank_tolerance": 0.5296275237927199,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 6,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1533.9651365581713,
+            104.61948803384813,
+            0.529311056454294
+          ],
+          "condition_number": 2898.040987153702,
+          "stable_rank_tolerance": 0.5296275237927199,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 7,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1533.9651365581713,
+            104.61948803384813,
+            0.529311056454294
+          ],
+          "condition_number": 2898.040987153702,
+          "stable_rank_tolerance": 0.5296275237927199,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 8,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1533.9651365581713,
+            104.61948803384813,
+            0.529311056454294
+          ],
+          "condition_number": 2898.040987153702,
+          "stable_rank_tolerance": 0.5296275237927199,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        },
+        {
+          "band": 9,
+          "bin": 0,
+          "rank": 3,
+          "stable_rank": 2,
+          "status": "UNSUPPORTED",
+          "singular_values": [
+            1533.9651365581713,
+            104.61948803384813,
+            0.529311056454294
+          ],
+          "condition_number": 2898.040987153702,
+          "stable_rank_tolerance": 0.5296275237927199,
+          "reason": "Rank-deficient or insufficiently conditioned angular design"
+        }
+      ]
+    }
+  ],
+  "run_root": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70",
+  "campaign_signature": "90a2a872b2796d7052e0c0bc32a5110f9249e20ecae6e66f30e6ce34b4a1b9cb",
+  "bulk_run": false,
+  "products_uploaded": false,
+  "native_polygon_rows": 320663,
+  "oli_polygon_rows": 320663,
+  "no_crown_overlap": [
+    "AOP_MRS1_20230814",
+    "AOP_MRS2_20230814",
+    "CW1_20230808"
+  ],
+  "value_verification": "local_value_verification.json",
+  "value_verification_status": "pass",
+  "valid_pixel_band_observations_checked": 374007295,
+  "maximum_absolute_physical_reflectance_error": 7.821002114383191e-06
+}

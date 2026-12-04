@@ -1,0 +1,314 @@
+{
+  "allow_no_polygon_overlap": true,
+  "contracts": {
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage": {
+      "acquisition_override": {
+        "camera_sha256": "3cc4505e80353b50bb04b530e369e168d258724047f2903a7262c5ca9d4ce53d",
+        "datetime_utc": "2023-08-15T19:53:12.500000+00:00",
+        "provenance": "Reuse exact camera-SHA matched photo midpoint/explicit UTC scenario in provenance/drone-correction-stability/2026-11-05/site_inputs.json. Original source date labels preserved; independent clock certification not claimed."
+      },
+      "auxiliary_sources": {
+        "surface": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage/aligned_dem.tif"
+      },
+      "brightness_json": null,
+      "brightness_mode": "post_translation",
+      "brightness_record": null,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-GOLDHILL-08-14-23-ExportPackage",
+      "camera_filename": "AOP-GOLDHILL-8-14-2023-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "crs_override": "EPSG:26913",
+        "crs_override_provenance": "Processing report project and DEM EPSG:26913 (report pages18/19); independently documented in provenance/goldhill-viewing-geometry/2026-11-04/flight_and_crs.json; current XY/raster overlap. Source says5070 and remains unchanged.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "pipeline": {
+        "apply_brdf": true,
+        "apply_topo": true,
+        "drone_manifest_timezone": "UTC",
+        "extraction_mode": "polygon",
+        "parquet_chunk_size": 2048
+      },
+      "processing_mask": {
+        "allowed_values": [
+          0,
+          1,
+          255
+        ],
+        "keep_value": 0,
+        "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/masks/AOP_GOLDHILL_20230814.tif",
+        "provenance": "Existing fixed relative-visible brightness exclusion at 0.1 of pre-correction positive-mean p95; candidate dark pixels, not verified shade. Policy SHA256 bdedcb6e68731d3b44c5ede1a3fbcaa4922518a5c8d37074ed8d8bba58c740b1; source SHA256 9ac5e298bf447cd03c7b92c6154ed9686dbe0db5225045dcf3c383a4e47522ab"
+      },
+      "source_metadata": {
+        "camera": {
+          "actual_contributors": "UNVERIFIED",
+          "adopted_crs": "EPSG:26913",
+          "crs_overridden": true,
+          "crs_override_provenance": "Processing report project and DEM EPSG:26913 (report pages18/19); independently documented in provenance/goldhill-viewing-geometry/2026-11-04/flight_and_crs.json; current XY/raster overlap. Source says5070 and remains unchanged.",
+          "declared_crs": "EPSG:5070",
+          "distinct_positions": 565,
+          "duplicate_photo_id_rows": 0,
+          "maximum_rotation_orthogonality_error": 1.2462104681532082e-09,
+          "orientation_convention": "UNVERIFIED",
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2023_AOP-GOLDHILL-08-14-23-ExportPackage/camera/AOP-GOLDHILL-8-14-2023-camera-locations.csv",
+          "photo_rows": 5650,
+          "rotation_determinant_range": [
+            0.9999999985797828,
+            1.0000000014344355
+          ],
+          "row_identity": "original_csv_row_order",
+          "source_sha256": "3cc4505e80353b50bb04b530e369e168d258724047f2903a7262c5ca9d4ce53d",
+          "timestamps": "NOT_PRESENT_IN_THIS_CONTRACT",
+          "vertical_datum": "UNVERIFIED"
+        },
+        "derived": {
+          "crs": "EPSG:26913",
+          "shape": [
+            2238,
+            3165
+          ],
+          "transform": [
+            0.09999999999996322,
+            0.0,
+            457624.5,
+            0.0,
+            -0.09999999999991677,
+            4432830.55,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "original": {
+          "color_interpretations": [
+            "gray",
+            "undefined",
+            "undefined",
+            "undefined",
+            "undefined",
+            "undefined",
+            "undefined",
+            "undefined",
+            "undefined",
+            "undefined",
+            "alpha"
+          ],
+          "crs": "EPSG:26913",
+          "dtypes": [
+            "uint16",
+            "uint16",
+            "uint16",
+            "uint16",
+            "uint16",
+            "uint16",
+            "uint16",
+            "uint16",
+            "uint16",
+            "uint16",
+            "uint16"
+          ],
+          "mask_flags": [
+            [
+              "all_valid"
+            ],
+            [
+              "all_valid"
+            ],
+            [
+              "all_valid"
+            ],
+            [
+              "all_valid"
+            ],
+            [
+              "all_valid"
+            ],
+            [
+              "all_valid"
+            ],
+            [
+              "all_valid"
+            ],
+            [
+              "all_valid"
+            ],
+            [
+              "all_valid"
+            ],
+            [
+              "all_valid"
+            ],
+            [
+              "all_valid"
+            ]
+          ],
+          "shape": [
+            2646,
+            3747
+          ],
+          "spectral_bands": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "transform": [
+            0.08442749999999995,
+            0.0,
+            457624.63781315734,
+            0.0,
+            -0.0844275000000419,
+            4432830.378333771,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "validity_policy": "require_declared_alpha"
+        },
+        "source_files": {
+          "NEON_D13_NIWO_test_aligned_orthomosaic.h5": "9e658ab323f4ed908057b8b24ccbe8c59660c1be4f9644fced895efb164968b3",
+          "aligned_aspect.tif": "c75c793018b19c50e2591c01ab1e679bb20d2adb20a1f130a17e9b4659ca3a15",
+          "aligned_orthomosaic.tif": "db134419d475243a237cb643e28f725de136bfb983a5062cd22393714f79f19f",
+          "aligned_slope.tif": "a92a59b90e96d330f881007a009fe3715e4c5b33458f7498bc952929d7c469ce"
+        },
+        "surface_sha256": "64d338e32265273fbbcfd030b04ed3e2020f7e2cd785be0da6279255629bfff1",
+        "wavelength_authority": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2023_AOP-GOLDHILL-08-14-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "source_radiometry": {
+        "convention": "physical = scale * stored + offset",
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0.0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+        "scale": 0.0001999969482421875,
+        "status": "VALID"
+      },
+      "source_sha256": "00df553e63285dde6dad4b02f2ad399bf813b8591dc93e912a007c3cddf9e954",
+      "translation_brightness_mask_sha256": "da8a92c6a19f4eeb891057628279f53fcaa0e204dcd2caa0b8626b634a3158ac",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_record": {
+        "configuration": {
+          "apply_rule": "value *= (1 + coeff_percent / 100)",
+          "apply_to": "micasense_drone_oli_product",
+          "bands": {
+            "1": 4.04203,
+            "2": 0.627942,
+            "3": 7.314622,
+            "4": 11.266579,
+            "5": 0.290718
+          },
+          "coefficient_stat": "median",
+          "description": "Draft brightness coefficients to BRIGHTEN shade-masked MicaSense\u2192OLI drone products toward HLS_L30_NIWO_08202023. Same apply rule as landsat_to_micasense.json: value *= (1 + coeff/100). SIGN: positive = brighten the drone. Coeffs = (-1) * median 100*(drone-HLS)/HLS over 23 ROIs (drone was darker than HLS).",
+          "n_roi_band_pairs": 115,
+          "n_rois": 23,
+          "sign_convention": {
+            "negative": "darken the product the coeffs are applied to",
+            "positive": "brighten the product the coeffs are applied to",
+            "this_file": "all bands positive \u2014 brighten drone toward HLS"
+          },
+          "system_pair": "micasense_to_hls_niwo_20230814_masked",
+          "unit": "percent"
+        },
+        "sha256": "e8c71e88256de821f998121e5b9b234b61914568fff0b57e5d9711c2bdd8a28f",
+        "stage": "post_affine_translation",
+        "status": "DRAFT",
+        "system_pair": "micasense_to_hls_niwo_20230814_masked"
+      },
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "vendor_original": {
+        "fwhm_nm": [
+          28.0,
+          32.0,
+          14.0,
+          27.0,
+          16.0,
+          14.0,
+          10.0,
+          12.0,
+          18.0,
+          57.0
+        ],
+        "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-GOLDHILL-08-14-23-ExportPackage/AOP-GOLDHILL-08-14-23_ORTHO.tif",
+        "source_radiometry": {
+          "convention": "physical = scale * stored + offset",
+          "encoding": {
+            "independent_physical_accuracy": "UNVERIFIED",
+            "kind": "scaled_physical_reflectance",
+            "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+          },
+          "offset": 0.0,
+          "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+          "scale": 3.0517578125e-05,
+          "status": "VALID"
+        },
+        "spectral_bands": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "storage_multiplier": 0.15259021896696423,
+        "validity_policy": "require_declared_alpha"
+      },
+      "wavelengths_nm": [
+        444.0,
+        475.0,
+        531.0,
+        560.0,
+        650.0,
+        668.0,
+        705.0,
+        717.0,
+        740.0,
+        862.0
+      ]
+    }
+  },
+  "implementation": {
+    "scripts/drone_cloud_workflow.py": "ee8d7176933dec6e0a4614e47067b83e9c7fa4393313bc53cff9f8fbf1c30ff9",
+    "scripts/drone_vm_campaign.py": "6f4993bdc58d4ef9e23344db4f1e802516e575ff7f2f0b5094d48e0e9f8c486a",
+    "src/spectralbridge/corrections.py": "44b2d7e53c4bc77c4d93c3e1f95b252d321d4d9868d55cdaad465e2ada7346b8",
+    "src/spectralbridge/drone_campaign_inputs.py": "605836fab88668cbb642525ed06d2469c944ecc8c95958bf946206e35714e3bd",
+    "src/spectralbridge/drone_qa.py": "ab4d03bf7a10528f1d82c1c72ec588e8ce639bbd4caa0f5873b5f0f4220396fd",
+    "src/spectralbridge/drone_radiometry.py": "e78287e29cb8d30243c608f590bc7486bc75ebca0021787266ba23b6f8f30973",
+    "src/spectralbridge/drone_translation.py": "da99bff88b6abd627a359d46e030e289f473444c55ceb28c4d880fd1fd23ff3b",
+    "src/spectralbridge/drone_view_geometry.py": "49f65a8ca3678988dd9d82807a0a96cbcefffbf136d3e4ea2348094f4ccc9356",
+    "src/spectralbridge/envi_writer.py": "5083924cf414b42968a747c1f0c67d7a940d76bb402bd328826d57991cc636b0",
+    "src/spectralbridge/io/neon.py": "0a41e7dfad20599177149e33a5d721f675ebd1a9fa711560b8d9ba6f99549931",
+    "src/spectralbridge/neon_cube.py": "0b39c1bc33f23d28f59a0091b0c9c692d6edc7f92db215c2e79f4d69bfd79fc4",
+    "src/spectralbridge/pipelines/drone.py": "9c83851ab046cc98de94218a75ef236bd558f98c008554ec7fc5433092243920",
+    "src/spectralbridge/qa_plots.py": "ccbad2de30ef4bf5e39077ef4e133b37da5001bc4e2832dd07b16d0aa6cbbe9f",
+    "src/spectralbridge/radiometry.py": "eeb72705241f9f0756fe5378a73cdedc951ad60b1141b33c15627768e9212c5c",
+    "src/spectralbridge/topographic.py": "618ea9b51119dfe348768cb88e776cb47deba966750032b632991c320b6daa94"
+  },
+  "manifest_sha256": "24b412022192905afc7e0e827ad3096dc75d962d2060362649a99aa1ac4642b3",
+  "naming_style": "micasense",
+  "output_scale_factor": 10000.0,
+  "polygon_sha256": "da1f998fe0acdcdfcc2e9695c6aba30eb8ab250a48f4253ede17334d57b17f40",
+  "polygon_sources_sha256": "0e615a7332eb66c64205a37065681eacbd9210eb7ab4f2c0096e5d4cf536caef",
+  "registry_companion_sha256": null,
+  "registry_sha256": "48bdc4d874cb6dd9df84abb1d69ac8a356d710daadebcb485ed9a93f1fdfd0b0",
+  "run_id": "drone_2023_2024_calibrated_v1",
+  "schema_version": 1,
+  "scope": "pilot",
+  "targets": [
+    "Landsat_8_OLI"
+  ]
+}

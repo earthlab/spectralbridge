@@ -264,8 +264,10 @@ percent, and the plot names the extra draft brightness gain explicitly.
 
 ## Complete campaign preparation, library and delivery (2026-12-04)
 
-The production notebook now uses the campaign-wide UAS **half-diameter crown**
-GeoJSON selected by the user, rather than the local NIWO-only example. It pairs
+The production notebook combines the campaign AOP and UAS **half-diameter crown**
+GeoJSONs, preserving source attributes and hashes. The supplied datasets contain
+7,393 disjoint crowns. MRS1, MRS2 and CW1 have no crown overlap; they still
+produce flight products and contribute to raster-based bulk analysis. It pairs
 every exact location-catalog package with its original M300/M210 multispectral
 mosaic, original-year camera CSV and same-package terrain. MINI RGB mosaics are
 separate products and are not substituted for multispectral input.
@@ -372,3 +374,38 @@ registry and companion metadata, original supplied brightness JSON bytes, and
 source-bound acquisition-time override records. The per-flight contracts pin
 the H5/TIFF/sidecar file set and SHA-256 identities as well as camera and terrain;
 a changed file set or changed source bytes blocks execution until re-binding.
+
+### Explicit handling of flights without crown overlap
+
+The campaign runner requests `allow_no_polygon_overlap=True`. Such a flight
+retains the distinct `success_qa_only_no_polygon_overlap` status after all
+requested corrected/translated raster, model and QA artifacts pass validation.
+It contributes to raster-based bulk statistics and the coverage ledger, with no
+invented crown observations. The public `run_drone_pipeline()` default remains
+`False`, so callers requesting strict polygon extraction retain that contract.
+Missing raster/QA products and scientifically blocked corrections still fail.
+
+### Explicitly selected successful-flight subsets
+
+After the user chooses to exclude failed flights, `scripts/drone_vm_subset.py`
+provides `finalize_successful_subset()`. Supply the original campaign report,
+exact failed-package keys, the selection reason and a separate work/run ID.
+It rejects missing/extra exclusions, incomplete selected flights and changed
+source population/configuration identities. The original full campaign remains
+incomplete; the new report is complete only for its explicitly selected subset.
+
+The helper verifies the selected products, requires canonical bulk acceptance to
+match that exact population, and reads the original rasters/tables in place.
+Bulk uses its existing `on_invalid='exclude'` reporting, compact sufficient
+statistics and no ordinary pixel Parquet cache. Both intentional native and OLI
+crown libraries retain source provenance, and the coverage ledger retains
+successful flights without crown overlap. The subset membership and all failure
+reasons are archived alongside the source campaign configuration/report.
+
+After analysis, byte-identical individual-product copies are prepared only for
+the requested delivery. Their original source paths remain authoritative
+analytical provenance. Existing upload verification delivers those products,
+the libraries, bulk results and subset metadata; its completion receipt denotes
+completion of the selected subset, not the original full manifest. Scientific
+QA cautions and the distinction between application verification and empirical
+calibration remain unchanged.

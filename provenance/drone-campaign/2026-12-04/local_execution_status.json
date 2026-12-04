@@ -1,0 +1,14 @@
+{
+  "status": "all_flights_attempted_campaign_incomplete",
+  "attempted": 43,
+  "complete": 38,
+  "blocked_or_failed": 5,
+  "run_root": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70",
+  "summary": "local_execution_summary.json",
+  "value_verification": "local_value_verification.json",
+  "bulk": "Not run: full campaign completeness gate retained",
+  "delivery": "Not run: incomplete campaign must not be delivered as complete",
+  "next": "User explicitly excluded five failures. Successful subset bulk/library complete; verified delivery in progress. Original43-flight attempt remains incomplete.",
+  "investigation": "failure-investigation/README.md",
+  "successful_subset_result": "successful_subset_result.json"
+}

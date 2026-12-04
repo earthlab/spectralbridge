@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="RUBY" id="RUBY">
+	<SimpleField name="id" type="float"></SimpleField>
+	<SimpleField name="Descrip" type="string"></SimpleField>
+	<SimpleField name="Code" type="string"></SimpleField>
+</Schema>
+<Folder><name>RUBY</name>
+  <Placemark>
+	<description>FOURMILE</description>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#RUBY">
+		<SimpleData name="id">0</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>-105.516678743696,40.0380175863395 -105.516687605885,40.0370928640009 -105.518966567583,40.0370767116945 -105.518944396209,40.0380047184505 -105.516678743696,40.0380175863395</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+</Folder>
+</Document></kml>

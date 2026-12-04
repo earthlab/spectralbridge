@@ -1,0 +1,284 @@
+{
+  "bulk_products": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/bulk_products",
+  "bulk_status": "complete",
+  "cohort": {
+    "excluded_count": 5,
+    "exclusions": {
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage": {
+        "error": "RuntimeError: Flight has failed or scientifically blocked stages: BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+        "status": "blocked_or_failed"
+      },
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_1-07-29-24-ExportPackage": {
+        "error": "RuntimeError: Flight has failed or scientifically blocked stages: failed_other",
+        "status": "blocked_or_failed"
+      },
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_10-06-05-24-ExportPackage": {
+        "error": "RuntimeError: Flight has failed or scientifically blocked stages: failed_other",
+        "status": "blocked_or_failed"
+      },
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_22-06-05-24-ExportPackage": {
+        "error": "RuntimeError: Flight has failed or scientifically blocked stages: BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+        "status": "blocked_or_failed"
+      },
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_5-07-17-24-ExportPackage": {
+        "error": "RuntimeError: Flight has failed or scientifically blocked stages: BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+        "status": "blocked_or_failed"
+      }
+    },
+    "included_count": 38,
+    "included_packages": [
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS1-08-14-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW1-08-08-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW2-08-16-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW3-08-16-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH1-07-25-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH2-07-25-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/JC1-07-11-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/OR3-08-16-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W1-07-11-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W2-07-11-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67_1-07-07-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR2-06-28-23-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_2-07-29-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_3-07-29-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_5-07-31-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_6-07-29-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_7-07-29-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_19-07-05-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_4-07-05-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_15-07-16-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_26-07-16-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_30-07-17-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_31-07-17-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_35-07-17-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_19-07-03-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_2-06-28-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_36-06-25-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_37-07-03-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_8-06-28-24-ExportPackage",
+      "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_9-06-28-24-ExportPackage"
+    ],
+    "original_requested_count": 43,
+    "population_scope": "user_selected_successful_subset",
+    "reason": "User instruction 2026-12-04: let's just exclude the ones with errors and run the bulk drone pipeline",
+    "source_configuration_sha256": "744110c20f1d23966c79ae03962ac70d6c4b1f054226738c3dace700490da1eb",
+    "source_report_sha256": "36d8db54df194ab2dbb0beb61830b743ccd5f7b5debdfbd7ebfa956427556672",
+    "source_run_root": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70",
+    "source_signature": "90a2a872b2796d7052e0c0bc32a5110f9249e20ecae6e66f30e6ce34b4a1b9cb"
+  },
+  "completion_semantics": "Complete only for explicitly selected successful subset; original full campaign remains incomplete",
+  "flight_products": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products",
+  "flights": {
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_AOP-GORDON-08-14-23-ExportPackage/AOP_GORDON_20230814",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_AOP-GORDON-08-14-23-ExportPackage/AOP_GORDON_20230814",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS1-08-14-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_AOP-MRS1-08-14-23-ExportPackage/AOP_MRS1_20230814",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_AOP-MRS1-08-14-23-ExportPackage/AOP_MRS1_20230814",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_AOP-MRS2-08-14-23-ExportPackage/AOP_MRS2_20230814",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_AOP-MRS2-08-14-23-ExportPackage/AOP_MRS2_20230814",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW1-08-08-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_CW1-08-08-23-ExportPackage/CW1_20230808",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_CW1-08-08-23-ExportPackage/CW1_20230808",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW2-08-16-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_CW2-08-16-23-ExportPackage/CW2_20230816",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_CW2-08-16-23-ExportPackage/CW2_20230816",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW3-08-16-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_CW3-08-16-23-ExportPackage/CW3_20230816",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_CW3-08-16-23-ExportPackage/CW3_20230816",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH1-07-25-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_GAH1-07-25-23-ExportPackage/GAH1_20230725",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_GAH1-07-25-23-ExportPackage/GAH1_20230725",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH2-07-25-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_GAH2-07-25-23-ExportPackage/GAH2_20230725",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_GAH2-07-25-23-ExportPackage/GAH2_20230725",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/JC1-07-11-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_JC1-07-11-23-ExportPackage/JC1_20230711",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_JC1-07-11-23-ExportPackage/JC1_20230711",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/OR3-08-16-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_OR3-08-16-23-ExportPackage/OR3_20230816",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_OR3-08-16-23-ExportPackage/OR3_20230816",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W1-07-11-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SH67W1-07-11-23-ExportPackage/SH67W1_20230711",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_SH67W1-07-11-23-ExportPackage/SH67W1_20230711",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W2-07-11-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SH67W2-07-11-23-ExportPackage/SH67W2_20230711",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_SH67W2-07-11-23-ExportPackage/SH67W2_20230711",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67_1-07-07-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SH67_1-07-07-23-ExportPackage/SH67_1_20230707",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_SH67_1-07-07-23-ExportPackage/SH67_1_20230707",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SPR1-06-28-23-ExportPackage/SPR1_20230628",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_SPR1-06-28-23-ExportPackage/SPR1_20230628",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR2-06-28-23-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SPR2-06-28-23-ExportPackage/SPR2_20230628",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2023_SPR2-06-28-23-ExportPackage/SPR2_20230628",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_2-07-29-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_2-07-29-24-ExportPackage/beartoothManual_2_20240729",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_beartoothManual_2-07-29-24-ExportPackage/beartoothManual_2_20240729",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_3-07-29-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_3-07-29-24-ExportPackage/beartoothManual_3_20240729",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_beartoothManual_3-07-29-24-ExportPackage/beartoothManual_3_20240729",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_5-07-31-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_5-07-31-24-ExportPackage/beartoothManual_5_20240731",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_beartoothManual_5-07-31-24-ExportPackage/beartoothManual_5_20240731",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_6-07-29-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_6-07-29-24-ExportPackage/beartoothManual_6_20240729",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_beartoothManual_6-07-29-24-ExportPackage/beartoothManual_6_20240729",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_7-07-29-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_7-07-29-24-ExportPackage/beartoothManual_7_20240729",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_beartoothManual_7-07-29-24-ExportPackage/beartoothManual_7_20240729",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_19-07-05-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_hoodRiver_19-07-05-24-ExportPackage/hoodRiver_19_20240705",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_hoodRiver_19-07-05-24-ExportPackage/hoodRiver_19_20240705",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_4-07-05-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_hoodRiver_4-07-05-24-ExportPackage/hoodRiver_4_20240705",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_hoodRiver_4-07-05-24-ExportPackage/hoodRiver_4_20240705",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_13-07-16-24-ExportPackage/mtst_13_20240716",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_mtst_13-07-16-24-ExportPackage/mtst_13_20240716",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_15-07-16-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_15-07-16-24-ExportPackage/mtst_15_20240716",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_mtst_15-07-16-24-ExportPackage/mtst_15_20240716",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_26-07-16-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_26-07-16-24-ExportPackage/mtst_26_20240716",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_mtst_26-07-16-24-ExportPackage/mtst_26_20240716",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_30-07-17-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_30-07-17-24-ExportPackage/mtst_30_20240717",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_mtst_30-07-17-24-ExportPackage/mtst_30_20240717",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_31-07-17-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_31-07-17-24-ExportPackage/mtst_31_20240717",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_mtst_31-07-17-24-ExportPackage/mtst_31_20240717",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_35-07-17-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_35-07-17-24-ExportPackage/mtst_35_20240717",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_mtst_35-07-17-24-ExportPackage/mtst_35_20240717",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_19-07-03-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_19-07-03-24-ExportPackage/sistersRanger_19_20240703",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_sistersRanger_19-07-03-24-ExportPackage/sistersRanger_19_20240703",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_2-06-28-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_2-06-28-24-ExportPackage/sistersRanger_2_20240628",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_sistersRanger_2-06-28-24-ExportPackage/sistersRanger_2_20240628",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_36-06-25-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_36-06-25-24-ExportPackage/sistersRanger_36_20240625",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_sistersRanger_36-06-25-24-ExportPackage/sistersRanger_36_20240625",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_37-07-03-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_37-07-03-24-ExportPackage/sistersRanger_37_20240703",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_sistersRanger_37-07-03-24-ExportPackage/sistersRanger_37_20240703",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6_20240625",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6_20240625",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_8-06-28-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_8-06-28-24-ExportPackage/sistersRanger_8_20240628",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_sistersRanger_8-06-28-24-ExportPackage/sistersRanger_8_20240628",
+      "status": "complete"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_9-06-28-24-ExportPackage": {
+      "authoritative_source_flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_9-06-28-24-ExportPackage/sistersRanger_9_20240628",
+      "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/flight_products/2024_sistersRanger_9-06-28-24-ExportPackage/sistersRanger_9_20240628",
+      "status": "complete"
+    }
+  },
+  "output_scale_factor": 10000.0,
+  "population_scope": "user_selected_successful_subset",
+  "run_root": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c",
+  "scope": "campaign",
+  "signature": "7e506408727faa7ce0fb7a4e690c607b2102b85d7c9a096657e98e981f5e4d2c",
+  "spectral_libraries": {
+    "native": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/bulk_products/spectral_library/drone_native_polygon_spectral_library.parquet",
+    "oli": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_successful38_of43/7e506408727faa7c/bulk_products/spectral_library/drone_oli_polygon_spectral_library.parquet"
+  },
+  "status": "complete",
+  "targets": [
+    "Landsat_8_OLI"
+  ]
+}

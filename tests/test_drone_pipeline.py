@@ -3280,3 +3280,37 @@ def test_drone_rejects_incompatible_completed_brdf_without_overwriting(tmp_path,
         apply_drone_corrections(cube=cube,envi_img=raw,envi_hdr=raw_hdr,corrected_stem=stem,
                                 apply_topo=False,apply_brdf=True,overwrite=False)
     assert (img.read_bytes(),hdr.read_bytes()) == before
+
+
+@pytest.mark.parametrize('allow,missing_raster,expected', [
+    (False, False, 'failed_other'),
+    (True, False, 'success_qa_only_no_polygon_overlap'),
+    (True, True, 'failed_other'),
+])
+def test_no_crown_completion_is_explicit_and_preserves_other_requirements(
+    tmp_path, monkeypatch, allow, missing_raster, expected
+):
+    drone = import_module('spectralbridge.pipelines.drone')
+    audit = dict(status='success_qa_only_no_polygon_overlap', flight_stem='TEST_20230814',
+                 input_source_path='source.tif', expected_translation_sensors=['Landsat_8_OLI'],
+                 flags={'topo_applied': True, 'brdf_applied': True})
+    results = dict(qa_summary={'files': [audit]}, processed=[], failed=[], blocked=[])
+    seen = []
+
+    def invalid(contract):
+        names = {item.name for item in contract}
+        seen.append(names)
+        missing = sorted(names & {'polygon_index', 'polygon_library', 'translated_library_Landsat_8_OLI'})
+        return missing + (['corrected_native'] if missing_raster else [])
+
+    monkeypatch.setattr(drone, '_invalid_drone_outputs', invalid)
+    monkeypatch.setattr(drone, '_write_drone_audit_json', lambda audit: None)
+    drone._reconcile_drone_completion(
+        results, output_dir=tmp_path, extraction_mode='polygon', apply_topo=True,
+        apply_brdf=True, apply_translation=True, report_valid=True, allow_no_polygon_overlap=allow,
+    )
+    assert audit['status'] == expected
+    assert 'corrected_native' in seen[0] and 'translated_Landsat_8_OLI' in seen[0]
+    assert ('polygon_library' in seen[0]) is (not allow)
+    assert results['qa_summary']['success_count'] == int(expected != 'failed_other')
+    assert results['qa_summary']['success_qa_only_no_polygon_overlap_count'] == int(expected != 'failed_other')

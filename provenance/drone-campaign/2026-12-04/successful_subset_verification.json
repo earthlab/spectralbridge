@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "signature": "7e506408727faa7ce0fb7a4e690c607b2102b85d7c9a096657e98e981f5e4d2c",
+  "accepted_flights": 38,
+  "excluded_flights": 5,
+  "source_raster_observations": 74801459,
+  "libraries": {
+    "native": {
+      "rows": 320663,
+      "flights_with_crowns": 35
+    },
+    "oli": {
+      "rows": 320663,
+      "flights_with_crowns": 35
+    }
+  },
+  "candidate_fits_checked": 15,
+  "coefficient_check": "Reproduces registry affine coefficients composed with supplied brightness gain; application verification only",
+  "cohort_source": "input_metadata/cohort_membership.json"
+}

@@ -10,5 +10,18 @@
     "EPSG:5070": 26
   },
   "source_metadata_bound": true,
-  "status": "ready_for_current_pilot"
+  "status": "local_campaign_attempted_incomplete",
+  "pilot_verification": "current_pilot_evidence/verification.json",
+  "campaign_processed": false,
+  "products_uploaded": false,
+  "crown_features": 7393,
+  "flights_without_crown_overlap": [
+    "MRS1",
+    "MRS2",
+    "CW1"
+  ],
+  "campaign_attempted": true,
+  "completed_flights": 38,
+  "failed_flights": 5,
+  "local_execution_summary": "local_execution_summary.json"
 }

@@ -56172,3 +56172,93 @@ Model: Not recorded
 ```text
 continue
 ```
+
+## 2026-12-04 - CyVerse campaign notebook
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+can you put that all into a notebook for me to run in cyverse?
+```
+
+## 2026-12-04 - CyVerse repository discovery error
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+\--------------------------------------------------------------------------- StopIteration                             Traceback (most recent call last) Cell In[1], line 7&#x20;**&#x20;     4** **import** **subprocess**&#x20;**&#x20;     5** **import** **sys** ----> 7 REPO = next(path **for** path **in** (Path.cwd().resolve(), \*Path.cwd().resolve().parents)&#x20;**&#x20;     8**             **if** (path [/](https://a99c6589a.cyverse.run/) 'src[/spectralbridge](https://a99c6589a.cyverse.run/spectralbridge)').is_dir() **and** (path [/](https://a99c6589a.cyverse.run/) 'pyproject.toml').is_file())&#x20;**&#x20;     9** WORK = Path.home() [/](https://a99c6589a.cyverse.run/) 'data[/spectralbridge_drone](https://a99c6589a.cyverse.run/spectralbridge_drone)'  # Set to your persistent VM disk.&#x20;**&#x20;    10** RUN_ID = 'drone_2023_2024_calibrated_v1'  StopIteration: 
+```
+
+## 2026-12-04 - Deliver full corrected CyVerse notebook
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+give me the full notebook with that correction
+```
+
+## 2026-12-04 - Add repository search to full CyVerse notebook
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+give me the full notebook with that change
+```
+
+## 2026-12-04 - Package missing CyVerse source checkout
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+\--------------------------------------------------------------------------- FileNotFoundError                         Traceback (most recent call last) Cell In[2], line 26&#x20;**&#x20;    17**             **return** candidate&#x20;**&#x20;    18**     **raise** **FileNotFoundError**(&#x20;**&#x20;    19**         f'SpectralBridge source checkout not found. Notebook working directory: **{**&#x63;urren&#x74;**}**. '&#x20;**&#x20;    20**         'Set REPO above to the actual full repository directory on this VM, '    (...)&#x20;**&#x20;    23**         '(including src[/](https://a99c6589a.cyverse.run/), scripts[/](https://a99c6589a.cyverse.run/) and provenance[/](https://a99c6589a.cyverse.run/)) first.'&#x20;**&#x20;    24**     ) ---> 26 REPO = find_repository(REPO)&#x20;**&#x20;    27** WORK = Path.home() [/](https://a99c6589a.cyverse.run/) 'data[/spectralbridge_drone](https://a99c6589a.cyverse.run/spectralbridge_drone)'  # Set to your persistent VM disk.&#x20;**&#x20;    28** RUN_ID = 'drone_2023_2024_calibrated_v1'  Cell In[2], line 18, in find_repository(configured)&#x20;**&#x20;    15**     **if** ((candidate [/](https://a99c6589a.cyverse.run/) 'src[/spectralbridge](https://a99c6589a.cyverse.run/spectralbridge)').is_dir()&#x20;**&#x20;    16**             **and** (candidate [/](https://a99c6589a.cyverse.run/) 'pyproject.toml').is_file()):&#x20;**&#x20;    17**         **return** candidate ---> 18 **raise** **FileNotFoundError**(&#x20;**&#x20;    19**     f'SpectralBridge source checkout not found. Notebook working directory: **{**&#x63;urren&#x74;**}**. '&#x20;**&#x20;    20**     'Set REPO above to the actual full repository directory on this VM, '&#x20;**&#x20;    21**     'or open the notebook from inside that checkout. '&#x20;**&#x20;    22**     'If only the notebook was uploaded, transfer the matching full checkout '&#x20;**&#x20;    23**     '(including src[/](https://a99c6589a.cyverse.run/), scripts[/](https://a99c6589a.cyverse.run/) and provenance[/](https://a99c6589a.cyverse.run/)) first.'&#x20;**&#x20;    24** )  FileNotFoundError: SpectralBridge source checkout not found. Notebook working directory: [/home/jovyan/data-store.](https://a99c6589a.cyverse.run/lab/tree/) Set REPO above to the actual full repository directory on this VM, or open the notebook from inside that checkout. If only the notebook was uploaded, transfer the matching full checkout (including src[/](https://a99c6589a.cyverse.run/), scripts[/](https://a99c6589a.cyverse.run/) and provenance[/](https://a99c6589a.cyverse.run/)) first.
+```
+
+## 2026-12-04 - Execute drone campaign locally
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+can you just run them locally?
+```
+
+## 2026-12-04 - Diagnose five local campaign failures
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+how do i get those 5 to not fail?
+```
+
+## 2026-12-04 - Investigate five campaign failures
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+investigate
+```
+
+## 2026-12-04 - Run successful-flight drone bulk cohort
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+let's just exclude the ones with errors and run the bulk drone pipeline
+```
+
+## 2026-12-04 - Continue successful drone cohort delivery
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+continue
+```

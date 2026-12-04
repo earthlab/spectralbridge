@@ -1,0 +1,1572 @@
+{
+  "status": "pass",
+  "completed_flights": 38,
+  "campaign_signature": "90a2a872b2796d7052e0c0bc32a5110f9249e20ecae6e66f30e6ce34b4a1b9cb",
+  "rtol": 2e-06,
+  "atol": 2e-07,
+  "checks": [
+    {
+      "flight_id": "AOP_GOLDHILL_20230814",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 6177148,
+          "maximum_absolute_physical_reflectance_error": 1.9020081207798967e-06
+        },
+        {
+          "band": 2,
+          "valid_pixels": 6177148,
+          "maximum_absolute_physical_reflectance_error": 1.5334202938532826e-06
+        },
+        {
+          "band": 3,
+          "valid_pixels": 6177148,
+          "maximum_absolute_physical_reflectance_error": 1.6050879523277217e-06
+        },
+        {
+          "band": 4,
+          "valid_pixels": 6177148,
+          "maximum_absolute_physical_reflectance_error": 1.333246295587287e-06
+        },
+        {
+          "band": 5,
+          "valid_pixels": 6177148,
+          "maximum_absolute_physical_reflectance_error": 1.0769787617270765e-07
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__polygons.parquet",
+          "rows": 143105,
+          "maximum_absolute_physical_reflectance_error": 6.216168415562606e-07
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 143105,
+          "maximum_absolute_physical_reflectance_error": 3.768920908697737e-07
+        }
+      ]
+    },
+    {
+      "flight_id": "AOP_GORDON_20230814",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 4961033,
+          "maximum_absolute_physical_reflectance_error": 9.28186238091655e-07
+        },
+        {
+          "band": 2,
+          "valid_pixels": 4961033,
+          "maximum_absolute_physical_reflectance_error": 1.8695507808530465e-06
+        },
+        {
+          "band": 3,
+          "valid_pixels": 4961033,
+          "maximum_absolute_physical_reflectance_error": 1.5477894059756636e-06
+        },
+        {
+          "band": 4,
+          "valid_pixels": 4961033,
+          "maximum_absolute_physical_reflectance_error": 1.9274126294988037e-06
+        },
+        {
+          "band": 5,
+          "valid_pixels": 4961033,
+          "maximum_absolute_physical_reflectance_error": 9.607375839326693e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_AOP-GORDON-08-14-23-ExportPackage/AOP_GORDON_20230814/AOP_GORDON_20230814__polygons.parquet",
+          "rows": 29708,
+          "maximum_absolute_physical_reflectance_error": 5.8986246553871524e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_AOP-GORDON-08-14-23-ExportPackage/AOP_GORDON_20230814/AOP_GORDON_20230814_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 29708,
+          "maximum_absolute_physical_reflectance_error": 7.705688442882774e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "AOP_MRS1_20230814",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 3287161,
+          "maximum_absolute_physical_reflectance_error": 4.732377559268919e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 3287161,
+          "maximum_absolute_physical_reflectance_error": 5.028815758256755e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 3287161,
+          "maximum_absolute_physical_reflectance_error": 6.216770098710356e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 3287161,
+          "maximum_absolute_physical_reflectance_error": 5.789506080100537e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 3287161,
+          "maximum_absolute_physical_reflectance_error": 1.1851775150173438e-07
+        }
+      ],
+      "tables": []
+    },
+    {
+      "flight_id": "AOP_MRS2_20230814",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 3093847,
+          "maximum_absolute_physical_reflectance_error": 3.83234039502689e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 3093847,
+          "maximum_absolute_physical_reflectance_error": 4.2426144181151315e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 3093847,
+          "maximum_absolute_physical_reflectance_error": 6.22315924347916e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 3093847,
+          "maximum_absolute_physical_reflectance_error": 5.691141874430983e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 3093847,
+          "maximum_absolute_physical_reflectance_error": 1.1174911773714769e-07
+        }
+      ],
+      "tables": []
+    },
+    {
+      "flight_id": "CW1_20230808",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 2255080,
+          "maximum_absolute_physical_reflectance_error": 3.6164865685472947e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 2255080,
+          "maximum_absolute_physical_reflectance_error": 4.1359782598782147e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 2255080,
+          "maximum_absolute_physical_reflectance_error": 5.1980927284756007e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 2255080,
+          "maximum_absolute_physical_reflectance_error": 5.367733596495228e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 2255080,
+          "maximum_absolute_physical_reflectance_error": 1.3009018895449032e-07
+        }
+      ],
+      "tables": []
+    },
+    {
+      "flight_id": "CW2_20230816",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 3737126,
+          "maximum_absolute_physical_reflectance_error": 3.082067417947698e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 3737126,
+          "maximum_absolute_physical_reflectance_error": 4.648439069776522e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 3737126,
+          "maximum_absolute_physical_reflectance_error": 5.364566985077701e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 3737126,
+          "maximum_absolute_physical_reflectance_error": 8.692882165206584e-07
+        },
+        {
+          "band": 5,
+          "valid_pixels": 3737126,
+          "maximum_absolute_physical_reflectance_error": 7.162017945372412e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_CW2-08-16-23-ExportPackage/CW2_20230816/CW2_20230816__polygons.parquet",
+          "rows": 5667,
+          "maximum_absolute_physical_reflectance_error": 2.4002045406756878e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_CW2-08-16-23-ExportPackage/CW2_20230816/CW2_20230816_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 5667,
+          "maximum_absolute_physical_reflectance_error": 2.4318695113212385e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "CW3_20230816",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 3849854,
+          "maximum_absolute_physical_reflectance_error": 3.0819931579051385e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 3849854,
+          "maximum_absolute_physical_reflectance_error": 3.867201656126973e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 3849854,
+          "maximum_absolute_physical_reflectance_error": 4.5742972876183785e-07
+        },
+        {
+          "band": 4,
+          "valid_pixels": 3849854,
+          "maximum_absolute_physical_reflectance_error": 3.420143168675338e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 3849854,
+          "maximum_absolute_physical_reflectance_error": 6.7895093707193155e-06
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_CW3-08-16-23-ExportPackage/CW3_20230816/CW3_20230816__polygons.parquet",
+          "rows": 334,
+          "maximum_absolute_physical_reflectance_error": 3.778561952216819e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_CW3-08-16-23-ExportPackage/CW3_20230816/CW3_20230816_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 334,
+          "maximum_absolute_physical_reflectance_error": 2.4557113675882647e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "GAH1_20230725",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 3826174,
+          "maximum_absolute_physical_reflectance_error": 2.725161494243622e-07
+        },
+        {
+          "band": 2,
+          "valid_pixels": 3826174,
+          "maximum_absolute_physical_reflectance_error": 3.274682427445441e-07
+        },
+        {
+          "band": 3,
+          "valid_pixels": 3826174,
+          "maximum_absolute_physical_reflectance_error": 2.858871932520657e-07
+        },
+        {
+          "band": 4,
+          "valid_pixels": 3826174,
+          "maximum_absolute_physical_reflectance_error": 2.7027500681953143e-07
+        },
+        {
+          "band": 5,
+          "valid_pixels": 3826174,
+          "maximum_absolute_physical_reflectance_error": 2.856419012431388e-07
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_GAH1-07-25-23-ExportPackage/GAH1_20230725/GAH1_20230725__polygons.parquet",
+          "rows": 2861,
+          "maximum_absolute_physical_reflectance_error": 9.839236736475243e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_GAH1-07-25-23-ExportPackage/GAH1_20230725/GAH1_20230725_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 2861,
+          "maximum_absolute_physical_reflectance_error": 9.88006592095303e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "GAH2_20230725",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 811758,
+          "maximum_absolute_physical_reflectance_error": 6.006905273192586e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 811758,
+          "maximum_absolute_physical_reflectance_error": 7.178400246443672e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 811758,
+          "maximum_absolute_physical_reflectance_error": 6.994871903920341e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 811758,
+          "maximum_absolute_physical_reflectance_error": 1.1235347863181033e-07
+        },
+        {
+          "band": 5,
+          "valid_pixels": 811758,
+          "maximum_absolute_physical_reflectance_error": 1.169912806631146e-07
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_GAH2-07-25-23-ExportPackage/GAH2_20230725/GAH2_20230725__polygons.parquet",
+          "rows": 1008,
+          "maximum_absolute_physical_reflectance_error": 4.21814621009986e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_GAH2-07-25-23-ExportPackage/GAH2_20230725/GAH2_20230725_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 1008,
+          "maximum_absolute_physical_reflectance_error": 4.6157836997018364e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "JC1_20230711",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 3339334,
+          "maximum_absolute_physical_reflectance_error": 5.089063172647457e-06
+        },
+        {
+          "band": 2,
+          "valid_pixels": 3339334,
+          "maximum_absolute_physical_reflectance_error": 7.138284146890328e-06
+        },
+        {
+          "band": 3,
+          "valid_pixels": 3339334,
+          "maximum_absolute_physical_reflectance_error": 3.9064433954294486e-07
+        },
+        {
+          "band": 4,
+          "valid_pixels": 3339334,
+          "maximum_absolute_physical_reflectance_error": 7.821002114383191e-06
+        },
+        {
+          "band": 5,
+          "valid_pixels": 3339334,
+          "maximum_absolute_physical_reflectance_error": 2.734956556782464e-07
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_JC1-07-11-23-ExportPackage/JC1_20230711/JC1_20230711__polygons.parquet",
+          "rows": 5692,
+          "maximum_absolute_physical_reflectance_error": 1.027435065914517e-07
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_JC1-07-11-23-ExportPackage/JC1_20230711/JC1_20230711_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 5692,
+          "maximum_absolute_physical_reflectance_error": 1.0375976566834311e-07
+        }
+      ]
+    },
+    {
+      "flight_id": "OR3_20230816",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1840820,
+          "maximum_absolute_physical_reflectance_error": 4.2968160640644015e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1840820,
+          "maximum_absolute_physical_reflectance_error": 4.975150524888505e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1840820,
+          "maximum_absolute_physical_reflectance_error": 4.985430224202503e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1840820,
+          "maximum_absolute_physical_reflectance_error": 5.417106779814773e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1840820,
+          "maximum_absolute_physical_reflectance_error": 1.1928293097707154e-07
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_OR3-08-16-23-ExportPackage/OR3_20230816/OR3_20230816__polygons.parquet",
+          "rows": 6038,
+          "maximum_absolute_physical_reflectance_error": 2.60770320892334e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_OR3-08-16-23-ExportPackage/OR3_20230816/OR3_20230816_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 6038,
+          "maximum_absolute_physical_reflectance_error": 2.517700198323425e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "SH67W1_20230711",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 3765374,
+          "maximum_absolute_physical_reflectance_error": 7.7889434013656e-07
+        },
+        {
+          "band": 2,
+          "valid_pixels": 3765374,
+          "maximum_absolute_physical_reflectance_error": 6.186281797937454e-07
+        },
+        {
+          "band": 3,
+          "valid_pixels": 3765374,
+          "maximum_absolute_physical_reflectance_error": 5.690404419889106e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 3765374,
+          "maximum_absolute_physical_reflectance_error": 1.3179618036929241e-06
+        },
+        {
+          "band": 5,
+          "valid_pixels": 3765374,
+          "maximum_absolute_physical_reflectance_error": 7.554708025825363e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SH67W1-07-11-23-ExportPackage/SH67W1_20230711/SH67W1_20230711__polygons.parquet",
+          "rows": 9500,
+          "maximum_absolute_physical_reflectance_error": 2.5738030706712323e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SH67W1-07-11-23-ExportPackage/SH67W1_20230711/SH67W1_20230711_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 9500,
+          "maximum_absolute_physical_reflectance_error": 2.4366378803541977e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "SH67W2_20230711",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 3803487,
+          "maximum_absolute_physical_reflectance_error": 3.569729886687689e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 3803487,
+          "maximum_absolute_physical_reflectance_error": 3.8273557489976184e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 3803487,
+          "maximum_absolute_physical_reflectance_error": 3.4833947448742464e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 3803487,
+          "maximum_absolute_physical_reflectance_error": 4.445640794381589e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 3803487,
+          "maximum_absolute_physical_reflectance_error": 6.587561962589916e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SH67W2-07-11-23-ExportPackage/SH67W2_20230711/SH67W2_20230711__polygons.parquet",
+          "rows": 3399,
+          "maximum_absolute_physical_reflectance_error": 1.996196807851902e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SH67W2-07-11-23-ExportPackage/SH67W2_20230711/SH67W2_20230711_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 3399,
+          "maximum_absolute_physical_reflectance_error": 2.2888183626168512e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "SH67_1_20230707",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 2001035,
+          "maximum_absolute_physical_reflectance_error": 3.365772635599562e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 2001035,
+          "maximum_absolute_physical_reflectance_error": 3.990875424575435e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 2001035,
+          "maximum_absolute_physical_reflectance_error": 3.470543125105863e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 2001035,
+          "maximum_absolute_physical_reflectance_error": 4.440390355409107e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 2001035,
+          "maximum_absolute_physical_reflectance_error": 1.078784435115665e-07
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SH67_1-07-07-23-ExportPackage/SH67_1_20230707/SH67_1_20230707__polygons.parquet",
+          "rows": 5337,
+          "maximum_absolute_physical_reflectance_error": 2.6639550954055125e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SH67_1-07-07-23-ExportPackage/SH67_1_20230707/SH67_1_20230707_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 5337,
+          "maximum_absolute_physical_reflectance_error": 4.014968879584302e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "SPR1_20230628",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1828933,
+          "maximum_absolute_physical_reflectance_error": 8.40358672427044e-07
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1828933,
+          "maximum_absolute_physical_reflectance_error": 5.808236771542852e-07
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1828933,
+          "maximum_absolute_physical_reflectance_error": 2.086793395861264e-07
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1828933,
+          "maximum_absolute_physical_reflectance_error": 3.3174457456652817e-06
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1828933,
+          "maximum_absolute_physical_reflectance_error": 1.0497447833213158e-07
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SPR1-06-28-23-ExportPackage/SPR1_20230628/SPR1_20230628__polygons.parquet",
+          "rows": 12914,
+          "maximum_absolute_physical_reflectance_error": 3.630667932963405e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SPR1-06-28-23-ExportPackage/SPR1_20230628/SPR1_20230628_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 12914,
+          "maximum_absolute_physical_reflectance_error": 4.034042355716139e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "SPR2_20230628",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1991600,
+          "maximum_absolute_physical_reflectance_error": 3.4768055628964234e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1991600,
+          "maximum_absolute_physical_reflectance_error": 4.037095094333587e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1991600,
+          "maximum_absolute_physical_reflectance_error": 4.751455096041468e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1991600,
+          "maximum_absolute_physical_reflectance_error": 3.593381864286371e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1991600,
+          "maximum_absolute_physical_reflectance_error": 1.1166968261200338e-07
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SPR2-06-28-23-ExportPackage/SPR2_20230628/SPR2_20230628__polygons.parquet",
+          "rows": 7519,
+          "maximum_absolute_physical_reflectance_error": 3.680959348439927e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2023_SPR2-06-28-23-ExportPackage/SPR2_20230628/SPR2_20230628_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 7519,
+          "maximum_absolute_physical_reflectance_error": 4.253387453356794e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "beartoothManual_2_20240729",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1058698,
+          "maximum_absolute_physical_reflectance_error": 1.4210618404231212e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1058698,
+          "maximum_absolute_physical_reflectance_error": 1.379721803473899e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1058698,
+          "maximum_absolute_physical_reflectance_error": 3.1445977280442072e-09
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1058698,
+          "maximum_absolute_physical_reflectance_error": 1.6760579146790633e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1058698,
+          "maximum_absolute_physical_reflectance_error": 6.609978051019816e-09
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_2-07-29-24-ExportPackage/beartoothManual_2_20240729/beartoothManual_2_20240729__polygons.parquet",
+          "rows": 1193,
+          "maximum_absolute_physical_reflectance_error": 2.6524066970567972e-09
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_2-07-29-24-ExportPackage/beartoothManual_2_20240729/beartoothManual_2_20240729_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 1193,
+          "maximum_absolute_physical_reflectance_error": 2.6166439084929216e-09
+        }
+      ]
+    },
+    {
+      "flight_id": "beartoothManual_3_20240729",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 810590,
+          "maximum_absolute_physical_reflectance_error": 1.4615464203476813e-09
+        },
+        {
+          "band": 2,
+          "valid_pixels": 810590,
+          "maximum_absolute_physical_reflectance_error": 1.854219642410948e-09
+        },
+        {
+          "band": 3,
+          "valid_pixels": 810590,
+          "maximum_absolute_physical_reflectance_error": 9.536094474835166e-10
+        },
+        {
+          "band": 4,
+          "valid_pixels": 810590,
+          "maximum_absolute_physical_reflectance_error": 1.893259746893472e-09
+        },
+        {
+          "band": 5,
+          "valid_pixels": 810590,
+          "maximum_absolute_physical_reflectance_error": 3.23763856696635e-09
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_3-07-29-24-ExportPackage/beartoothManual_3_20240729/beartoothManual_3_20240729__polygons.parquet",
+          "rows": 6995,
+          "maximum_absolute_physical_reflectance_error": 1.3923272500215855e-09
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_3-07-29-24-ExportPackage/beartoothManual_3_20240729/beartoothManual_3_20240729_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 6995,
+          "maximum_absolute_physical_reflectance_error": 1.4483928674480229e-09
+        }
+      ]
+    },
+    {
+      "flight_id": "beartoothManual_5_20240731",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 874935,
+          "maximum_absolute_physical_reflectance_error": 3.5414672999722896e-09
+        },
+        {
+          "band": 2,
+          "valid_pixels": 874935,
+          "maximum_absolute_physical_reflectance_error": 7.442891920839134e-09
+        },
+        {
+          "band": 3,
+          "valid_pixels": 874935,
+          "maximum_absolute_physical_reflectance_error": 3.4074485628921014e-09
+        },
+        {
+          "band": 4,
+          "valid_pixels": 874935,
+          "maximum_absolute_physical_reflectance_error": 2.362921985854527e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 874935,
+          "maximum_absolute_physical_reflectance_error": 6.678048725117236e-09
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_5-07-31-24-ExportPackage/beartoothManual_5_20240731/beartoothManual_5_20240731__polygons.parquet",
+          "rows": 2048,
+          "maximum_absolute_physical_reflectance_error": 2.651242538009857e-09
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_5-07-31-24-ExportPackage/beartoothManual_5_20240731/beartoothManual_5_20240731_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 2048,
+          "maximum_absolute_physical_reflectance_error": 2.765655517100729e-09
+        }
+      ]
+    },
+    {
+      "flight_id": "beartoothManual_6_20240729",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1108582,
+          "maximum_absolute_physical_reflectance_error": 1.2899905066365847e-07
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1108582,
+          "maximum_absolute_physical_reflectance_error": 1.4303521289615873e-07
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1108582,
+          "maximum_absolute_physical_reflectance_error": 1.284526098821459e-07
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1108582,
+          "maximum_absolute_physical_reflectance_error": 3.3049373016069694e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1108582,
+          "maximum_absolute_physical_reflectance_error": 6.550845955966e-09
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_6-07-29-24-ExportPackage/beartoothManual_6_20240729/beartoothManual_6_20240729__polygons.parquet",
+          "rows": 840,
+          "maximum_absolute_physical_reflectance_error": 2.3592729159194192e-09
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_6-07-29-24-ExportPackage/beartoothManual_6_20240729/beartoothManual_6_20240729_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 840,
+          "maximum_absolute_physical_reflectance_error": 2.28881836400463e-09
+        }
+      ]
+    },
+    {
+      "flight_id": "beartoothManual_7_20240729",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1027294,
+          "maximum_absolute_physical_reflectance_error": 7.286707251474844e-09
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1027294,
+          "maximum_absolute_physical_reflectance_error": 1.0310178079342425e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1027294,
+          "maximum_absolute_physical_reflectance_error": 3.6842089344568674e-09
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1027294,
+          "maximum_absolute_physical_reflectance_error": 9.80492249613718e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1027294,
+          "maximum_absolute_physical_reflectance_error": 2.564843470942435e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_7-07-29-24-ExportPackage/beartoothManual_7_20240729/beartoothManual_7_20240729__polygons.parquet",
+          "rows": 2570,
+          "maximum_absolute_physical_reflectance_error": 4.547648133068627e-09
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_7-07-29-24-ExportPackage/beartoothManual_7_20240729/beartoothManual_7_20240729_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 2570,
+          "maximum_absolute_physical_reflectance_error": 5.316734316695992e-09
+        }
+      ]
+    },
+    {
+      "flight_id": "hoodRiver_19_20240705",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1169724,
+          "maximum_absolute_physical_reflectance_error": 5.05507657067028e-07
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1169724,
+          "maximum_absolute_physical_reflectance_error": 1.104067989032842e-06
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1169724,
+          "maximum_absolute_physical_reflectance_error": 7.803487136470721e-07
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1169724,
+          "maximum_absolute_physical_reflectance_error": 2.5134030607887325e-06
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1169724,
+          "maximum_absolute_physical_reflectance_error": 8.799644379831051e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_hoodRiver_19-07-05-24-ExportPackage/hoodRiver_19_20240705/hoodRiver_19_20240705__polygons.parquet",
+          "rows": 1931,
+          "maximum_absolute_physical_reflectance_error": 2.4292618083787687e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_hoodRiver_19-07-05-24-ExportPackage/hoodRiver_19_20240705/hoodRiver_19_20240705_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 1931,
+          "maximum_absolute_physical_reflectance_error": 2.5463104291745253e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "hoodRiver_4_20240705",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1107840,
+          "maximum_absolute_physical_reflectance_error": 1.4440640250246162e-07
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1107840,
+          "maximum_absolute_physical_reflectance_error": 1.742342444543965e-06
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1107840,
+          "maximum_absolute_physical_reflectance_error": 3.0213715390692286e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1107840,
+          "maximum_absolute_physical_reflectance_error": 3.6348440701772233e-07
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1107840,
+          "maximum_absolute_physical_reflectance_error": 3.169801809921324e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_hoodRiver_4-07-05-24-ExportPackage/hoodRiver_4_20240705/hoodRiver_4_20240705__polygons.parquet",
+          "rows": 2057,
+          "maximum_absolute_physical_reflectance_error": 1.078750938576789e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_hoodRiver_4-07-05-24-ExportPackage/hoodRiver_4_20240705/hoodRiver_4_20240705_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 2057,
+          "maximum_absolute_physical_reflectance_error": 1.1944770811345151e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "kremmling_2_20240605",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1123295,
+          "maximum_absolute_physical_reflectance_error": 1.629540648251382e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1123295,
+          "maximum_absolute_physical_reflectance_error": 3.765566244928742e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1123295,
+          "maximum_absolute_physical_reflectance_error": 1.4011321630702511e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1123295,
+          "maximum_absolute_physical_reflectance_error": 4.333312864090999e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1123295,
+          "maximum_absolute_physical_reflectance_error": 6.41613239760197e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605/kremmling_2_20240605__polygons.parquet",
+          "rows": 4070,
+          "maximum_absolute_physical_reflectance_error": 1.990795134299006e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605/kremmling_2_20240605_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 4070,
+          "maximum_absolute_physical_reflectance_error": 2.150535582945423e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "mtst_13_20240716",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1196509,
+          "maximum_absolute_physical_reflectance_error": 8.062184989054977e-09
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1196509,
+          "maximum_absolute_physical_reflectance_error": 1.245192402660189e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1196509,
+          "maximum_absolute_physical_reflectance_error": 7.1772061488450944e-09
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1196509,
+          "maximum_absolute_physical_reflectance_error": 1.5146071064009448e-07
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1196509,
+          "maximum_absolute_physical_reflectance_error": 2.3645637392544216e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_13-07-16-24-ExportPackage/mtst_13_20240716/mtst_13_20240716__polygons.parquet",
+          "rows": 8114,
+          "maximum_absolute_physical_reflectance_error": 9.668990968991764e-09
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_13-07-16-24-ExportPackage/mtst_13_20240716/mtst_13_20240716_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 8114,
+          "maximum_absolute_physical_reflectance_error": 1.0776519787647487e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "mtst_15_20240716",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1196516,
+          "maximum_absolute_physical_reflectance_error": 6.599122637229726e-09
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1196516,
+          "maximum_absolute_physical_reflectance_error": 1.096837470848655e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1196516,
+          "maximum_absolute_physical_reflectance_error": 5.1410943766039274e-09
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1196516,
+          "maximum_absolute_physical_reflectance_error": 2.4563542311284436e-07
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1196516,
+          "maximum_absolute_physical_reflectance_error": 1.5735844724473758e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_15-07-16-24-ExportPackage/mtst_15_20240716/mtst_15_20240716__polygons.parquet",
+          "rows": 1662,
+          "maximum_absolute_physical_reflectance_error": 5.320180213042036e-09
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_15-07-16-24-ExportPackage/mtst_15_20240716/mtst_15_20240716_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 1662,
+          "maximum_absolute_physical_reflectance_error": 5.865097046919843e-09
+        }
+      ]
+    },
+    {
+      "flight_id": "mtst_26_20240716",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1166147,
+          "maximum_absolute_physical_reflectance_error": 4.3463070364957446e-09
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1166147,
+          "maximum_absolute_physical_reflectance_error": 1.0843606168542408e-07
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1166147,
+          "maximum_absolute_physical_reflectance_error": 2.992133880941328e-09
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1166147,
+          "maximum_absolute_physical_reflectance_error": 1.1851021475273171e-07
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1166147,
+          "maximum_absolute_physical_reflectance_error": 8.08951043651529e-09
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_26-07-16-24-ExportPackage/mtst_26_20240716/mtst_26_20240716__polygons.parquet",
+          "rows": 2818,
+          "maximum_absolute_physical_reflectance_error": 2.6028137700695453e-09
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_26-07-16-24-ExportPackage/mtst_26_20240716/mtst_26_20240716_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 2818,
+          "maximum_absolute_physical_reflectance_error": 2.8908252736048468e-09
+        }
+      ]
+    },
+    {
+      "flight_id": "mtst_30_20240717",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1196472,
+          "maximum_absolute_physical_reflectance_error": 3.8646288197385914e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1196472,
+          "maximum_absolute_physical_reflectance_error": 4.6460556069050085e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1196472,
+          "maximum_absolute_physical_reflectance_error": 4.208647208514549e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1196472,
+          "maximum_absolute_physical_reflectance_error": 5.230429483971122e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1196472,
+          "maximum_absolute_physical_reflectance_error": 6.621021580999198e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_30-07-17-24-ExportPackage/mtst_30_20240717/mtst_30_20240717__polygons.parquet",
+          "rows": 6588,
+          "maximum_absolute_physical_reflectance_error": 2.061575654632719e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_30-07-17-24-ExportPackage/mtst_30_20240717/mtst_30_20240717_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 6588,
+          "maximum_absolute_physical_reflectance_error": 2.2983551062338847e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "mtst_31_20240717",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1196511,
+          "maximum_absolute_physical_reflectance_error": 9.254506980194144e-09
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1196511,
+          "maximum_absolute_physical_reflectance_error": 1.2933981691221064e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1196511,
+          "maximum_absolute_physical_reflectance_error": 9.728106681317072e-09
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1196511,
+          "maximum_absolute_physical_reflectance_error": 1.464319328292607e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1196511,
+          "maximum_absolute_physical_reflectance_error": 1.3288632069730077e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_31-07-17-24-ExportPackage/mtst_31_20240717/mtst_31_20240717__polygons.parquet",
+          "rows": 1059,
+          "maximum_absolute_physical_reflectance_error": 4.87593934672681e-09
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_31-07-17-24-ExportPackage/mtst_31_20240717/mtst_31_20240717_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 1059,
+          "maximum_absolute_physical_reflectance_error": 5.626678470371793e-09
+        }
+      ]
+    },
+    {
+      "flight_id": "mtst_35_20240717",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1196207,
+          "maximum_absolute_physical_reflectance_error": 4.807981221488511e-09
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1196207,
+          "maximum_absolute_physical_reflectance_error": 7.949099656290315e-09
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1196207,
+          "maximum_absolute_physical_reflectance_error": 3.544818567152719e-09
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1196207,
+          "maximum_absolute_physical_reflectance_error": 5.249929858897051e-09
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1196207,
+          "maximum_absolute_physical_reflectance_error": 1.1484027201413838e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_35-07-17-24-ExportPackage/mtst_35_20240717/mtst_35_20240717__polygons.parquet",
+          "rows": 17127,
+          "maximum_absolute_physical_reflectance_error": 4.730653022089193e-09
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_mtst_35-07-17-24-ExportPackage/mtst_35_20240717/mtst_35_20240717_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 17127,
+          "maximum_absolute_physical_reflectance_error": 5.161762239858092e-09
+        }
+      ]
+    },
+    {
+      "flight_id": "sistersRanger_14_20240625",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1055823,
+          "maximum_absolute_physical_reflectance_error": 5.0960850372927524e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1055823,
+          "maximum_absolute_physical_reflectance_error": 5.052301621510935e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1055823,
+          "maximum_absolute_physical_reflectance_error": 4.619589333287877e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1055823,
+          "maximum_absolute_physical_reflectance_error": 6.294279086827004e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1055823,
+          "maximum_absolute_physical_reflectance_error": 8.335491186173272e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625/sistersRanger_14_20240625__polygons.parquet",
+          "rows": 3838,
+          "maximum_absolute_physical_reflectance_error": 2.764537931909672e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625/sistersRanger_14_20240625_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 3838,
+          "maximum_absolute_physical_reflectance_error": 2.6512146034107786e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "sistersRanger_19_20240703",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1150337,
+          "maximum_absolute_physical_reflectance_error": 7.943455815340172e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1150337,
+          "maximum_absolute_physical_reflectance_error": 2.091406798854223e-07
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1150337,
+          "maximum_absolute_physical_reflectance_error": 5.704683997409532e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1150337,
+          "maximum_absolute_physical_reflectance_error": 1.3923305508534156e-07
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1150337,
+          "maximum_absolute_physical_reflectance_error": 6.948032965636841e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_19-07-03-24-ExportPackage/sistersRanger_19_20240703/sistersRanger_19_20240703__polygons.parquet",
+          "rows": 1830,
+          "maximum_absolute_physical_reflectance_error": 2.250261604830328e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_19-07-03-24-ExportPackage/sistersRanger_19_20240703/sistersRanger_19_20240703_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 1830,
+          "maximum_absolute_physical_reflectance_error": 2.4127960240871715e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "sistersRanger_2_20240628",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1164871,
+          "maximum_absolute_physical_reflectance_error": 2.3478355065664758e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1164871,
+          "maximum_absolute_physical_reflectance_error": 3.447495214303764e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1164871,
+          "maximum_absolute_physical_reflectance_error": 3.376127363785564e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1164871,
+          "maximum_absolute_physical_reflectance_error": 2.8962623577211133e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1164871,
+          "maximum_absolute_physical_reflectance_error": 7.367099214006245e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_2-06-28-24-ExportPackage/sistersRanger_2_20240628/sistersRanger_2_20240628__polygons.parquet",
+          "rows": 2021,
+          "maximum_absolute_physical_reflectance_error": 2.1401792782427265e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_2-06-28-24-ExportPackage/sistersRanger_2_20240628/sistersRanger_2_20240628_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 2021,
+          "maximum_absolute_physical_reflectance_error": 2.3078918498509182e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "sistersRanger_36_20240625",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1194538,
+          "maximum_absolute_physical_reflectance_error": 5.0883362967546475e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1194538,
+          "maximum_absolute_physical_reflectance_error": 5.33079461961794e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1194538,
+          "maximum_absolute_physical_reflectance_error": 5.490820814690878e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1194538,
+          "maximum_absolute_physical_reflectance_error": 5.6502210854514345e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1194538,
+          "maximum_absolute_physical_reflectance_error": 6.626830678646556e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_36-06-25-24-ExportPackage/sistersRanger_36_20240625/sistersRanger_36_20240625__polygons.parquet",
+          "rows": 1425,
+          "maximum_absolute_physical_reflectance_error": 1.9982457188927327e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_36-06-25-24-ExportPackage/sistersRanger_36_20240625/sistersRanger_36_20240625_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 1425,
+          "maximum_absolute_physical_reflectance_error": 2.403259280470138e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "sistersRanger_37_20240703",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1161500,
+          "maximum_absolute_physical_reflectance_error": 3.57443825649284e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1161500,
+          "maximum_absolute_physical_reflectance_error": 3.6849186507703635e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1161500,
+          "maximum_absolute_physical_reflectance_error": 3.164161646584951e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1161500,
+          "maximum_absolute_physical_reflectance_error": 6.452953082991542e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1161500,
+          "maximum_absolute_physical_reflectance_error": 6.207571723315652e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_37-07-03-24-ExportPackage/sistersRanger_37_20240703/sistersRanger_37_20240703__polygons.parquet",
+          "rows": 3858,
+          "maximum_absolute_physical_reflectance_error": 1.885928213596344e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_37-07-03-24-ExportPackage/sistersRanger_37_20240703/sistersRanger_37_20240703_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 3858,
+          "maximum_absolute_physical_reflectance_error": 2.007484439792151e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "sistersRanger_6_20240625",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 928845,
+          "maximum_absolute_physical_reflectance_error": 5.2039465125997e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 928845,
+          "maximum_absolute_physical_reflectance_error": 5.376561856840212e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 928845,
+          "maximum_absolute_physical_reflectance_error": 5.737470815114776e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 928845,
+          "maximum_absolute_physical_reflectance_error": 5.200907898794682e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 928845,
+          "maximum_absolute_physical_reflectance_error": 8.71281307102123e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6_20240625/sistersRanger_6_20240625__polygons.parquet",
+          "rows": 8048,
+          "maximum_absolute_physical_reflectance_error": 3.478303556292417e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6_20240625/sistersRanger_6_20240625_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 8048,
+          "maximum_absolute_physical_reflectance_error": 4.100799566586488e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "sistersRanger_8_20240628",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 972887,
+          "maximum_absolute_physical_reflectance_error": 4.126618494137979e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 972887,
+          "maximum_absolute_physical_reflectance_error": 4.075238904666101e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 972887,
+          "maximum_absolute_physical_reflectance_error": 4.9142090785547765e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 972887,
+          "maximum_absolute_physical_reflectance_error": 4.8266709573585587e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 972887,
+          "maximum_absolute_physical_reflectance_error": 1.1622454698656526e-07
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_8-06-28-24-ExportPackage/sistersRanger_8_20240628/sistersRanger_8_20240628__polygons.parquet",
+          "rows": 4553,
+          "maximum_absolute_physical_reflectance_error": 3.856420516257231e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_8-06-28-24-ExportPackage/sistersRanger_8_20240628/sistersRanger_8_20240628_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 4553,
+          "maximum_absolute_physical_reflectance_error": 4.043579104884287e-08
+        }
+      ]
+    },
+    {
+      "flight_id": "sistersRanger_9_20240628",
+      "bands": [
+        {
+          "band": 1,
+          "valid_pixels": 1173574,
+          "maximum_absolute_physical_reflectance_error": 1.5249871393452352e-08
+        },
+        {
+          "band": 2,
+          "valid_pixels": 1173574,
+          "maximum_absolute_physical_reflectance_error": 1.6203479002996346e-08
+        },
+        {
+          "band": 3,
+          "valid_pixels": 1173574,
+          "maximum_absolute_physical_reflectance_error": 1.4661083111433548e-08
+        },
+        {
+          "band": 4,
+          "valid_pixels": 1173574,
+          "maximum_absolute_physical_reflectance_error": 2.2066625748884405e-08
+        },
+        {
+          "band": 5,
+          "valid_pixels": 1173574,
+          "maximum_absolute_physical_reflectance_error": 5.532624830495436e-08
+        }
+      ],
+      "tables": [
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_9-06-28-24-ExportPackage/sistersRanger_9_20240628/sistersRanger_9_20240628__polygons.parquet",
+          "rows": 2936,
+          "maximum_absolute_physical_reflectance_error": 1.0595656935175057e-08
+        },
+        {
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_sistersRanger_9-06-28-24-ExportPackage/sistersRanger_9_20240628/sistersRanger_9_20240628_micasense_translated_to_oli_envi__polygons.parquet",
+          "rows": 2936,
+          "maximum_absolute_physical_reflectance_error": 1.182556153001002e-08
+        }
+      ]
+    }
+  ]
+}

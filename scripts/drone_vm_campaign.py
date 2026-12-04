@@ -255,7 +255,7 @@ def run_vm_campaign(inventory, contracts, *, work, run_id, backend, manifest, po
                                            wavelengths_nm=declared_waves, source_radiometry=base)
         load_drone_translation_plans(translation_registry, source_wavelengths_nm=declared_waves, target_sensors=targets)
         identity_contracts[key] = _brightness_contract_identity(contract, targets)
-    configuration = dict(schema_version=1, run_id=run_id, scope=scope,
+    configuration = dict(schema_version=1, run_id=run_id, scope=scope, allow_no_polygon_overlap=True,
                          contracts=identity_contracts, manifest_sha256=file_sha256(manifest),
                          polygon_sha256=file_sha256(polygons) if polygons is not None else None,
                          registry_sha256=file_sha256(translation_registry), targets=list(targets),
@@ -413,7 +413,7 @@ def run_vm_campaign(inventory, contracts, *, work, run_id, backend, manifest, po
                 translation_output_scale_factor=output_scale_factor,
                 **({"translation_brightness_system_pair": contract["translation_brightness_system_pair"]}
                    if contract.get("brightness_mode") == "post_translation" else {}),
-                merge_extractions=False, overwrite=False, raise_on_incomplete=False,
+                merge_extractions=False, overwrite=False, raise_on_incomplete=False, allow_no_polygon_overlap=True,
                 **contract['pipeline'], **tiff_options)
             write_json_atomic(output / 'pipeline_result.json', result)
             post_brightness = identity_contracts[key].get('translation_brightness_record')

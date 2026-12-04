@@ -3549,6 +3549,7 @@ def _reconcile_drone_completion(
     apply_brdf: bool,
     apply_translation: bool,
     report_valid: bool | None,
+    allow_no_polygon_overlap: bool = False,
 ) -> dict[str, int]:
     """Demote flights missing requested artifacts before counting success."""
 
@@ -3571,14 +3572,20 @@ def _reconcile_drone_completion(
             translation_naming_style=str(audit.get("translation_naming_style", "legacy")),
             include_report=report_valid is not None,
         )
+        no_overlap_allowed = (allow_no_polygon_overlap and extraction_mode == "polygon"
+                              and audit["status"] == _DRONE_STATUS_SUCCESS_QA_ONLY_NO_OVERLAP)
+        if no_overlap_allowed:
+            contract = tuple(item for item in contract if item.name not in {"polygon_index", "polygon_library"}
+                             and not item.name.startswith("translated_library_"))
         missing = _invalid_drone_outputs(contract)
+        audit["allow_no_polygon_overlap"] = allow_no_polygon_overlap
         audit["required_output_contract"] = [item.name for item in contract]
         if apply_translation and not targets:
             missing.append("translation: no target plans were produced")
         for correction, requested in (("topo", apply_topo), ("brdf", apply_brdf)):
             if requested and not audit["flags"].get(f"{correction}_applied", False):
                 missing.append(f"{correction}: requested correction was not applied")
-        if audit["status"] == _DRONE_STATUS_SUCCESS_QA_ONLY_NO_OVERLAP:
+        if audit["status"] == _DRONE_STATUS_SUCCESS_QA_ONLY_NO_OVERLAP and not no_overlap_allowed:
             missing.append("polygon: requested extraction had no overlapping pixels")
         if report_valid is False:
             missing.append("report: final QA summary PDF is absent or empty")
@@ -3598,6 +3605,7 @@ def _reconcile_drone_completion(
         for audit in results["qa_summary"]["files"]
         if audit.get("status") in {
             _DRONE_STATUS_SUCCESS_EXTRACTED,
+            _DRONE_STATUS_SUCCESS_QA_ONLY_NO_OVERLAP,
             _DRONE_STATUS_SUCCESS_QA_ONLY_NO_POLYGONS,
         }
     ]
@@ -3618,7 +3626,7 @@ def _reconcile_drone_completion(
     summary["status_counts"] = status_counts
     summary["success_count"] = len(results["processed"])
     summary["success_extracted_count"] = status_counts[_DRONE_STATUS_SUCCESS_EXTRACTED]
-    summary["success_qa_only_no_polygon_overlap_count"] = 0
+    summary["success_qa_only_no_polygon_overlap_count"] = status_counts[_DRONE_STATUS_SUCCESS_QA_ONLY_NO_OVERLAP]
     summary["success_qa_only_no_polygons_count"] = status_counts[
         _DRONE_STATUS_SUCCESS_QA_ONLY_NO_POLYGONS
     ]
@@ -3698,6 +3706,7 @@ def run_drone_pipeline(
     translation_naming_style: str = "legacy",
     translation_output_scale_factor: float = 1.0,
     translation_brightness_system_pair: str | None = None,
+    allow_no_polygon_overlap: bool = False,
 ) -> dict[str, Any]:
     """Run the drone pipeline from local HDF5 or reflectance TIFF sources.
 
@@ -3761,6 +3770,10 @@ def run_drone_pipeline(
         Nonnegative acquisition-date search radius in days for actual Landsat comparison.
     comparison_neon_product : str | Path | None, default=None
         Optional independent NEON product for common-support comparison QA.
+    allow_no_polygon_overlap : bool, default=False
+        Explicitly permit completed raster/QA products with no overlapping crown pixels.
+        Records the no-overlap status and writes no invented polygon spectra.
+        All other output and scientific requirements remain mandatory.
     raise_on_incomplete : bool, default=True
         Raise DronePipelineIncompleteError when flights fail or are scientifically blocked; its results attribute retains structured status.
     brightness_calibration : dict or path, optional
@@ -4962,6 +4975,7 @@ def run_drone_pipeline(
         apply_brdf=apply_brdf,
         apply_translation=apply_translation,
         report_valid=None,
+        allow_no_polygon_overlap=allow_no_polygon_overlap,
     )
     qa_path = _write_json(output_dir / "drone_qa_summary.json", results["qa_summary"])
     results["qa_summary_path"] = str(qa_path)
@@ -4997,6 +5011,7 @@ def run_drone_pipeline(
         apply_brdf=apply_brdf,
         apply_translation=apply_translation,
         report_valid=report_valid,
+        allow_no_polygon_overlap=allow_no_polygon_overlap,
     )
     _write_json(qa_path, results["qa_summary"])
     _drone_emit(

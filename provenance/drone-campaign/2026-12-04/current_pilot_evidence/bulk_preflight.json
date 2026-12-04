@@ -1,0 +1,377 @@
+{
+  "accepted_flightline_count": 1,
+  "analyses_intentionally_not_run": [],
+  "analyses_run": [
+    "dataset_census"
+  ],
+  "analysis": "translation",
+  "analysis_decisions": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/reports/analysis_decisions.json",
+  "cache": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/cache",
+  "campaign_summary": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/reports/campaign_summary.md",
+  "coefficients_json": null,
+  "coefficients_parquet": null,
+  "database": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/database/spectralbridge_bulk.duckdb",
+  "diagnostic_sample": null,
+  "duplicate_count": 0,
+  "duplicates": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/duplicates.parquet",
+  "exclusions": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/exclusions.parquet",
+  "exclusions_csv": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/exclusions.csv",
+  "exclusions_json": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/exclusions.json",
+  "flightlines": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/flightlines.parquet",
+  "input_mode": "flightline_outputs",
+  "manifest": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/bulk_manifest.json",
+  "materialized_observations": null,
+  "missing_products": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/analyses/dataset_census/missing_products.parquet",
+  "observations": null,
+  "preflight": {
+    "accepted_flightlines": 1,
+    "analysis_decision": {
+      "analyses_intentionally_not_run": [],
+      "analyses_run": [
+        "dataset_census"
+      ],
+      "application_verification_flightlines": 1,
+      "reason": "Preflight requested; no population regression was run.",
+      "regression_eligible_flightlines": 1,
+      "requested_analysis": "translation",
+      "schema_version": 1,
+      "scientifically_blocked_flightlines": 0,
+      "status": "preflight_only",
+      "translation_available_flightlines": 1
+    },
+    "analysis_profile": "translation",
+    "application_verification_flightlines": 1,
+    "available_sensors": [
+      "Landsat_8_OLI",
+      "MicaSense_to-match_OLI_and_OLI-2"
+    ],
+    "available_translation_pairs": [
+      "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI"
+    ],
+    "census": {
+      "accepted_canonical_flightlines": 1,
+      "accepted_merged_parquet_bytes": 294982372,
+      "accepted_observation_rows": 143105,
+      "acquisition_dates": [
+        "2023-08-15"
+      ],
+      "acquisition_years": [
+        2023
+      ],
+      "analysis": "dataset_census",
+      "analysis_profiles": [
+        "translation"
+      ],
+      "analysis_run_id": "8ab16fef9f066f7906e7f26070618126d2c9caf36c7f72be1190cea0df15307d",
+      "application_verification_flightlines": 1,
+      "available_translation_pairs": [
+        "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI"
+      ],
+      "candidate_flightline_records": 1,
+      "candidate_merged_parquet_bytes": 294982372,
+      "candidate_outer_batch_folders": 1,
+      "candidate_source_directories": 1,
+      "corrected_products_found": 0,
+      "duplicate_candidates": 0,
+      "duplicate_canonical_ids": 0,
+      "duplicate_product_candidates": 0,
+      "estimated_analysis_cache_bytes": 4096,
+      "estimated_analysis_output_bytes": 4096,
+      "estimated_materialized_pixel_bytes": 453329280,
+      "exclusion_counts_by_reason": {},
+      "missing_tabular_product_instances": 0,
+      "observation_scan_performed": false,
+      "qa_available_flightlines": 1,
+      "qa_status_counts": {
+        "warn": 1
+      },
+      "raw_products_found": 0,
+      "regression_eligible_translation_pairs": [
+        "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI"
+      ],
+      "rejected_flightline_records": 0,
+      "schema_fingerprints": [
+        "3be6f91116670cda908ab12a49d890b39b4697245497e4a56b2c5fc7ddc877ba",
+        "76391cef1b7b090c4c864298efb28cf6b0ea2e41f6f5f33133d15f8752f65916",
+        "dc826e5ca929a352fa16c3c2a511c8b08c1d2cba195609fc6ef7d5ea6956b236"
+      ],
+      "schema_inconsistent_product_keys": [],
+      "schema_version": 1,
+      "scientifically_blocked_flightlines": 0,
+      "selected_source_bytes": 286978071,
+      "sensors": [
+        "Landsat_8_OLI",
+        "MicaSense_to-match_OLI_and_OLI-2"
+      ],
+      "sites": [
+        "AOP_GOLDHILL"
+      ],
+      "tabular_product_bytes": 11651572,
+      "tabular_product_rows": 431299,
+      "tabular_products_found": 3,
+      "tabular_schemas_consistent_by_product": true,
+      "target_sensor_products_found": 2,
+      "total_source_tree_bytes": 1800862752,
+      "translation_available_flightlines": 1,
+      "translation_eligible_flightlines": 1,
+      "unique_canonical_flightlines": 1,
+      "unregistered_tabular_products": 0
+    },
+    "database": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/database/spectralbridge_bulk.duckdb",
+    "discovered_flightlines": 1,
+    "duplicate_candidates": 0,
+    "estimated_analysis_output_bytes": 4096,
+    "estimated_diagnostic_sample_bytes": 0,
+    "estimated_materialized_pixel_bytes": 0,
+    "estimated_temporary_disk_bytes": 0,
+    "excluded_flightlines": 0,
+    "exclusion_counts_by_reason": {},
+    "exclusions": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/exclusions.parquet",
+    "materialized_pixel_dataset": false,
+    "missing_tabular_product_instances": 0,
+    "optional_product_roles": [
+      "raw_hyperspectral",
+      "corrected_hyperspectral",
+      "qa",
+      "metadata"
+    ],
+    "output_root": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02",
+    "qa_status_counts": {
+      "warn": 1
+    },
+    "regression_eligible_flightlines": 1,
+    "regression_eligible_translation_pairs": [
+      "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI"
+    ],
+    "required_product_roles": [
+      "target_sensor"
+    ],
+    "scientifically_blocked_flightlines": 0,
+    "selected_observation_rows": 143105,
+    "selected_source_bytes": 286978071,
+    "source_products": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/source_products.parquet",
+    "source_root": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products",
+    "spectral_library": {
+      "all_valid_traces_requested": true,
+      "configuration": {
+        "max_extreme_spectra_per_species": 100,
+        "max_traces_per_group": null,
+        "nodata_tolerance": 0.01,
+        "nodata_values": [
+          -9999.0
+        ],
+        "panels_per_page": 4,
+        "plot_y_quantiles": [
+          0.005,
+          0.995
+        ],
+        "quantiles": [
+          0.025,
+          0.1,
+          0.25,
+          0.5,
+          0.75,
+          0.9,
+          0.975
+        ],
+        "raster_dpi": 150,
+        "sampling_seed": 0,
+        "species_field": null,
+        "species_sort": "count_desc",
+        "species_y_scale": "global_robust",
+        "spectral_plot_minimum_reflectance": null,
+        "spectral_stage": null,
+        "summary_band_batch_size": 32,
+        "trace_batch_size": 2000
+      },
+      "counts": {
+        "flightlines": 1,
+        "polygons": 157,
+        "sites": 0,
+        "source_rows": 143105,
+        "species": 6,
+        "valid_spectra": 93456
+      },
+      "estimated_total_raw_traces_to_render": 330017,
+      "expected_pages": {
+        "flightline_variability": 1,
+        "hierarchical_variability": 2,
+        "observation_counts": 1,
+        "site_variability": 0,
+        "species_medians": 1,
+        "species_quantiles": 2,
+        "species_variability": 2,
+        "species_variability_full_range": 2
+      },
+      "expected_repeated_parquet_scans": {
+        "compact_summary_and_diagnostic_scans": 8,
+        "full_report_group_filtered_scans": 26,
+        "note": "Counts are logical source scans; DuckDB may prune row groups/columns. PDF rendering rescans one selected group at a time.",
+        "preflight_group_count_scans": 3
+      },
+      "largest_species": {
+        "species": "Populus tremuloides",
+        "valid_spectrum_count": 39452
+      },
+      "median_valid_spectra_per_species": 11761.0,
+      "pdfs_generated": false,
+      "schema": {
+        "acquisition_date_field": "acquisition_datetime",
+        "available_spectral_stages": [
+          "micasense"
+        ],
+        "band_count": 5,
+        "bands": [
+          {
+            "band_index": 1,
+            "column": "micasense_b001_wl0443nm",
+            "stage": "micasense",
+            "wavelength_nm": 443.0
+          },
+          {
+            "band_index": 2,
+            "column": "micasense_b002_wl0482nm",
+            "stage": "micasense",
+            "wavelength_nm": 482.0
+          },
+          {
+            "band_index": 3,
+            "column": "micasense_b003_wl0561nm",
+            "stage": "micasense",
+            "wavelength_nm": 561.0
+          },
+          {
+            "band_index": 4,
+            "column": "micasense_b004_wl0655nm",
+            "stage": "micasense",
+            "wavelength_nm": 655.0
+          },
+          {
+            "band_index": 5,
+            "column": "micasense_b005_wl0865nm",
+            "stage": "micasense",
+            "wavelength_nm": 865.0
+          }
+        ],
+        "detected_nodata_values": [],
+        "flightline_field": "flight_id",
+        "pixel_field": "pixel_id",
+        "polygon_field": "polygon_id",
+        "row_count": 143105,
+        "site_field": null,
+        "source": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__polygons.parquet",
+        "source_signature_sha256": "a910b793f42c21c8a40bf125cbb3bdfd768115238162063c78ea045fc9d101ae",
+        "species_field": "species",
+        "spectral_stage": "micasense",
+        "wavelengths_nm": [
+          443.0,
+          482.0,
+          561.0,
+          655.0,
+          865.0
+        ]
+      },
+      "source": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__polygons.parquet",
+      "source_signature_sha256": "a910b793f42c21c8a40bf125cbb3bdfd768115238162063c78ea045fc9d101ae",
+      "source_size_bytes": 3647271,
+      "species_over_100k_traces": 0,
+      "species_over_10k_traces": 3,
+      "trace_cap": null,
+      "visualization_validity": {
+        "complete_spectrum_required": true,
+        "finite_negative_reflectance_allowed": true,
+        "finite_values_required": true,
+        "minimum_reflectance": null,
+        "nodata_tolerance": 0.01,
+        "nodata_values_excluded": [
+          -9999.0
+        ],
+        "null_values_excluded": true,
+        "schema_detected_nodata_values": [],
+        "separate_from_translation_regression_validity": true
+      }
+    },
+    "spectral_library_schema": {
+      "acquisition_date_field": "acquisition_datetime",
+      "available_spectral_stages": [
+        "micasense"
+      ],
+      "band_count": 5,
+      "bands": [
+        {
+          "band_index": 1,
+          "column": "micasense_b001_wl0443nm",
+          "stage": "micasense",
+          "wavelength_nm": 443.0
+        },
+        {
+          "band_index": 2,
+          "column": "micasense_b002_wl0482nm",
+          "stage": "micasense",
+          "wavelength_nm": 482.0
+        },
+        {
+          "band_index": 3,
+          "column": "micasense_b003_wl0561nm",
+          "stage": "micasense",
+          "wavelength_nm": 561.0
+        },
+        {
+          "band_index": 4,
+          "column": "micasense_b004_wl0655nm",
+          "stage": "micasense",
+          "wavelength_nm": 655.0
+        },
+        {
+          "band_index": 5,
+          "column": "micasense_b005_wl0865nm",
+          "stage": "micasense",
+          "wavelength_nm": 865.0
+        }
+      ],
+      "detected_nodata_values": [],
+      "flightline_field": "flight_id",
+      "pixel_field": "pixel_id",
+      "polygon_field": "polygon_id",
+      "row_count": 143105,
+      "site_field": null,
+      "source": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__polygons.parquet",
+      "source_signature_sha256": "a910b793f42c21c8a40bf125cbb3bdfd768115238162063c78ea045fc9d101ae",
+      "species_field": "species",
+      "spectral_stage": "micasense",
+      "wavelengths_nm": [
+        443.0,
+        482.0,
+        561.0,
+        655.0,
+        865.0
+      ]
+    },
+    "spectralbridge_version": "2.3.0rc1",
+    "tabular_product_bytes": 11651572,
+    "tabular_product_rows": 431299,
+    "tabular_products": 3,
+    "tabular_schemas_consistent_by_product": true,
+    "translation_available_flightlines": 1,
+    "translation_pairs": [
+      "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI"
+    ]
+  },
+  "preflight_only": true,
+  "regression_count": 0,
+  "rejected_source_count": 0,
+  "rejected_sources": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/rejected_sources.parquet",
+  "row_count": 143105,
+  "selected_translation_pairs": [
+    "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI"
+  ],
+  "source_catalog": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/source_files.parquet",
+  "source_count": 1,
+  "source_files": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/source_files.parquet",
+  "source_products": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/pilot_bulk_preflight/5ef21cd1ff660b02/catalog/source_products.parquet",
+  "spectral_library": null,
+  "spectralbridge_version": "2.3.0rc1",
+  "status": "created",
+  "sufficient_statistics": null,
+  "translation_pair_count": 0
+}

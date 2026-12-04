@@ -1,0 +1,53 @@
+[
+  {
+    "flight_id": "AOP_Ruby_20230814",
+    "eligible_pixels": 1620675,
+    "recorded_condition_number": 3064.268876253193,
+    "replayed_condition_number": 3064.268876253194,
+    "float64_kernel_diagnostic_condition_number": 3064.2688421225976,
+    "unchanged_production_limit": 2896.309326171875,
+    "percent_over_limit": 5.799088811529507,
+    "still_exceeds_unchanged_limit_with_float64_kernels": true,
+    "view_zenith_degrees_quantiles": [
+      4.9110323743661866e-05,
+      1.413429617881775,
+      2.1911008358001705,
+      2.9864563941955566
+    ],
+    "interpretation": "Read-only diagnostic. No model approved, thresholds changed, products replaced or alternate geometry adopted."
+  },
+  {
+    "flight_id": "kremmling_22_20240605",
+    "eligible_pixels": 1178076,
+    "recorded_condition_number": 2949.599997937263,
+    "replayed_condition_number": 2949.5999979372637,
+    "float64_kernel_diagnostic_condition_number": 2949.5999408686253,
+    "unchanged_production_limit": 2896.309326171875,
+    "percent_over_limit": 1.8399509777439427,
+    "still_exceeds_unchanged_limit_with_float64_kernels": true,
+    "view_zenith_degrees_quantiles": [
+      0.0021583784837275743,
+      1.6057247519493103,
+      2.4255805611610413,
+      3.4329495429992676
+    ],
+    "interpretation": "Read-only diagnostic. No model approved, thresholds changed, products replaced or alternate geometry adopted."
+  },
+  {
+    "flight_id": "mtst_5_20240717",
+    "eligible_pixels": 1196484,
+    "recorded_condition_number": 2898.040987153702,
+    "replayed_condition_number": 2898.040987153702,
+    "float64_kernel_diagnostic_condition_number": 2898.0408952970843,
+    "unchanged_production_limit": 2896.309326171875,
+    "percent_over_limit": 0.059788537300886624,
+    "still_exceeds_unchanged_limit_with_float64_kernels": true,
+    "view_zenith_degrees_quantiles": [
+      0.002118859440088272,
+      1.4516056180000305,
+      2.193282151222229,
+      2.841353416442871
+    ],
+    "interpretation": "Read-only diagnostic. No model approved, thresholds changed, products replaced or alternate geometry adopted."
+  }
+]

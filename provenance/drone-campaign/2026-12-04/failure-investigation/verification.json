@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "local_reproduction_byte_identical": true,
+  "evidence_sha256": {
+    "all_flight_position_audit.json": "3d3e30b2e022432f7697d35019a07a6cfa99d7058002cede07adbbae293ae238",
+    "height_audit.json": "71934367c74380e54e2754b297d86a691b17be8e8626fe4642886e45d40356af",
+    "brdf_conditioning_replay.json": "2bcc5d2bde49e44cc624dd9652312628cd26e999b8e17bcda924a4ff2b6555c4"
+  },
+  "production_run_signature": "90a2a872b2796d7052e0c0bc32a5110f9249e20ecae6e66f30e6ce34b4a1b9cb",
+  "scientific_thresholds_unchanged": true,
+  "scientific_products_not_regenerated": true,
+  "source_inputs_not_edited": true
+}

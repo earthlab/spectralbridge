@@ -20,11 +20,82 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### User-selected successful-flight drone bulk cohort (2026-12-04)
+
+- Status: Bulk/library complete; verified delivery in progress. Owner: Codex; user explicitly excludes failed flights.
+- Plan: Preserve original43-flight incomplete run, validate exact38 completed /five failed cohort, run compact bulk and intentional native/OLI half-diameter libraries from immutable source products, record exclusions and subset identity, and checksum/readback-deliver successful individual and bulk products using existing upload helper. No scientific fallback or ordinary pixel cache.
+- Exclusions: Ruby2023, BeartoothManual1, Kremmling10, Kremmling22 and MTST5. User selection supersedes the pending full-versus-partial cohort decision.
+- Actual run: Selected38_of43 signature7e506408727faa7c; compact bulk accepted38/rejected5 and analyzed74,801,459 raster observations. Native/OLI half-diameter libraries each320,663 rows from35 overlapping flights; three no-crown flights retained. All15 global candidate fits reproduce registry-plus-brightness coefficients within tolerance. Original43-flight run and source products preserved.
+- Verification: Eleven targeted subset/post-translation tests pass, including real producer→subset→bulk/library and durable byte-identical delivery copies. Ruff/docs links pass. Normal bulk remains compact; largest analysis Parquet has2,828 rows.
+- Delivery in progress: 2,069 planned payload files,17,363,479,318 bytes, plus transfer manifests. Destination spectralbridge_processed/drone_2023_2024_successful38_of43_campaign_294e99eebca23e98. Wait for full SHA256 readback and completion receipt; do not claim verified upload yet.
+- Resume: run_successful_subset.py --upload-only with the configured gocmd client; do not rerun scientific processing while delivery is active. Local delivery log /private/tmp/drone_successful_subset_delivery_20261204.log.
+
+
+### Investigate five local drone failures (2026-12-04)
+
+- Status: Investigation complete; source recovery/scientific decisions remain. Owner: Codex; verified 2026-12-04.
+- Delivered: failure-investigation/README.md and findings.json document two source-camera mismatches and three reproducible conditioning rejections. Fresh downloads match the two bound bad CSV hashes. Manual1 camera trajectory is in Manual7 area,26km from its own raster/KML; CSV2720 versus own report2760 cameras. Kremmling10 has lon/lat under EPSG5070,178 DJI rows versus2740 M300 aligned cameras: geographic reinterpretation fixes proximity but does not verify sensor/flight identity, so no CRS-only promotion.
+- BRDF evidence: Ruby/Kremmling22/MTST5 have plausible heights and full numerical rank3; actual near-nadir scenario designs exceed2896.309 limit by5.80%/1.84%/0.06%. Float64 angle conversion does not recover support. Corrected previous MTST expansion: Montana State Trust lands. Original file/folder acquisition-date conflicts retained.
+- Verification: Six source reports and metadata retrieved read-only; two survey pages visually checked. Three local diagnostic scripts reproduce all position, height and conditioning evidence byte-for-byte; Ruff and docs links pass. No production source/products, scientific thresholds or models changed.
+- Next: Obtain exact matching M300 camera exports/project identities and exposure times for Manual1 and Kremmling10. Recover mosaic contributor geometry or review a scientifically justified BRDF strategy for the other three. No correct replacement located in the bounded inspected collections. Follow-up user choice: exclude the five failures and use the explicitly selected38-flight subset; no alternative scientific model selected.
+- Follow-up: Add earlier source-camera association/coordinate consistency checks to preparation so complete metadata binding is not mistaken for verified source association. Keep diagnostics bounded and preserve declared-versus-adopted provenance.
+- Preserve: Final campaign signature90a2a872b2796d70 and all38 successful flights; investigate in separate provenance/work directories.
+
+
+### Local full drone campaign execution and delivery (2026-12-04)
+
+- Status: All 43 attempted locally; 38 completed, five blocked/failed; user-selected successful subset bulk complete and delivery in progress. Owner: Codex; verified 2026-12-04.
+- Plan: Reuse authenticated staged sources and 43 source-specific contracts, enforce current pilot, run every flight sequentially, assemble native/OLI crown libraries and compact bulk outputs, then verified Data Store delivery. Preserve failures and source bytes; do not relax model/science gates.
+- Local work: /private/tmp/spectralbridge-drone-campaign-20261204/execution; 3.2 TiB free at start.
+- Fix/verification: Campaign explicitly opts into no-crown completion while public default remains strict; four targeted regressions and two real-producer integration cases pass. Updated real pilot passes. All 38 completed flights independently verified across every valid translated pixel and all native/OLI polygon rows; 320,663 rows per library distributed across individual products.
+- Failures: Ruby, Kremmling22 and MtSt5 have insufficiently conditioned BRDF angular designs. BeartoothManual1 and Kremmling10 declared cameras are approximately26km/2127km from imagery; no pixels satisfy the85° geometry bound. No scientific thresholds, masks or source coordinates relaxed.
+- Delivery status: Full compact bulk and merged libraries NOT run; no real upload or completion receipt. Full population gate retained. Evidence: provenance/drone-campaign/2026-12-04/LOCAL_RUN.md, local_execution_summary.json, local_value_verification.json.
+- Next: User selected investigation of the failures; full-population gate retained. Obtain matching M300 camera exports for the two mismatches and review BRDF geometry/strategy for the three conditioning failures. No partial cohort selected. Preserve17GiB run tree under signature90a2a872b2796d70.
+
+
+### Portable CyVerse source bundle (2026-12-04)
+
+- Status: Complete; Owner: Codex; verified 2026-12-04.
+- Delivered: dist/spectralbridge_cyverse_drone_20261204.zip contains 475 required source/script/data/provenance/notebook files, SHA256 manifest and START_HERE instructions (1.3 MiB). Notebook handles source bundles without .git. No raw imagery, credentials or local environments included.
+- Verification: ZIP integrity and all member hashes pass; fresh extraction imports the pipeline/preparation/closeout modules, contains required configuration and compiles notebook cells. Five notebook tests pass. No full production execution or upload.
+- Next: Upload ZIP to CyVerse data-store, extract it and open its enclosed notebook.
+
+
+### CyVerse notebook repository search cell (2026-12-04)
+
+- Status: Complete; Owner: Codex; verified 2026-12-04.
+- Delivered: Full all-flights notebook searches home to depth five with a 60-second timeout before configuration, reports candidates, automatically selects a unique checkout and retains explicit REPO override. No checkout yields transfer guidance. All scientific processing, library and verified-delivery cells retained.
+- Verification: Five notebook tests pass, including real bounded-search fixtures and full workflow checks; Ruff passes.
+- Next: Replace the CyVerse notebook with this complete version and run its repository-search cell first.
+
+
+### CyVerse notebook repository discovery (2026-12-04)
+
+- Follow-up verified: Complete corrected all-flights notebook provided again; all four notebook tests pass. First configuration cell supports explicit REPO and no longer uses next(...) discovery.
+
+- Status: Complete; Owner: Codex; verified 2026-12-04.
+- Delivered: Both production notebooks accept an explicit REPO path and explain missing checkout requirements with the actual working directory, replacing StopIteration.
+- Verification: Four notebook tests pass, including nested discovery, explicit path override and missing-checkout errors; Ruff passes. Prompt log preserves the supplied traceback verbatim, including its trailing whitespace.
+- Next: Set REPO to the actual CyVerse checkout path or transfer the matching full checkout if absent.
+
+
+### Clean CyVerse campaign run notebook (2026-12-04)
+
+- Status: Complete; Owner: Codex; verified 2026-12-04.
+- Delivered: examples/drone_cyverse_all_flights.ipynb provides setup/authentication instructions, persistent configuration, source-specific preparation, current pilot, all-flight processing, compact bulk/native+OLI libraries and automatic verified delivery. A saved completed-campaign pointer supports upload-only retries. Existing notebooks retained.
+- Verification: Two focused notebook tests pass, including syntax, clean outputs, explicit execution switches, stage order and upload restart wiring; Ruff and diff checks pass. Optional nbformat schema validation was unavailable because nbformat is not installed. Production execution was not launched.
+- Next: Transfer the matching entire checkout to CyVerse and follow the notebook setup and execution cells.
+
+
 ### Full drone campaign preparation, spectral library and Data Store delivery (2026-12-04)
 
-- Status: In progress; Owner: Codex; Started: 2026-12-04; user-directed.
+- Status: Preparation complete; full campaign execution and delivery pending. Owner: Codex; verified: 2026-12-04.
 - Scope: Prepare all manifest flightlines with the general NIWO-derived OLI brightness correction, then run existing compact bulk analysis, assemble the intentional drone polygon spectral library, and checksum-verify delivery of individual plus bulk/library products to CyVerse. Preserve all scientific/source gates and restart safety; no ordinary bulk pixel cache.
 - Plan: Reconcile saved/live inventory and established source/camera/mask settings, implement reusable preparation/preflight and bounded bulk/library closeout using existing utilities, wire the production notebook through verified final upload, add regression/contract/end-to-end tests, and record actual readiness/blockers and exact reproducible commands. Upload of completed processed products is authorized by the user; never publish an incomplete campaign as complete.
+
+- Verified: All 43 source-bound contracts prepared from authenticated source snapshots, with individual CRS, wavelengths, camera and terrain metadata. Combined 7,393 AOP/UAS half-diameter crowns; MRS1/MRS2/CW1 have no supplied crown overlap. Real Goldhill pilot passed independent five-band arithmetic over 6,177,148 valid pixels per band, ten VALID BRDF fits, 143,105 rows in each polygon table and current bulk preflight; scientific QA remains caution. Focused regression/end-to-end suites pass.
+- Delivery: Notebook sequences all flights, compact bulk statistics, native/OLI crown libraries and checksum/readback-verified Data Store upload with completion receipt last. No full campaign or actual product upload performed.
+- Next: Deploy matching checkout to persistent VM storage, prepare/revalidate source contracts, review current pilot QA and enable RUN_ALL. Retain source-interpretation/contributor/vertical-datum cautions and the separately tracked native QA display issue. Evidence and instructions: provenance/drone-campaign/2026-12-04/README.md.
 
 
 ### General applicability of NIWO-derived brightness values (2026-12-03)

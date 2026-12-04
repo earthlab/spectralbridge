@@ -280,6 +280,22 @@ def test_vm_pilot_from_datastore_through_real_producer_and_resume(tmp_path, vm, 
         before = library.stat().st_mtime_ns
         assert finalize_vm_campaign(campaign, make_figures=False)['bulk_status'] == 'complete'
         assert library.stat().st_mtime_ns == before
+        # Explicitly selected partial cohort: preserve immutable sources and failure evidence.
+        from drone_vm_subset import finalize_successful_subset
+        failed_key = 'i:/source/failed-export'
+        configuration['contracts'][failed_key] = {}
+        vm.write_json_atomic(configuration_path, configuration)
+        parent = dict(campaign, status='incomplete', signature=vm._identity(configuration),
+                      flights={**campaign['flights'], failed_key: {'status': 'blocked_or_failed', 'error': 'Synthetic unsupported fit'}})
+        subset = finalize_successful_subset(parent, excluded_packages=[failed_key], reason='Synthetic explicit user subset',
+                                            work=tmp_path / 'subset', make_figures=False)
+        assert subset['cohort']['included_count'] == 1 and subset['cohort']['excluded_count'] == 1
+        assert subset['bulk_status'] == 'complete' and parent['status'] == 'incomplete'
+        assert pq.ParquetFile(subset['spectral_libraries']['oli']).metadata.num_rows > 0
+        delivered = Path(subset['flight_products'])
+        copied_image = next(delivered.rglob('*micasense_translated_to_*.img'))
+        assert copied_image.read_bytes() == image.read_bytes() and image.stat().st_mtime_ns == stamp
+        assert (Path(subset['run_root']) / 'input_metadata/cohort_membership.json').is_file()
         # A changed bound metadata file must fail before scientific production.
         staged = Path(options['work']) / 'staged_sources/2023_TEST-08-14-23-ExportPackage'
         source_ids = json.loads((staged / 'source_inventory.json').read_text())['sources']
@@ -468,3 +484,78 @@ def test_library_checkpoint_repairs_corruption_without_rewriting_valid_data(tmp_
     destination.write_bytes(b'broken dataset')
     _merge_library([source], destination)
     assert pq.read_table(destination)['micasense_b001_wl0443nm'].to_pylist() == [.2]
+
+
+def test_all_flights_notebook_preserves_campaign_order_and_upload_restart():
+    root = Path(__file__).resolve().parents[1]
+    notebook = json.loads((root / 'examples/drone_cyverse_all_flights.ipynb').read_text())
+    sources = []
+    for cell in notebook['cells']:
+        if cell['cell_type'] == 'code':
+            source = ''.join(cell['source'])
+            compile(source, 'CyVerse all-flights notebook', 'exec')
+            assert cell['execution_count'] is None and cell['outputs'] == []
+            sources.append(source)
+    code = '\n'.join(sources)
+    assert '/Users/' not in code and '/private/tmp/' not in code
+    for flag in ['REMOTE_READS', 'PREPARE_CONTRACTS', 'RUN_PILOT', 'RUN_ALL', 'UPLOAD']:
+        assert f'{flag} = False' in code
+    assert 'PILOT_QA_REVIEWED = False' in code
+    assert 'DELIVER_COMPLETE_CAMPAIGN = True' in code
+    assert code.index('prepare_vm_contracts(inventory') < code.index("scope='pilot'")
+    assert code.index("scope='campaign'") < code.index('campaign = finalize_vm_campaign(')
+    assert code.index('campaign = finalize_vm_campaign(') < code.index("'completed_campaign.json'")
+    assert code.index("'completed_campaign.json'") < code.index('campaign_delivery = upload_verified_campaign(')
+    assert "campaign.get('bulk_status') == 'complete'" in code
+    assert "Path(saved['run_root']) / 'campaign_result.json'" in code
+    assert 'AOP_half_diameter' in code and 'UAS_half_diameter' in code
+    assert 'RUN_MRS2' not in code and 'RUN_NIWO_BRIGHTNESS_PILOT' not in code
+
+
+@pytest.mark.parametrize('filename', ['drone_cyverse_all_flights.ipynb', 'drone_cyverse_production.ipynb'])
+def test_notebook_repository_discovery_has_override_and_actionable_error(tmp_path, monkeypatch, filename):
+    root = Path(__file__).resolve().parents[1]
+    notebook = json.loads((root / 'examples' / filename).read_text())
+    source = next(''.join(c['source']) for c in notebook['cells']
+                  if c['cell_type'] == 'code' and 'def find_repository' in ''.join(c['source']))
+    # Execute the actual notebook resolver without running configuration or I/O stages.
+    namespace = {'Path': Path}
+    start = source.index('def find_repository')
+    end = source.index('\nREPO = find_repository(REPO)')
+    exec(source[start:end], namespace)
+    find = namespace['find_repository']
+    checkout = tmp_path / 'checkout'
+    (checkout / 'src/spectralbridge').mkdir(parents=True)
+    (checkout / 'pyproject.toml').write_text('[project]\n')
+    (checkout / 'examples').mkdir()
+    monkeypatch.chdir(checkout / 'examples')
+    assert find() == checkout
+    monkeypatch.chdir(tmp_path)
+    assert find(checkout) == checkout
+    with pytest.raises(FileNotFoundError, match='Set REPO above'):
+        find()
+    with pytest.raises(FileNotFoundError, match='transfer the matching full checkout'):
+        find(tmp_path / 'missing')
+
+
+def test_all_flights_notebook_search_finds_only_checkouts_and_bounds_work(tmp_path):
+    import subprocess
+
+    notebook = json.loads((Path(__file__).resolve().parents[1] /
+                           'examples/drone_cyverse_all_flights.ipynb').read_text())
+    source = next(''.join(c['source']) for c in notebook['cells']
+                  if c['cell_type'] == 'code' and 'def search_repositories' in ''.join(c['source']))
+    namespace = {}
+    exec(source[:source.index("print('Notebook working directory:")], namespace)
+    search = namespace['search_repositories']
+    assert search(tmp_path) == []
+    unrelated = tmp_path / 'unrelated'
+    unrelated.mkdir()
+    (unrelated / 'pyproject.toml').touch()
+    checkout = tmp_path / 'spectralbridge'
+    (checkout / 'src/spectralbridge').mkdir(parents=True)
+    (checkout / 'pyproject.toml').touch()
+    assert search(tmp_path) == [checkout]
+    assert search(tmp_path, max_depth=1) == []
+    assert 'timeout=60' in source and 'except subprocess.TimeoutExpired' in source
+    assert namespace['subprocess'] is subprocess

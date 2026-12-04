@@ -1,0 +1,656 @@
+mtst_5-07-17-24_M300
+     Processing Report
+      13 February 2025
+Survey Data
+                                                                                >9
+                                                                                9
+                                                                                8
+                                                                                7
+                                                                                6
+                                                                                5
+                                                                                4
+                                                                                3
+                                                                                2
+                                                                                1
+
+
+
+
+                                                                 50 m
+
+                      Fig. 1. Camera locations and image overlap.
+
+
+Number of images:    2,820                 Camera stations:         2,800
+Flying altitude:     120 m                 Tie points:              77,628
+Ground resolution:   8.33 cm/pix           Projections:             1,655,743
+Coverage area:       0.0628 km²            Reprojection error:      0.478 pix
+
+
+
+
+Camera Model                 Resolution Focal Length Pixel Size              Precalibrated
+RedEdge-M, Blue-444 (5.5…    1280 x 960   5.5 mm          3.75 x 3.75 μm Yes
+RedEdge-M, Blue (5.5mm)      1280 x 960   5.5 mm          3.75 x 3.75 μm Yes
+RedEdge-M, Green-531 (5.…    1280 x 960   5.5 mm          3.75 x 3.75 μm Yes
+RedEdge-M, Green (5.5mm)     1280 x 960   5.5 mm          3.75 x 3.75 μm Yes
+RedEdge-M, Red-650 (5.5…     1280 x 960   5.5 mm          3.75 x 3.75 μm Yes
+
+                                        Page 2
+Camera Model                Resolution Focal Length Pixel Size     Precalibrated
+RedEdge-M, Red (5.5mm)      1280 x 960   5.5 mm      3.75 x 3.75 μm Yes
+RedEdge-M, Red edge-705 … 1280 x 960     5.5 mm      3.75 x 3.75 μm Yes
+RedEdge-M, Red edge (5.5…   1280 x 960   5.5 mm      3.75 x 3.75 μm Yes
+RedEdge-M, Red edge-740 … 1280 x 960     5.5 mm      3.75 x 3.75 μm Yes
+RedEdge-M, NIR (5.5mm)      1280 x 960   5.5 mm      3.75 x 3.75 μm Yes
+                                Table 1. Cameras.
+
+
+
+
+                                     Page 3
+Camera Calibration
+
+
+
+
+                                                                            1 pix
+                     Fig. 2. Image residuals for RedEdge-M, Blue-444 (5.5mm).
+
+
+RedEdge-M, Blue-444 (5.5mm)
+282 images, precalibrated
+
+Type                        Resolution                      Focal Length                       Pixel Size
+Frame                       1280 x 960                      5.5 mm                             3.75 x 3.75 μm
+
+
+             Value          Error     F      Cx     Cy      B1      B2       K1      K2      K3      P1      P2
+
+        F    1448.7         0.1       1.00   0.03   -0.54   -0.06   -0.02    -0.08   0.14    -0.11   0.02    -0.26
+
+        Cx   -11.0638       0.031            1.00   0.02    -0.01   0.05     0.00    -0.00   0.00    0.91    0.01
+
+        Cy   20.6665        0.028                   1.00    -0.02   0.03     -0.04   0.00    -0.02   0.02    0.76
+
+        B1   0.235636       0.0051                          1.00    0.02     -0.01   -0.03   0.05    -0.02   0.01
+
+        B2   -0.167614      0.0048                                  1.00     -0.00   -0.00   0.00    0.03    0.01
+
+        K1   -0.0902231     0.00024                                          1.00    -0.97   0.93    0.00    -0.04
+
+        K2   0.120451       0.0017                                                   1.00    -0.99   0.00    -0.02
+
+        K3   0.0184159      0.0036                                                           1.00    -0.00   0.01
+
+        P1   0.000777836    6.7e-06                                                                  1.00    0.00
+
+        P2   -0.000486749   6.1e-06                                                                          1.00
+
+                        Table 2. Calibration coeﬃcients and correlation matrix.
+
+
+
+
+                                                     Page 4
+Camera Calibration
+
+
+
+
+                                                                         1 pix
+                       Fig. 3. Image residuals for RedEdge-M, Blue (5.5mm).
+
+
+RedEdge-M, Blue (5.5mm)
+282 images, precalibrated
+
+Type                        Resolution                      Focal Length                      Pixel Size
+Frame                       1280 x 960                      5.5 mm                            3.75 x 3.75 μm
+
+
+             Value          Error     F      Cx     Cy      B1      B2      K1      K2      K3      P1      P2
+
+        F    1441.99        0.1       1.00   0.04   -0.45   -0.06   -0.01   -0.09   0.15    -0.12   0.02    -0.20
+
+        Cx   -12.795        0.032            1.00   0.02    -0.03   0.06    0.00    0.00    0.00    0.92    0.01
+
+        Cy   7.03468        0.027                   1.00    -0.02   0.01    -0.03   -0.00   -0.01   0.02    0.79
+
+        B1   0.152798       0.0051                          1.00    0.01    -0.00   -0.04   0.05    -0.04   -0.00
+
+        B2   -0.0014177     0.0048                                  1.00    -0.00   -0.01   0.01    0.04    -0.01
+
+        K1   -0.0941195     0.00025                                         1.00    -0.97   0.93    -0.00   -0.03
+
+        K2   0.138751       0.0017                                                  1.00    -0.99   0.01    -0.02
+
+        K3   -0.0152172     0.0036                                                          1.00    -0.01   0.01
+
+        P1   0.000188756    7e-06                                                                   1.00    0.01
+
+        P2   0.000450546    6e-06                                                                           1.00
+
+                        Table 3. Calibration coeﬃcients and correlation matrix.
+
+
+
+
+                                                      Page 5
+Camera Calibration
+
+
+
+
+                                                                         1 pix
+                 Fig. 4. Image residuals for RedEdge-M, Green-531 (5.5mm).
+
+
+RedEdge-M, Green-531 (5.5mm)
+282 images, precalibrated
+
+Type                        Resolution                      Focal Length                       Pixel Size
+Frame                       1280 x 960                      5.5 mm                             3.75 x 3.75 μm
+
+
+             Value          Error     F      Cx     Cy      B1      B2       K1      K2      K3      P1      P2
+
+        F    1443.7         0.1       1.00   0.01   -0.51   -0.06   0.00     -0.09   0.15    -0.12   -0.00   -0.23
+
+        Cx   5.60791        0.032            1.00   0.04    -0.04   0.05     -0.00   0.01    -0.01   0.92    0.03
+
+        Cy   2.33356        0.028                   1.00    -0.01   -0.00    -0.02   -0.01   0.00    0.04    0.77
+
+        B1   -0.00755804    0.0051                          1.00    0.01     -0.00   -0.04   0.05    -0.04   0.03
+
+        B2   0.0608619      0.0048                                  1.00     -0.00   0.00    0.00    0.02    -0.01
+
+        K1   -0.0979729     0.00025                                          1.00    -0.97   0.93    -0.00   -0.03
+
+        K2   0.143086       0.0017                                                   1.00    -0.99   0.00    -0.02
+
+        K3   -0.0209043     0.0037                                                           1.00    -0.00   0.01
+
+        P1   -0.000709045   7e-06                                                                    1.00    0.03
+
+        P2   0.000264927    6.2e-06                                                                          1.00
+
+                        Table 4. Calibration coeﬃcients and correlation matrix.
+
+
+
+
+                                                     Page 6
+Camera Calibration
+
+
+
+
+                                                                       1 pix
+                        Fig. 5. Image residuals for RedEdge-M, Green (5.5mm).
+
+
+RedEdge-M, Green (5.5mm)
+282 images, precalibrated
+
+Type                         Resolution                       Focal Length                      Pixel Size
+Frame                        1280 x 960                       5.5 mm                            3.75 x 3.75 μm
+
+
+             Value           Error     F      Cx      Cy      B1      B2       K1      K2      K3      P1      P2
+
+        F    1445.73         0.1       1.00   -0.00   -0.45   -0.07   -0.01    -0.09   0.15    -0.12   -0.00   -0.21
+
+        Cx   -6.60303        0.033            1.00    0.04    -0.03   0.03     -0.00   0.00    -0.00   0.92    0.02
+
+        Cy   7.35229         0.027                    1.00    -0.00   -0.00    -0.02   -0.01   -0.00   0.03    0.79
+
+        B1   0.20776         0.0051                           1.00    0.01     -0.00   -0.04   0.05    -0.04   0.02
+
+        B2   0.00374095      0.0048                                   1.00     -0.00   -0.00   0.00    0.01    -0.02
+
+        K1   -0.100669       0.00025                                           1.00    -0.97   0.93    -0.01   -0.03
+
+        K2   0.153933        0.0017                                                    1.00    -0.99   0.01    -0.02
+
+        K3   -0.0403192      0.0037                                                            1.00    -0.01   0.01
+
+        P1   -0.000359239    7e-06                                                                     1.00    0.02
+
+        P2   -0.000392368    6e-06                                                                             1.00
+
+                         Table 5. Calibration coeﬃcients and correlation matrix.
+
+
+
+
+                                                       Page 7
+Camera Calibration
+
+
+
+
+                                                                       1 pix
+                     Fig. 6. Image residuals for RedEdge-M, Red-650 (5.5mm).
+
+
+RedEdge-M, Red-650 (5.5mm)
+282 images, precalibrated
+
+Type                        Resolution                       Focal Length                        Pixel Size
+Frame                       1280 x 960                       5.5 mm                              3.75 x 3.75 μm
+
+
+             Value          Error     F      Cx      Cy      B1      B2        K1      K2      K3      P1      P2
+
+        F    1447.23        0.1       1.00   -0.01   -0.52   -0.05   -0.01     -0.08   0.15    -0.11   -0.01   -0.23
+
+        Cx   -14.0648       0.032            1.00    0.04    -0.03   0.08      -0.00   0.00    -0.00   0.92    0.02
+
+        Cy   17.2827        0.028                    1.00    -0.04   0.01      -0.03   -0.00   -0.01   0.03    0.76
+
+        B1   0.275596       0.005                            1.00    0.01      -0.01   -0.03   0.05    -0.05   -0.01
+
+        B2   0.140958       0.0048                                   1.00      0.00    -0.01   0.01    0.06    -0.02
+
+        K1   -0.102074      0.00023                                            1.00    -0.97   0.93    -0.01   -0.03
+
+        K2   0.14851        0.0016                                                     1.00    -0.99   0.01    -0.02
+
+        K3   -0.0313443     0.0034                                                             1.00    -0.01   0.01
+
+        P1   5.37166e-05    6.7e-06                                                                    1.00    0.02
+
+        P2   0.000407178    6e-06                                                                              1.00
+
+                        Table 6. Calibration coeﬃcients and correlation matrix.
+
+
+
+
+                                                      Page 8
+Camera Calibration
+
+
+
+
+                                                                           1 pix
+                         Fig. 7. Image residuals for RedEdge-M, Red (5.5mm).
+
+
+RedEdge-M, Red (5.5mm)
+282 images, precalibrated
+
+Type                         Resolution                       Focal Length                     Pixel Size
+Frame                        1280 x 960                       5.5 mm                           3.75 x 3.75 μm
+
+
+             Value           Error     F      Cx      Cy      B1      B2      K1      K2      K3      P1      P2
+
+        F    1445.89         0.1       1.00   -0.00   -0.44   -0.07   -0.02   -0.08   0.14    -0.11   0.01    -0.20
+
+        Cx   5.97133         0.031            1.00    0.03    0.03    0.05    -0.01   0.01    -0.01   0.92    0.01
+
+        Cy   9.70376         0.026                    1.00    -0.01   0.04    -0.03   -0.00   -0.01   0.02    0.78
+
+        B1   0.106659        0.0049                           1.00    0.01    -0.00   -0.04   0.05    0.02    0.00
+
+        B2   0.0978665       0.0047                                   1.00    -0.01   0.00    -0.01   0.03    0.03
+
+        K1   -0.103344       0.00024                                          1.00    -0.97   0.93    -0.00   -0.03
+
+        K2   0.15408         0.0016                                                   1.00    -0.99   0.00    -0.02
+
+        K3   -0.045284       0.0035                                                           1.00    0.00    0.01
+
+        P1   0.00089025      6.6e-06                                                                  1.00    0.01
+
+        P2   -0.000105502    5.6e-06                                                                          1.00
+
+                         Table 7. Calibration coeﬃcients and correlation matrix.
+
+
+
+
+                                                       Page 9
+Camera Calibration
+
+
+
+
+                                                                         1 pix
+               Fig. 8. Image residuals for RedEdge-M, Red edge-705 (5.5mm).
+
+
+RedEdge-M, Red edge-705 (5.5mm)
+282 images, precalibrated
+
+Type                        Resolution                      Focal Length                       Pixel Size
+Frame                       1280 x 960                      5.5 mm                             3.75 x 3.75 μm
+
+
+             Value          Error     F      Cx     Cy      B1      B2       K1      K2      K3      P1      P2
+
+        F    1445.67        0.1       1.00   0.03   -0.54   -0.06   -0.01    -0.08   0.15    -0.11   0.02    -0.25
+
+        Cx   27.0539        0.032            1.00   0.01    0.07    0.04     -0.01   0.01    -0.01   0.91    0.00
+
+        Cy   15.8469        0.028                   1.00    -0.01   0.04     -0.03   -0.01   -0.01   0.01    0.76
+
+        B1   0.361781       0.005                           1.00    0.01     -0.02   -0.03   0.04    0.07    0.03
+
+        B2   -0.0811446     0.0048                                  1.00     -0.01   0.01    -0.01   0.02    0.07
+
+        K1   -0.104938      0.00023                                          1.00    -0.97   0.92    -0.00   -0.04
+
+        K2   0.156115       0.0015                                                   1.00    -0.99   0.00    -0.02
+
+        K3   -0.0455576     0.0032                                                           1.00    0.01    0.01
+
+        P1   0.000538567    6.7e-06                                                                  1.00    0.00
+
+        P2   -0.000702277   6e-06                                                                            1.00
+
+                        Table 8. Calibration coeﬃcients and correlation matrix.
+
+
+
+
+                                                    Page 10
+Camera Calibration
+
+
+
+
+                                                                        1 pix
+                 Fig. 9. Image residuals for RedEdge-M, Red edge (5.5mm).
+
+
+RedEdge-M, Red edge (5.5mm)
+282 images, precalibrated
+
+Type                       Resolution                      Focal Length                          Pixel Size
+Frame                      1280 x 960                      5.5 mm                                3.75 x 3.75 μm
+
+
+             Value         Error     F      Cx     Cy      B1      B2       K1      K2      K3      P1      P2
+
+        F    1448.22       0.1       1.00   0.00   -0.46   -0.08   -0.00    -0.08   0.15    -0.11   0.00    -0.22
+
+        Cx   22.3373       0.032            1.00   0.03    0.05    0.03     -0.01   0.01    -0.01   0.92    0.02
+
+        Cy   21.3443       0.027                   1.00    0.00    0.03     -0.03   -0.00   -0.01   0.03    0.78
+
+        B1   -0.0149189    0.005                           1.00    0.01     -0.01   -0.03   0.04    0.05    0.01
+
+        B2   0.00664181    0.0048                                  1.00     -0.01   0.01    -0.02   0.02    0.05
+
+        K1   -0.102858     0.00023                                          1.00    -0.97   0.92    -0.01   -0.03
+
+        K2   0.156936      0.0016                                                   1.00    -0.99   0.00    -0.02
+
+        K3   -0.042913     0.0033                                                           1.00    0.00    0.01
+
+        P1   2.57548e-05   6.8e-06                                                                  1.00    0.02
+
+        P2   -0.00111498   5.9e-06                                                                          1.00
+
+                       Table 9. Calibration coeﬃcients and correlation matrix.
+
+
+
+
+                                                    Page 11
+Camera Calibration
+
+
+
+
+                                                                         1 pix
+              Fig. 10. Image residuals for RedEdge-M, Red edge-740 (5.5mm).
+
+
+RedEdge-M, Red edge-740 (5.5mm)
+282 images, precalibrated
+
+Type                        Resolution                      Focal Length                      Pixel Size
+Frame                       1280 x 960                      5.5 mm                            3.75 x 3.75 μm
+
+
+             Value          Error     F      Cx     Cy      B1      B2      K1      K2      K3      P1      P2
+
+        F    1444.92        0.1       1.00   0.01   -0.54   -0.07   0.00    -0.07   0.14    -0.10   -0.00   -0.25
+
+        Cx   0.223691       0.031            1.00   0.03    -0.02   0.07    -0.01   0.01    -0.01   0.92    0.02
+
+        Cy   27.6189        0.027                   1.00    -0.03   0.00    -0.04   0.00    -0.02   0.04    0.75
+
+        B1   -0.0531005     0.005                           1.00    0.01    -0.02   -0.03   0.04    -0.03   0.00
+
+        B2   0.0299835      0.0047                                  1.00    -0.01   0.00    -0.00   0.05    -0.00
+
+        K1   -0.104384      0.00023                                         1.00    -0.97   0.93    -0.01   -0.04
+
+        K2   0.146106       0.0016                                                  1.00    -0.99   0.01    -0.02
+
+        K3   -0.0288308     0.0034                                                          1.00    -0.01   0.01
+
+        P1   -0.000509551   6.5e-06                                                                 1.00    0.02
+
+        P2   -0.0004384     5.8e-06                                                                         1.00
+
+                       Table 10. Calibration coeﬃcients and correlation matrix.
+
+
+
+
+                                                    Page 12
+Camera Calibration
+
+
+
+
+                                                                             1 pix
+                        Fig. 11. Image residuals for RedEdge-M, NIR (5.5mm).
+
+
+RedEdge-M, NIR (5.5mm)
+282 images, precalibrated
+
+Type                        Resolution                       Focal Length                        Pixel Size
+Frame                       1280 x 960                       5.5 mm                              3.75 x 3.75 μm
+
+
+             Value           Error     F      Cx     Cy      B1      B2        K1      K2      K3      P1      P2
+
+        F    1450.09         0.1       1.00   0.03   -0.45   -0.07   -0.01     -0.08   0.14    -0.11   0.01    -0.19
+
+        Cx   -6.60403        0.031            1.00   0.02    -0.02   0.06      -0.00   0.00    -0.00   0.91    0.01
+
+        Cy   10.8038         0.026                   1.00    -0.03   0.01      -0.03   -0.00   -0.01   0.02    0.77
+
+        B1   0.169802        0.005                           1.00    0.01      -0.01   -0.03   0.05    -0.03   -0.01
+
+        B2   -0.0419307      0.0047                                  1.00      -0.00   -0.00   0.00    0.05    -0.00
+
+        K1   -0.105842       0.00023                                           1.00    -0.97   0.93    -0.01   -0.03
+
+        K2   0.149285        0.0016                                                    1.00    -0.99   0.01    -0.02
+
+        K3   -0.0383993      0.0035                                                            1.00    -0.01   0.02
+
+        P1   -0.000136924    6.4e-06                                                                   1.00    0.01
+
+        P2   0.000519373     5.5e-06                                                                           1.00
+
+                        Table 11. Calibration coeﬃcients and correlation matrix.
+
+
+
+
+                                                     Page 13
+Camera Locations
+                                                                               1.5 m
+                                                                               1.2 m
+                                                                               0.9 m
+                                                                               0.6 m
+                                                                               0.3 m
+                                                                               0m
+                                                                               -0.3 m
+                                                                               -0.6 m
+                                                                               -0.9 m
+                                                                               -1.2 m
+                                                                               -1.5 m
+
+
+                                                                                x 10
+
+
+
+
+                                                                    50 m
+
+                     Fig. 12. Camera locations and error estimates.
+  Z error is represented by ellipse color. X,Y errors are represented by ellipse shape.
+                Estimated camera locations are marked with a black dot.
+
+
+    X error (cm) Y error (cm) Z error (cm) XY error (cm) Total error (cm)
+    20.263         63.6537         29.8693        66.8011           73.1749
+                       Table 12. Average camera location error.
+                         X - Easting, Y - Northing, Z - Altitude.
+
+
+
+
+                                        Page 14
+Digital Elevation Model
+                                                                     1.29 km
+
+
+
+
+                                                                     1.25 km
+
+
+
+
+                                                              50 m
+
+                 Fig. 13. Reconstructed digital elevation model.
+
+
+Resolution:      16.7 cm/pix
+Point density:   36 points/m²
+
+
+
+
+                                    Page 15
+Processing Parameters
+
+General
+  Cameras                                2820
+  Aligned cameras                        2800
+  Coordinate system                      NAD83 / Conus Albers (EPSG::5070)
+  Rotation angles                        Yaw, Pitch, Roll
+Point Cloud
+  Points                                 77,628 of 153,497
+  RMS reprojection error                 0.125511 (0.47769 pix)
+  Max reprojection error                 0.464646 (18.2025 pix)
+  Mean key point size                    3.15407 pix
+  Point colors                           1 bands, uint16
+  Key points                             No
+  Average tie point multiplicity         87.3351
+  Alignment parameters
+      Accuracy                           High
+      Generic preselection               Yes
+      Reference preselection             Source
+      Key point limit                    40,000
+      Key point limit per Mpx            1,000
+      Tie point limit                    4,000
+      Filter points by mask              No
+      Mask tie points                    No
+      Exclude stationary tie points      No
+      Guided image matching              No
+      Adaptive camera model ﬁtting       Yes
+      Matching time                      1 hours 2 minutes
+      Matching memory usage              1.80 GB
+      Alignment time                     47 minutes 19 seconds
+      Alignment memory usage             2.93 GB
+  Optimization parameters
+      Parameters                         f, b1, b2, cx, cy, k1-k3, p1, p2
+      Adaptive camera model ﬁtting       No
+      Optimization time                  18 seconds
+  Date created                           2024:07:18 22:04:20
+  Software version                       1.8.3.14331
+  File size                              206.99 MB
+Depth Maps
+  Count                                  280
+  Depth maps generation parameters
+      Quality                            High
+      Filtering mode                     Aggressive
+      Max neighbors                      16
+      Processing time                    7 minutes 34 seconds
+      Memory usage                       3.85 GB
+  Date created                           2024:07:19 06:24:47
+  Software version                       1.8.3.14331
+  File size                              137.72 MB
+Dense Point Cloud
+  Points                                 2,645,683
+  Point colors                           10 bands, uint16
+  Depth maps generation parameters
+
+                                      Page 16
+    Quality                              High
+    Filtering mode                       Aggressive
+    Max neighbors                        16
+    Processing time                      7 minutes 34 seconds
+    Memory usage                         3.85 GB
+  Dense cloud generation parameters
+    Processing time                      7 minutes 6 seconds
+    Memory usage                         4.78 GB
+  Date created                           2024:07:19 06:31:54
+  Software version                       1.8.3.14331
+   File size                             92.83 MB
+DEM
+   Size                                  1,510 x 1,721
+   Coordinate system                     NAD83 / Conus Albers (EPSG::5070)
+   Reconstruction parameters
+       Source data                       Dense cloud
+       Interpolation                     Extrapolated
+       Processing time                   3 seconds
+       Memory usage                      48.75 MB
+   Date created                          2024:07:19 06:32:19
+   Software version                      1.8.3.14331
+   File size                             8.95 MB
+Orthomosaic
+   Size                                  2,993 x 3,431
+   Coordinate system                     NAD83 / Conus Albers (EPSG::5070)
+   Colors                                10 bands, uint16
+   Reconstruction parameters
+       Blending mode                     Mosaic
+       Surface                           DEM
+       Enable hole ﬁlling                Yes
+       Enable ghosting ﬁlter             No
+       Processing time                   9 minutes 36 seconds
+       Memory usage                      2.71 GB
+   Date created                          2024:07:19 06:40:59
+   Software version                      1.8.3.14331
+   File size                             8.40 GB
+System
+   Software name                         Agisoft Metashape Professional
+   Software version                      1.8.3 build 14331
+   OS                                    Linux 64 bit
+   RAM                                   125.55 GB
+   CPU                                   Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz
+   GPU(s)                                Tesla K80
+                                         Tesla K80
+                                         Tesla K80
+                                         Tesla K80
+
+
+
+
+                                      Page 17
+

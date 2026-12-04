@@ -1,0 +1,59 @@
+{
+  "bands": [
+    {
+      "band": 1,
+      "maximum_fractional_error": 1.9020081207798967e-06,
+      "valid_pixels": 6177148
+    },
+    {
+      "band": 2,
+      "maximum_fractional_error": 1.5334202938532826e-06,
+      "valid_pixels": 6177148
+    },
+    {
+      "band": 3,
+      "maximum_fractional_error": 1.6050879523277217e-06,
+      "valid_pixels": 6177148
+    },
+    {
+      "band": 4,
+      "maximum_fractional_error": 1.333246295587287e-06,
+      "valid_pixels": 6177148
+    },
+    {
+      "band": 5,
+      "maximum_fractional_error": 1.0769787617270765e-07,
+      "valid_pixels": 6177148
+    }
+  ],
+  "brdf_valid_bands": 10,
+  "bulk_preflight_accepted": 1,
+  "execution": "Real staged source bytes through the VM runner on the local host; not a remote VM run or full campaign",
+  "flight": "AOP_GOLDHILL_20230814",
+  "input_metadata_hashes": {
+    "acquisition_overrides.json": "55837c65e9d2b808beec65f89959260ace73205a5ac75710eff021b8b8a4a856",
+    "aop_polygons_4_22_2025_analysis_ready_half_diam.geojson": "8286a0ebdaeb885c025c33de2c443ae32afab66dd65239ef31c10c5eb5dd0507",
+    "crown_polygons.geojson": "da1f998fe0acdcdfcc2e9695c6aba30eb8ab250a48f4253ede17334d57b17f40",
+    "crown_sources.json": "0e615a7332eb66c64205a37065681eacbd9210eb7ab4f2c0096e5d4cf536caef",
+    "flight_manifest.csv": "24b412022192905afc7e0e827ad3096dc75d962d2060362649a99aa1ac4642b3",
+    "micasense_to_hls_niwo_20230814_masked.json": "e8c71e88256de821f998121e5b9b234b61914568fff0b57e5d9711c2bdd8a28f",
+    "translation_registry.json": "48bdc4d874cb6dd9df84abb1d69ac8a356d710daadebcb485ed9a93f1fdfd0b0",
+    "uas_polygons_4_22_2025_analysis_ready_half_diam.geojson": "21ffcc7ac0a31dc7eba47315609c38a584c27ffcca4a117e7f3d2f8f5624068d"
+  },
+  "polygon_tables": [
+    {
+      "maximum_fractional_error": 6.216168415562606e-07,
+      "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__polygons.parquet",
+      "rows": 143105
+    },
+    {
+      "maximum_fractional_error": 3.768920908697737e-07,
+      "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__polygons.parquet",
+      "rows": 143105
+    }
+  ],
+  "scientific_qa_status": "caution",
+  "signature": "5ef21cd1ff660b02734230b1bab3ba63323fa6edea13f675e720bc652996833b",
+  "source_crs": "PROJCS[\"NAD83 / UTM zone 13N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-105],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26913\"]]",
+  "status": "pass"
+}

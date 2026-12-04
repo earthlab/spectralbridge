@@ -1,0 +1,1368 @@
+{
+  "blocked": [],
+  "failed": [],
+  "matched_source_outputs": [
+    "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__micasense_to_match_oli_oli2_envi.img"
+  ],
+  "merged": null,
+  "merged_csv": null,
+  "outputs": [
+    "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__polygons.parquet"
+  ],
+  "platform": "drone",
+  "processed": [
+    "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2023/AOP-GOLDHILL-08-14-23-ExportPackage/verified_reflectance.tif"
+  ],
+  "qa_summary": {
+    "attempted_total": 1,
+    "average_successful_flight_seconds": 153.932,
+    "blocked_scientific_count": 0,
+    "brightness_adjustment_applied": true,
+    "brightness_adjustment_requested": true,
+    "brightness_offset": 0.0,
+    "cloud_mask_applied": false,
+    "comparison_neon_product": null,
+    "configuration": {
+      "apply_brdf": true,
+      "apply_topo": true,
+      "brdf_validation_policy": "source-footprint-resolved-predictions-v1",
+      "campaign_inputs": {
+        "camera_geometry": {
+          "assignment_policy": "nearest_camera_scenario",
+          "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+          "camera_locations": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2023_AOP-GOLDHILL-08-14-23-ExportPackage/camera/AOP-GOLDHILL-8-14-2023-camera-locations.csv",
+          "camera_locations_identity": {
+            "modified_time_ns": 1796397762938650356,
+            "size_bytes": 1106508
+          },
+          "camera_sha256": "3cc4505e80353b50bb04b530e369e168d258724047f2903a7262c5ca9d4ce53d",
+          "crs_override": "EPSG:26913",
+          "crs_override_provenance": "Processing report project and DEM EPSG:26913 (report pages18/19); independently documented in provenance/goldhill-viewing-geometry/2026-11-04/flight_and_crs.json; current XY/raster overlap. Source says5070 and remains unchanged.",
+          "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+          "max_view_zenith_deg": 85,
+          "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed.",
+          "surface": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2023_AOP-GOLDHILL-08-14-23-ExportPackage/auxiliary/surface/aligned_dem.tif",
+          "surface_identity": {
+            "modified_time_ns": 1796397881552082637,
+            "size_bytes": 19837981
+          }
+        },
+        "processing_mask": {
+          "allowed_values": [
+            0,
+            1,
+            255
+          ],
+          "keep_value": 0,
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/masks/AOP_GOLDHILL_20230814.tif",
+          "path_identity": {
+            "modified_time_ns": 1796397883031071773,
+            "size_bytes": 389380
+          },
+          "provenance": "Existing fixed relative-visible brightness exclusion at 0.1 of pre-correction positive-mean p95; candidate dark pixels, not verified shade. Policy SHA256 bdedcb6e68731d3b44c5ede1a3fbcaa4922518a5c8d37074ed8d8bba58c740b1; source SHA256 9ac5e298bf447cd03c7b92c6154ed9686dbe0db5225045dcf3c383a4e47522ab"
+        }
+      },
+      "extraction_mode": "polygon",
+      "landsat_qa": false,
+      "landsat_search_days": 16,
+      "merge_extractions": false,
+      "require_solar_geometry": true,
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "translation_naming_style": "micasense",
+      "translation_output_scale_factor": 10000.0,
+      "translation_requested": true,
+      "translation_strict": false,
+      "translation_target_sensors": [
+        "Landsat_8_OLI"
+      ],
+      "translation_weighting": "site_balanced",
+      "use_ndvi_brdf_bins": false
+    },
+    "created_utc": "2026-12-04T17:40:58.772760+00:00",
+    "discovered_total": 1,
+    "drone_manifest_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/reviewed_manifest.csv",
+    "drone_manifest_timezone": "UTC",
+    "execution_status": "completed",
+    "extraction_mode": "polygon",
+    "failed_other_count": 0,
+    "files": [
+      {
+        "acquisition_datetime_source": "drone_manifest",
+        "acquisition_datetime_used": "2023-08-15T19:53:12.500000",
+        "acquisition_timezone": "UTC",
+        "allow_no_polygon_overlap": true,
+        "base_name": "AOP_GOLDHILL_20230814",
+        "brdf_model_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/correction_models/564e45bf814136ef/564e45bf814136ef_brdf_model.json",
+        "brdf_status": "VALID",
+        "campaign_inputs": {
+          "actual_mosaic_contributors": "UNKNOWN",
+          "camera_metadata": {
+            "actual_contributors": "UNVERIFIED",
+            "adopted_crs": "EPSG:26913",
+            "crs_overridden": true,
+            "crs_override_provenance": "Processing report project and DEM EPSG:26913 (report pages18/19); independently documented in provenance/goldhill-viewing-geometry/2026-11-04/flight_and_crs.json; current XY/raster overlap. Source says5070 and remains unchanged.",
+            "declared_crs": "EPSG:5070",
+            "distinct_positions": 565,
+            "duplicate_photo_id_rows": 0,
+            "maximum_rotation_orthogonality_error": 1.2462104681532082e-09,
+            "orientation_convention": "UNVERIFIED",
+            "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2023_AOP-GOLDHILL-08-14-23-ExportPackage/camera/AOP-GOLDHILL-8-14-2023-camera-locations.csv",
+            "photo_rows": 5650,
+            "rotation_determinant_range": [
+              0.9999999985797828,
+              1.0000000014344355
+            ],
+            "row_identity": "original_csv_row_order",
+            "source_sha256": "3cc4505e80353b50bb04b530e369e168d258724047f2903a7262c5ca9d4ce53d",
+            "timestamps": "NOT_PRESENT_IN_THIS_CONTRACT",
+            "vertical_datum": "UNVERIFIED"
+          },
+          "inputs": {
+            "camera_geometry": {
+              "assignment_policy": "nearest_camera_scenario",
+              "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+              "camera_locations": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2023_AOP-GOLDHILL-08-14-23-ExportPackage/camera/AOP-GOLDHILL-8-14-2023-camera-locations.csv",
+              "camera_locations_identity": {
+                "modified_time_ns": 1796397762938650356,
+                "size_bytes": 1106508
+              },
+              "camera_sha256": "3cc4505e80353b50bb04b530e369e168d258724047f2903a7262c5ca9d4ce53d",
+              "crs_override": "EPSG:26913",
+              "crs_override_provenance": "Processing report project and DEM EPSG:26913 (report pages18/19); independently documented in provenance/goldhill-viewing-geometry/2026-11-04/flight_and_crs.json; current XY/raster overlap. Source says5070 and remains unchanged.",
+              "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+              "max_view_zenith_deg": 85,
+              "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed.",
+              "surface": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2023_AOP-GOLDHILL-08-14-23-ExportPackage/auxiliary/surface/aligned_dem.tif",
+              "surface_identity": {
+                "modified_time_ns": 1796397881552082637,
+                "size_bytes": 19837981
+              }
+            },
+            "processing_mask": {
+              "allowed_values": [
+                0,
+                1,
+                255
+              ],
+              "keep_value": 0,
+              "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/masks/AOP_GOLDHILL_20230814.tif",
+              "path_identity": {
+                "modified_time_ns": 1796397883031071773,
+                "size_bytes": 389380
+              },
+              "provenance": "Existing fixed relative-visible brightness exclusion at 0.1 of pre-correction positive-mean p95; candidate dark pixels, not verified shade. Policy SHA256 bdedcb6e68731d3b44c5ede1a3fbcaa4922518a5c8d37074ed8d8bba58c740b1; source SHA256 9ac5e298bf447cd03c7b92c6154ed9686dbe0db5225045dcf3c383a4e47522ab"
+            }
+          },
+          "interpretation": "Declared operational geometry; not independent reflectance validation",
+          "keep_mask_path": "/AOP-GOLDHILL-08-14-23-ExportPackage/Reflectance/Metadata/Campaign_Keep_Mask",
+          "retained_pixels": 6181929,
+          "schema_version": 1,
+          "total_pixels": 7083270
+        },
+        "corrected_raster": "AOP_GOLDHILL_20230814__corrected.img",
+        "corrected_raster_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__corrected.img",
+        "correction_failure_reason": null,
+        "correction_status_source": "live_run",
+        "drone_manifest_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/reviewed_manifest.csv",
+        "elapsed_seconds": 153.932,
+        "execution_status": "completed",
+        "expected_translation_sensors": [
+          "Landsat_8_OLI"
+        ],
+        "extraction_mode": "polygon",
+        "flags": {
+          "brdf_applied": true,
+          "brdf_fallback_due_to_nodata": false,
+          "brdf_ready": true,
+          "brdf_requested": true,
+          "brightness_applied": true,
+          "brightness_requested": true,
+          "camera_geometry_applied": true,
+          "cloud_applied": false,
+          "correction_failed": false,
+          "ndvi_brdf_bins_enabled": false,
+          "processing_mask_applied": true,
+          "reused_existing_corrected": false,
+          "topo_applied": true,
+          "topo_fallback_due_to_nodata": false,
+          "topo_ready": true,
+          "topo_requested": true,
+          "translation_applied": true,
+          "translation_requested": true
+        },
+        "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814",
+        "flight_stem": "AOP_GOLDHILL_20230814",
+        "full_extraction_csv_error": null,
+        "full_extraction_csv_filename": null,
+        "full_extraction_csv_path": null,
+        "full_extraction_filename": null,
+        "full_extraction_path": null,
+        "input_h5_filename": null,
+        "input_h5_path": null,
+        "input_source_filename": "verified_reflectance.tif",
+        "input_source_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2023/AOP-GOLDHILL-08-14-23-ExportPackage/verified_reflectance.tif",
+        "input_source_type": "tiff",
+        "manifest_flight_datetime": "2023-08-15T19:53:12.500000+00:00",
+        "matched_source_products": [
+          {
+            "created_utc": "2026-12-04T17:41:30.462097+00:00",
+            "native_source_band_indices": [
+              1,
+              2,
+              4,
+              6,
+              10
+            ],
+            "output_hdr": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__micasense_to_match_oli_oli2_envi.hdr",
+            "output_img": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__micasense_to_match_oli_oli2_envi.img",
+            "product_type": "matched_micasense_source",
+            "provenance_json": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__micasense_to_match_oli_oli2_envi__source.json",
+            "schema_version": 1,
+            "source": {
+              "header": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__corrected.hdr",
+              "header_sha256": "98a67b823078bbe19c140af0a040dcf38a5abc859fad3aa5997f02150d63e142",
+              "image": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__corrected.img",
+              "image_mtime_ns": 1796406090349702360,
+              "image_size": 283330800
+            },
+            "source_product_signature_sha256": "af103a71a5be5548f12e1253167bed4a42473c74ee7935d2a491fc1b23ba47f6",
+            "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+            "spectralbridge_version": "2.3.0rc1",
+            "status": "created",
+            "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI"
+          }
+        ],
+        "merged_csv_error": null,
+        "merged_csv_filename": null,
+        "merged_csv_path": null,
+        "merged_filename": null,
+        "metadata": {
+          "bands": 10,
+          "lines": 2238,
+          "nodata": null,
+          "samples": 3165,
+          "wavelength_units": "nanometers"
+        },
+        "nodata_patch_applied": false,
+        "overlay_debug_filename": "AOP_GOLDHILL_20230814__overlay_debug.png",
+        "overlay_debug_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__overlay_debug.png",
+        "platform": "drone",
+        "polygon_csv_error": null,
+        "polygon_csv_filename": "AOP_GOLDHILL_20230814__polygons.csv",
+        "polygon_csv_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__polygons.csv",
+        "polygon_extraction_attempted": true,
+        "polygon_extraction_ran": true,
+        "polygon_extraction_skipped_reason": null,
+        "polygon_filename": "AOP_GOLDHILL_20230814__polygons.parquet",
+        "polygon_index_filename": "AOP_GOLDHILL_20230814__polygon_index.parquet",
+        "polygon_index_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__polygon_index.parquet",
+        "polygon_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__polygons.parquet",
+        "prepared_h5_filename": "AOP_GOLDHILL_20230814__working.h5",
+        "prepared_h5_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__working.h5",
+        "publication_figure_paths": [
+          "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/qa_publication/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__translation_quality.png",
+          "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/qa_publication/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__translation_quality.pdf"
+        ],
+        "qa_json_filename": "AOP_GOLDHILL_20230814__qa.json",
+        "qa_json_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__qa.json",
+        "qa_plot_filename": "AOP_GOLDHILL_20230814__qa.png",
+        "qa_plot_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__qa.png",
+        "qa_preview": {
+          "merged_preview": {
+            "columns_previewed": [],
+            "filter_applied": null,
+            "path": null,
+            "rows_previewed": 0,
+            "rows_total": 0
+          },
+          "nodata": {
+            "corrected_nodata_pct": 12.792424967564417,
+            "nodata_value": null,
+            "raw_nodata_pct": 12.724927893472929
+          },
+          "polygon": {
+            "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/inputs/drone_campaign_half_diameter_crowns.geojson",
+            "warning": null
+          }
+        },
+        "qa_warnings": [
+          "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+        ],
+        "radiometry": {
+          "convention": "physical = scale * stored + offset",
+          "encoding": {
+            "calibration_operations": "Already performed upstream; affine decoding only",
+            "encoding_verification_status": "VERIFIED_ENCODING",
+            "independent_physical_accuracy": "UNVERIFIED",
+            "input_encoding": "explicit_calibrated_affine",
+            "kind": "scaled_physical_reflectance",
+            "nodata": "NaN",
+            "physical_calibration_status": "VERIFIED",
+            "processing_state": "calibrated_reflectance",
+            "quality_mask": {
+              "convention": "true means valid",
+              "provenance": "TIFF per-band GDAL masks and declared alpha; finite source samples",
+              "status": "DOCUMENTED"
+            },
+            "saturation": {
+              "status": "NOT_PROVIDED"
+            },
+            "scale_direction": "multiplier",
+            "source_alpha_band_indices": [],
+            "source_dtype": "float32",
+            "source_encoding_contract": {
+              "independent_physical_accuracy": "UNVERIFIED",
+              "input_encoding": "explicit_calibrated_affine",
+              "offset": 0.0,
+              "processing_state": "calibrated_reflectance",
+              "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+              "scale": 0.0001999969482421875,
+              "schema_version": 1,
+              "verification_status": "VERIFIED_ENCODING",
+              "wavelengths_nm": [
+                444.0,
+                475.0,
+                531.0,
+                560.0,
+                650.0,
+                668.0,
+                705.0,
+                717.0,
+                740.0,
+                862.0
+              ]
+            },
+            "source_spectral_band_indices": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "source_units": "fractional physical reflectance",
+            "source_units_attribute": "not supplied",
+            "source_valid_mask_path": "/AOP-GOLDHILL-08-14-23-ExportPackage/Reflectance/Metadata/Source_Valid_Mask",
+            "stored_units": "scaled physical reflectance",
+            "valid_numerical_range": null
+          },
+          "offset": 0.0,
+          "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+          "scale": 0.0001999969482421875,
+          "status": "VALID"
+        },
+        "required_output_contract": [
+          "flight_identity",
+          "working_h5",
+          "working_stage",
+          "envi",
+          "envi_stage",
+          "corrected_native",
+          "correction_stage",
+          "flight_qa",
+          "flight_qa_json",
+          "polygon_index",
+          "polygon_library",
+          "matched_source_MicaSense_to-match_OLI_and_OLI-2",
+          "translated_Landsat_8_OLI",
+          "translation_provenance_Landsat_8_OLI",
+          "translation_qa_Landsat_8_OLI",
+          "translation_qa_json_Landsat_8_OLI",
+          "translation_publication_Landsat_8_OLI",
+          "translated_library_Landsat_8_OLI",
+          "qa_report_pdf",
+          "qa_summary_png",
+          "qa_summary_json",
+          "qa_report_stage"
+        ],
+        "resolved_band_map": {
+          "blue": {
+            "index": 0,
+            "wavelength": 444.0
+          },
+          "green": {
+            "index": 3,
+            "wavelength": 560.0
+          },
+          "nir": {
+            "index": 9,
+            "wavelength": 862.0
+          },
+          "red": {
+            "index": 4,
+            "wavelength": 650.0
+          }
+        },
+        "scientific_qa_status": "caution",
+        "solar_azimuth_max": 204.74526977539062,
+        "solar_azimuth_mean": 204.74081243436848,
+        "solar_azimuth_min": 204.73635864257812,
+        "solar_geometry_consistency": {
+          "acquisition_datetime": "2023-08-15T19:53:12.500000+00:00",
+          "acquisition_datetime_used": "2023-08-15T19:53:12.500000",
+          "candidate_positions": {
+            "timezone-aware": {
+              "azimuth_deg": 204.74081420898438,
+              "azimuth_difference_deg": -1.77461592443251e-06,
+              "datetime_utc": "2023-08-15T19:53:12.500000+00:00",
+              "zenith_deg": 27.772296905517578,
+              "zenith_difference_deg": -5.453045410774848e-07
+            }
+          },
+          "datetime_timezone_interpretation": "timezone-aware",
+          "expected_solar_azimuth_deg": 204.74081420898438,
+          "expected_solar_zenith_deg": 27.772296905517578,
+          "h5_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__working.h5",
+          "scene_center_latitude": 40.043644904839546,
+          "scene_center_longitude": -105.49489532321702,
+          "solar_azimuth_difference_deg": -1.77461592443251e-06,
+          "solar_azimuth_max": 204.74526977539062,
+          "solar_azimuth_mean": 204.74081243436848,
+          "solar_azimuth_min": 204.73635864257812,
+          "solar_geometry_consistency_reason": "Provisional scene-center comparison: maximum angular residual 0.00 degrees (review bands 5/20 degrees; correction geometry unchanged)",
+          "solar_geometry_consistency_status": "PASS",
+          "solar_geometry_source": "manifest_computed",
+          "solar_zenith_difference_deg": -5.453045410774848e-07,
+          "solar_zenith_max": 27.77381134033203,
+          "solar_zenith_mean": 27.772296360213037,
+          "solar_zenith_min": 27.770782470703125,
+          "source_solar_azimuth": {
+            "attributes": {},
+            "dtype": "float32",
+            "path": "/AOP-GOLDHILL-08-14-23-ExportPackage/Reflectance/Metadata/Solar_Azimuth_Angle",
+            "shape": [
+              2238,
+              3165
+            ]
+          },
+          "source_solar_zenith": {
+            "attributes": {},
+            "dtype": "float32",
+            "path": "/AOP-GOLDHILL-08-14-23-ExportPackage/Reflectance/Metadata/Solar_Zenith_Angle",
+            "shape": [
+              2238,
+              3165
+            ]
+          },
+          "supplied_solar_azimuth_circular_mean_deg": 204.74081243436845
+        },
+        "solar_geometry_source": "manifest_computed",
+        "solar_zenith_max": 27.77381134033203,
+        "solar_zenith_mean": 27.772296360213037,
+        "solar_zenith_min": 27.770782470703125,
+        "source_package": "AOP-GOLDHILL-08-14-23-ExportPackage",
+        "source_package_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2023/AOP-GOLDHILL-08-14-23-ExportPackage",
+        "spatial_dependencies_refreshed": true,
+        "spatial_diagnostics": {
+          "bounds_overlap_after_reproject": true,
+          "intersecting_polygon_count": 158,
+          "polygon_count": 7393,
+          "polygon_crs": "EPSG:5070",
+          "polygon_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/inputs/drone_campaign_half_diameter_crowns.geojson",
+          "polygon_reprojected": true,
+          "polygon_total_bounds": [
+            -2024424.4343962758,
+            1845973.2323780549,
+            -772085.1169764332,
+            2816836.5936851623
+          ],
+          "raster_bounds": [
+            457624.5,
+            4432606.75,
+            457940.9999999999,
+            4432830.55
+          ],
+          "raster_crs": "EPSG:26913",
+          "raster_height": 2238,
+          "raster_nodata": null,
+          "raster_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__corrected.img",
+          "raster_transform": [
+            0.09999999999996322,
+            -0.0,
+            457624.5,
+            -0.0,
+            -0.09999999999991677,
+            4432830.55
+          ],
+          "raster_width": 3165,
+          "reprojected_polygon_crs": "EPSG:26913",
+          "reprojected_polygon_total_bounds": [
+            -837506.2749578748,
+            4350003.508315675,
+            494839.5384564371,
+            5223956.191753704
+          ]
+        },
+        "status": "success_extracted",
+        "translated_library_paths": [
+          "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__polygons.parquet"
+        ],
+        "translation_naming_style": "micasense",
+        "translation_products": [
+          {
+            "analysis_level": "site_balanced",
+            "analysis_run_id": "4710c6434c2bef864df516fce0dd024b1f71a345b742fdf573db193e88f9a989",
+            "bands": [
+              {
+                "attention_flags": [],
+                "coefficient_band_index": 1,
+                "coefficient_set_version": "v1-fractional-reflectance-v1",
+                "coefficient_source_band_index": 1,
+                "coefficient_status": "validated",
+                "coefficient_warnings": [],
+                "fitted_correction_percent": -3.6503651632199627,
+                "flightline_slope_iqr": 0.0019342786157424685,
+                "intercept": 5.034403475336262e-05,
+                "native_source_band_index": 1,
+                "native_source_wavelength_nm": 444.0,
+                "r2": 0.9998476787992223,
+                "rmse": 0.00024565608735756733,
+                "site_slope_range": 0.002670689492890621,
+                "slope": 0.96168533165476,
+                "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+                "source_spectral_identity": "coastal aerosol",
+                "source_wavelength_nm": 444.0,
+                "target_band_index": 1,
+                "target_fwhm_nm": 16.0,
+                "target_sensor": "Landsat_8_OLI",
+                "target_spectral_identity": "coastal aerosol",
+                "target_wavelength_nm": 443.0,
+                "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI",
+                "worst_loso_r2": 0.9996273475471125,
+                "worst_loso_rmse": 0.00029758341272317874,
+                "worst_loso_site": "NIWO",
+                "x_max": 0.9942673828125,
+                "x_mean": 0.0276497820624949,
+                "x_min": 0.0
+              },
+              {
+                "attention_flags": [
+                  "site_dependence"
+                ],
+                "coefficient_band_index": 2,
+                "coefficient_set_version": "v1-fractional-reflectance-v1",
+                "coefficient_source_band_index": 2,
+                "coefficient_status": "caution",
+                "coefficient_warnings": [],
+                "fitted_correction_percent": 3.6543183903817256,
+                "flightline_slope_iqr": 0.04133221338993587,
+                "intercept": 0.0010299481222056954,
+                "native_source_band_index": 2,
+                "native_source_wavelength_nm": 475.0,
+                "r2": 0.9983345840185325,
+                "rmse": 0.0009055334826167228,
+                "site_slope_range": 0.05224377362981536,
+                "slope": 0.9988782388546036,
+                "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+                "source_spectral_identity": "blue",
+                "source_wavelength_nm": 475.0,
+                "target_band_index": 2,
+                "target_fwhm_nm": 60.0,
+                "target_sensor": "Landsat_8_OLI",
+                "target_spectral_identity": "blue",
+                "target_wavelength_nm": 482.0,
+                "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI",
+                "worst_loso_r2": 0.99250322929343,
+                "worst_loso_rmse": 0.0012796078495027829,
+                "worst_loso_site": "WREF",
+                "x_max": 1.00325986328125,
+                "x_mean": 0.02735410006544257,
+                "x_min": 0.0
+              },
+              {
+                "attention_flags": [
+                  "flightline_heterogeneity",
+                  "site_dependence"
+                ],
+                "coefficient_band_index": 3,
+                "coefficient_set_version": "v1-fractional-reflectance-v1",
+                "coefficient_source_band_index": 3,
+                "coefficient_status": "caution",
+                "coefficient_warnings": [],
+                "fitted_correction_percent": -7.542133378898497,
+                "flightline_slope_iqr": 0.06499841202376355,
+                "intercept": -0.0014579665095240898,
+                "native_source_band_index": 4,
+                "native_source_wavelength_nm": 560.0,
+                "r2": 0.995444227394984,
+                "rmse": 0.0020509054101769805,
+                "site_slope_range": 0.07461227197340847,
+                "slope": 0.953228728293304,
+                "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+                "source_spectral_identity": "green",
+                "source_wavelength_nm": 560.0,
+                "target_band_index": 3,
+                "target_fwhm_nm": 57.3,
+                "target_sensor": "Landsat_8_OLI",
+                "target_spectral_identity": "green",
+                "target_wavelength_nm": 561.4,
+                "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI",
+                "worst_loso_r2": 0.9849013534570165,
+                "worst_loso_rmse": 0.003641314960290194,
+                "worst_loso_site": "WREF",
+                "x_max": 1.10986298828125,
+                "x_mean": 0.05015708417769942,
+                "x_min": 0.0
+              },
+              {
+                "attention_flags": [
+                  "flightline_heterogeneity",
+                  "site_dependence"
+                ],
+                "coefficient_band_index": 4,
+                "coefficient_set_version": "v1-fractional-reflectance-v1",
+                "coefficient_source_band_index": 4,
+                "coefficient_status": "caution",
+                "coefficient_warnings": [],
+                "fitted_correction_percent": 8.664985525562058,
+                "flightline_slope_iqr": 0.0573813300845325,
+                "intercept": 0.0033844683157855,
+                "native_source_band_index": 6,
+                "native_source_wavelength_nm": 668.0,
+                "r2": 0.993753098745277,
+                "rmse": 0.0027086816479626376,
+                "site_slope_range": 0.076479991536749,
+                "slope": 0.9899977478697469,
+                "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+                "source_spectral_identity": "red",
+                "source_wavelength_nm": 668.0,
+                "target_band_index": 4,
+                "target_fwhm_nm": 37.5,
+                "target_sensor": "Landsat_8_OLI",
+                "target_spectral_identity": "red",
+                "target_wavelength_nm": 654.6,
+                "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI",
+                "worst_loso_r2": 0.9681090445815189,
+                "worst_loso_rmse": 0.003477093067161133,
+                "worst_loso_site": "WREF",
+                "x_max": 1.15269287109375,
+                "x_mean": 0.03542009542879834,
+                "x_min": 0.0
+              },
+              {
+                "attention_flags": [],
+                "coefficient_band_index": 5,
+                "coefficient_set_version": "v1-fractional-reflectance-v1",
+                "coefficient_source_band_index": 5,
+                "coefficient_status": "validated",
+                "coefficient_warnings": [],
+                "fitted_correction_percent": 0.24928186391295876,
+                "flightline_slope_iqr": 0.0014468187666821786,
+                "intercept": 0.0016503782253731061,
+                "native_source_band_index": 10,
+                "native_source_wavelength_nm": 862.0,
+                "r2": 0.9997983841744664,
+                "rmse": 0.001798465719698649,
+                "site_slope_range": 0.0041820661854897745,
+                "slope": 0.995723787619903,
+                "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+                "source_spectral_identity": "near infrared",
+                "source_wavelength_nm": 842.0,
+                "target_band_index": 5,
+                "target_fwhm_nm": 28.3,
+                "target_sensor": "Landsat_8_OLI",
+                "target_spectral_identity": "near infrared",
+                "target_wavelength_nm": 864.7,
+                "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI",
+                "worst_loso_r2": 0.999457162727246,
+                "worst_loso_rmse": 0.0020009351613098554,
+                "worst_loso_site": "NIWO",
+                "x_max": 1.2641123046875,
+                "x_mean": 0.2355891035782499,
+                "x_min": 0.0
+              }
+            ],
+            "brightness_adjustment": {
+              "configuration": {
+                "apply_rule": "value *= (1 + coeff_percent / 100)",
+                "apply_to": "micasense_drone_oli_product",
+                "bands": {
+                  "1": 4.04203,
+                  "2": 0.627942,
+                  "3": 7.314622,
+                  "4": 11.266579,
+                  "5": 0.290718
+                },
+                "coefficient_stat": "median",
+                "description": "Draft brightness coefficients to BRIGHTEN shade-masked MicaSense\u2192OLI drone products toward HLS_L30_NIWO_08202023. Same apply rule as landsat_to_micasense.json: value *= (1 + coeff/100). SIGN: positive = brighten the drone. Coeffs = (-1) * median 100*(drone-HLS)/HLS over 23 ROIs (drone was darker than HLS).",
+                "n_roi_band_pairs": 115,
+                "n_rois": 23,
+                "sign_convention": {
+                  "negative": "darken the product the coeffs are applied to",
+                  "positive": "brighten the product the coeffs are applied to",
+                  "this_file": "all bands positive \u2014 brighten drone toward HLS"
+                },
+                "system_pair": "micasense_to_hls_niwo_20230814_masked",
+                "unit": "percent"
+              },
+              "sha256": "e8c71e88256de821f998121e5b9b234b61914568fff0b57e5d9711c2bdd8a28f",
+              "stage": "post_affine_translation",
+              "status": "DRAFT",
+              "system_pair": "micasense_to_hls_niwo_20230814_masked"
+            },
+            "candidate_status": null,
+            "caution_target_bands": [
+              2,
+              3,
+              4
+            ],
+            "coefficient_path": "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/provenance/drone-calibration-translation/2026-11-19/aop-translation-audit/aop_derived_micasense_to_landsat_fractional_reflectance_registry.json",
+            "coefficient_set_version": "v1-fractional-reflectance-v1",
+            "coefficient_sha256": "48bdc4d874cb6dd9df84abb1d69ac8a356d710daadebcb485ed9a93f1fdfd0b0",
+            "coefficient_statuses": {
+              "1": "validated",
+              "2": "caution",
+              "3": "caution",
+              "4": "caution",
+              "5": "validated"
+            },
+            "created_utc": "2026-12-04T17:41:30.884064+00:00",
+            "embedded_translation_metadata": {
+              "bands": [
+                {
+                  "attention_flags": [],
+                  "coefficient_band_index": 1,
+                  "coefficient_set_version": "v1-fractional-reflectance-v1",
+                  "coefficient_source_band_index": 1,
+                  "coefficient_status": "validated",
+                  "coefficient_warnings": [],
+                  "fitted_correction_percent": -3.6503651632199627,
+                  "flightline_slope_iqr": 0.0019342786157424685,
+                  "intercept": 5.034403475336262e-05,
+                  "native_source_band_index": 1,
+                  "native_source_wavelength_nm": 444.0,
+                  "r2": 0.9998476787992223,
+                  "rmse": 0.00024565608735756733,
+                  "site_slope_range": 0.002670689492890621,
+                  "slope": 0.96168533165476,
+                  "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+                  "source_spectral_identity": "coastal aerosol",
+                  "source_wavelength_nm": 444.0,
+                  "target_band_index": 1,
+                  "target_fwhm_nm": 16.0,
+                  "target_sensor": "Landsat_8_OLI",
+                  "target_spectral_identity": "coastal aerosol",
+                  "target_wavelength_nm": 443.0,
+                  "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI",
+                  "worst_loso_r2": 0.9996273475471125,
+                  "worst_loso_rmse": 0.00029758341272317874,
+                  "worst_loso_site": "NIWO",
+                  "x_max": 0.9942673828125,
+                  "x_mean": 0.0276497820624949,
+                  "x_min": 0.0
+                },
+                {
+                  "attention_flags": [
+                    "site_dependence"
+                  ],
+                  "coefficient_band_index": 2,
+                  "coefficient_set_version": "v1-fractional-reflectance-v1",
+                  "coefficient_source_band_index": 2,
+                  "coefficient_status": "caution",
+                  "coefficient_warnings": [],
+                  "fitted_correction_percent": 3.6543183903817256,
+                  "flightline_slope_iqr": 0.04133221338993587,
+                  "intercept": 0.0010299481222056954,
+                  "native_source_band_index": 2,
+                  "native_source_wavelength_nm": 475.0,
+                  "r2": 0.9983345840185325,
+                  "rmse": 0.0009055334826167228,
+                  "site_slope_range": 0.05224377362981536,
+                  "slope": 0.9988782388546036,
+                  "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+                  "source_spectral_identity": "blue",
+                  "source_wavelength_nm": 475.0,
+                  "target_band_index": 2,
+                  "target_fwhm_nm": 60.0,
+                  "target_sensor": "Landsat_8_OLI",
+                  "target_spectral_identity": "blue",
+                  "target_wavelength_nm": 482.0,
+                  "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI",
+                  "worst_loso_r2": 0.99250322929343,
+                  "worst_loso_rmse": 0.0012796078495027829,
+                  "worst_loso_site": "WREF",
+                  "x_max": 1.00325986328125,
+                  "x_mean": 0.02735410006544257,
+                  "x_min": 0.0
+                },
+                {
+                  "attention_flags": [
+                    "flightline_heterogeneity",
+                    "site_dependence"
+                  ],
+                  "coefficient_band_index": 3,
+                  "coefficient_set_version": "v1-fractional-reflectance-v1",
+                  "coefficient_source_band_index": 3,
+                  "coefficient_status": "caution",
+                  "coefficient_warnings": [],
+                  "fitted_correction_percent": -7.542133378898497,
+                  "flightline_slope_iqr": 0.06499841202376355,
+                  "intercept": -0.0014579665095240898,
+                  "native_source_band_index": 4,
+                  "native_source_wavelength_nm": 560.0,
+                  "r2": 0.995444227394984,
+                  "rmse": 0.0020509054101769805,
+                  "site_slope_range": 0.07461227197340847,
+                  "slope": 0.953228728293304,
+                  "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+                  "source_spectral_identity": "green",
+                  "source_wavelength_nm": 560.0,
+                  "target_band_index": 3,
+                  "target_fwhm_nm": 57.3,
+                  "target_sensor": "Landsat_8_OLI",
+                  "target_spectral_identity": "green",
+                  "target_wavelength_nm": 561.4,
+                  "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI",
+                  "worst_loso_r2": 0.9849013534570165,
+                  "worst_loso_rmse": 0.003641314960290194,
+                  "worst_loso_site": "WREF",
+                  "x_max": 1.10986298828125,
+                  "x_mean": 0.05015708417769942,
+                  "x_min": 0.0
+                },
+                {
+                  "attention_flags": [
+                    "flightline_heterogeneity",
+                    "site_dependence"
+                  ],
+                  "coefficient_band_index": 4,
+                  "coefficient_set_version": "v1-fractional-reflectance-v1",
+                  "coefficient_source_band_index": 4,
+                  "coefficient_status": "caution",
+                  "coefficient_warnings": [],
+                  "fitted_correction_percent": 8.664985525562058,
+                  "flightline_slope_iqr": 0.0573813300845325,
+                  "intercept": 0.0033844683157855,
+                  "native_source_band_index": 6,
+                  "native_source_wavelength_nm": 668.0,
+                  "r2": 0.993753098745277,
+                  "rmse": 0.0027086816479626376,
+                  "site_slope_range": 0.076479991536749,
+                  "slope": 0.9899977478697469,
+                  "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+                  "source_spectral_identity": "red",
+                  "source_wavelength_nm": 668.0,
+                  "target_band_index": 4,
+                  "target_fwhm_nm": 37.5,
+                  "target_sensor": "Landsat_8_OLI",
+                  "target_spectral_identity": "red",
+                  "target_wavelength_nm": 654.6,
+                  "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI",
+                  "worst_loso_r2": 0.9681090445815189,
+                  "worst_loso_rmse": 0.003477093067161133,
+                  "worst_loso_site": "WREF",
+                  "x_max": 1.15269287109375,
+                  "x_mean": 0.03542009542879834,
+                  "x_min": 0.0
+                },
+                {
+                  "attention_flags": [],
+                  "coefficient_band_index": 5,
+                  "coefficient_set_version": "v1-fractional-reflectance-v1",
+                  "coefficient_source_band_index": 5,
+                  "coefficient_status": "validated",
+                  "coefficient_warnings": [],
+                  "fitted_correction_percent": 0.24928186391295876,
+                  "flightline_slope_iqr": 0.0014468187666821786,
+                  "intercept": 0.0016503782253731061,
+                  "native_source_band_index": 10,
+                  "native_source_wavelength_nm": 862.0,
+                  "r2": 0.9997983841744664,
+                  "rmse": 0.001798465719698649,
+                  "site_slope_range": 0.0041820661854897745,
+                  "slope": 0.995723787619903,
+                  "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+                  "source_spectral_identity": "near infrared",
+                  "source_wavelength_nm": 842.0,
+                  "target_band_index": 5,
+                  "target_fwhm_nm": 28.3,
+                  "target_sensor": "Landsat_8_OLI",
+                  "target_spectral_identity": "near infrared",
+                  "target_wavelength_nm": 864.7,
+                  "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI",
+                  "worst_loso_r2": 0.999457162727246,
+                  "worst_loso_rmse": 0.0020009351613098554,
+                  "worst_loso_site": "NIWO",
+                  "x_max": 1.2641123046875,
+                  "x_mean": 0.2355891035782499,
+                  "x_min": 0.0
+                }
+              ],
+              "brightness_adjustment": {
+                "configuration": {
+                  "apply_rule": "value *= (1 + coeff_percent / 100)",
+                  "apply_to": "micasense_drone_oli_product",
+                  "bands": {
+                    "1": 4.04203,
+                    "2": 0.627942,
+                    "3": 7.314622,
+                    "4": 11.266579,
+                    "5": 0.290718
+                  },
+                  "coefficient_stat": "median",
+                  "description": "Draft brightness coefficients to BRIGHTEN shade-masked MicaSense\u2192OLI drone products toward HLS_L30_NIWO_08202023. Same apply rule as landsat_to_micasense.json: value *= (1 + coeff/100). SIGN: positive = brighten the drone. Coeffs = (-1) * median 100*(drone-HLS)/HLS over 23 ROIs (drone was darker than HLS).",
+                  "n_roi_band_pairs": 115,
+                  "n_rois": 23,
+                  "sign_convention": {
+                    "negative": "darken the product the coeffs are applied to",
+                    "positive": "brighten the product the coeffs are applied to",
+                    "this_file": "all bands positive \u2014 brighten drone toward HLS"
+                  },
+                  "system_pair": "micasense_to_hls_niwo_20230814_masked",
+                  "unit": "percent"
+                },
+                "sha256": "e8c71e88256de821f998121e5b9b234b61914568fff0b57e5d9711c2bdd8a28f",
+                "stage": "post_affine_translation",
+                "status": "DRAFT",
+                "system_pair": "micasense_to_hls_niwo_20230814_masked"
+              },
+              "coefficient_path": "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/provenance/drone-calibration-translation/2026-11-19/aop-translation-audit/aop_derived_micasense_to_landsat_fractional_reflectance_registry.json",
+              "coefficient_set_version": "v1-fractional-reflectance-v1",
+              "coefficient_sha256": "48bdc4d874cb6dd9df84abb1d69ac8a356d710daadebcb485ed9a93f1fdfd0b0",
+              "equation_in_fractional_reflectance": "target = slope * source + intercept",
+              "evidence_boundary": "Both axes are synthetic products convolved from the same corrected NEON source. Coefficients are descriptive diagnostics, not empirical sensor calibration.",
+              "experimental_failed_brdf_qa": false,
+              "experimental_input": false,
+              "experimental_input_provenance": null,
+              "input_radiometry": {
+                "convention": "physical = scale * stored + offset",
+                "encoding": {
+                  "calibration_operations": "Already performed upstream; affine decoding only",
+                  "encoding_verification_status": "VERIFIED_ENCODING",
+                  "independent_physical_accuracy": "UNVERIFIED",
+                  "input_encoding": "explicit_calibrated_affine",
+                  "kind": "scaled_physical_reflectance",
+                  "nodata": "NaN",
+                  "physical_calibration_status": "VERIFIED",
+                  "processing_state": "calibrated_reflectance",
+                  "quality_mask": {
+                    "convention": "true means valid",
+                    "provenance": "TIFF per-band GDAL masks and declared alpha; finite source samples",
+                    "status": "DOCUMENTED"
+                  },
+                  "saturation": {
+                    "status": "NOT_PROVIDED"
+                  },
+                  "scale_direction": "multiplier",
+                  "source_alpha_band_indices": [],
+                  "source_dtype": "float32",
+                  "source_encoding_contract": {
+                    "independent_physical_accuracy": "UNVERIFIED",
+                    "input_encoding": "explicit_calibrated_affine",
+                    "offset": 0.0,
+                    "processing_state": "calibrated_reflectance",
+                    "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+                    "scale": 0.0001999969482421875,
+                    "schema_version": 1,
+                    "verification_status": "VERIFIED_ENCODING",
+                    "wavelengths_nm": [
+                      444.0,
+                      475.0,
+                      531.0,
+                      560.0,
+                      650.0,
+                      668.0,
+                      705.0,
+                      717.0,
+                      740.0,
+                      862.0
+                    ]
+                  },
+                  "source_spectral_band_indices": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "source_units": "fractional physical reflectance",
+                  "source_units_attribute": "not supplied",
+                  "source_valid_mask_path": "/AOP-GOLDHILL-08-14-23-ExportPackage/Reflectance/Metadata/Source_Valid_Mask",
+                  "stored_units": "scaled physical reflectance",
+                  "valid_numerical_range": null
+                },
+                "offset": 0.0,
+                "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+                "scale": 0.0001999969482421875,
+                "status": "VALID"
+              },
+              "is_actual_landsat_observation": false,
+              "output_radiometry": {
+                "convention": "physical = scale * stored + offset",
+                "offset": 0.0,
+                "provenance": "Affine translation in verified physical-reflectance units",
+                "scale": 0.0001,
+                "status": "VALID"
+              },
+              "output_scale_factor": 10000.0,
+              "output_stored_units": "fractional reflectance multiplied by output_scale_factor",
+              "product_type": "MicaSense translated to Landsat-like reflectance",
+              "run_metadata": {
+                "campaign_inputs": {
+                  "actual_mosaic_contributors": "UNKNOWN",
+                  "camera_metadata": {
+                    "actual_contributors": "UNVERIFIED",
+                    "adopted_crs": "EPSG:26913",
+                    "crs_overridden": true,
+                    "crs_override_provenance": "Processing report project and DEM EPSG:26913 (report pages18/19); independently documented in provenance/goldhill-viewing-geometry/2026-11-04/flight_and_crs.json; current XY/raster overlap. Source says5070 and remains unchanged.",
+                    "declared_crs": "EPSG:5070",
+                    "distinct_positions": 565,
+                    "duplicate_photo_id_rows": 0,
+                    "maximum_rotation_orthogonality_error": 1.2462104681532082e-09,
+                    "orientation_convention": "UNVERIFIED",
+                    "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2023_AOP-GOLDHILL-08-14-23-ExportPackage/camera/AOP-GOLDHILL-8-14-2023-camera-locations.csv",
+                    "photo_rows": 5650,
+                    "rotation_determinant_range": [
+                      0.9999999985797828,
+                      1.0000000014344355
+                    ],
+                    "row_identity": "original_csv_row_order",
+                    "source_sha256": "3cc4505e80353b50bb04b530e369e168d258724047f2903a7262c5ca9d4ce53d",
+                    "timestamps": "NOT_PRESENT_IN_THIS_CONTRACT",
+                    "vertical_datum": "UNVERIFIED"
+                  },
+                  "inputs": {
+                    "camera_geometry": {
+                      "assignment_policy": "nearest_camera_scenario",
+                      "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+                      "camera_locations": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2023_AOP-GOLDHILL-08-14-23-ExportPackage/camera/AOP-GOLDHILL-8-14-2023-camera-locations.csv",
+                      "camera_locations_identity": {
+                        "modified_time_ns": 1796397762938650356,
+                        "size_bytes": 1106508
+                      },
+                      "camera_sha256": "3cc4505e80353b50bb04b530e369e168d258724047f2903a7262c5ca9d4ce53d",
+                      "crs_override": "EPSG:26913",
+                      "crs_override_provenance": "Processing report project and DEM EPSG:26913 (report pages18/19); independently documented in provenance/goldhill-viewing-geometry/2026-11-04/flight_and_crs.json; current XY/raster overlap. Source says5070 and remains unchanged.",
+                      "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+                      "max_view_zenith_deg": 85,
+                      "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed.",
+                      "surface": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2023_AOP-GOLDHILL-08-14-23-ExportPackage/auxiliary/surface/aligned_dem.tif",
+                      "surface_identity": {
+                        "modified_time_ns": 1796397881552082637,
+                        "size_bytes": 19837981
+                      }
+                    },
+                    "processing_mask": {
+                      "allowed_values": [
+                        0,
+                        1,
+                        255
+                      ],
+                      "keep_value": 0,
+                      "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/masks/AOP_GOLDHILL_20230814.tif",
+                      "path_identity": {
+                        "modified_time_ns": 1796397883031071773,
+                        "size_bytes": 389380
+                      },
+                      "provenance": "Existing fixed relative-visible brightness exclusion at 0.1 of pre-correction positive-mean p95; candidate dark pixels, not verified shade. Policy SHA256 bdedcb6e68731d3b44c5ede1a3fbcaa4922518a5c8d37074ed8d8bba58c740b1; source SHA256 9ac5e298bf447cd03c7b92c6154ed9686dbe0db5225045dcf3c383a4e47522ab"
+                    }
+                  },
+                  "interpretation": "Declared operational geometry; not independent reflectance validation",
+                  "keep_mask_path": "/AOP-GOLDHILL-08-14-23-ExportPackage/Reflectance/Metadata/Campaign_Keep_Mask",
+                  "retained_pixels": 6181929,
+                  "schema_version": 1,
+                  "total_pixels": 7083270
+                }
+              },
+              "schema_version": 1,
+              "source_corrected_image": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__corrected.img",
+              "source_header_sha256": "98a67b823078bbe19c140af0a040dcf38a5abc859fad3aa5997f02150d63e142",
+              "target_sensor": "Landsat_8_OLI"
+            },
+            "equation": "target = slope * source + intercept",
+            "evidence_boundary": "Both axes are synthetic products convolved from the same corrected NEON source. Coefficients are descriptive diagnostics, not empirical sensor calibration.",
+            "experimental_input": false,
+            "experimental_input_provenance": null,
+            "input_radiometry": {
+              "convention": "physical = scale * stored + offset",
+              "encoding": {
+                "calibration_operations": "Already performed upstream; affine decoding only",
+                "encoding_verification_status": "VERIFIED_ENCODING",
+                "independent_physical_accuracy": "UNVERIFIED",
+                "input_encoding": "explicit_calibrated_affine",
+                "kind": "scaled_physical_reflectance",
+                "nodata": "NaN",
+                "physical_calibration_status": "VERIFIED",
+                "processing_state": "calibrated_reflectance",
+                "quality_mask": {
+                  "convention": "true means valid",
+                  "provenance": "TIFF per-band GDAL masks and declared alpha; finite source samples",
+                  "status": "DOCUMENTED"
+                },
+                "saturation": {
+                  "status": "NOT_PROVIDED"
+                },
+                "scale_direction": "multiplier",
+                "source_alpha_band_indices": [],
+                "source_dtype": "float32",
+                "source_encoding_contract": {
+                  "independent_physical_accuracy": "UNVERIFIED",
+                  "input_encoding": "explicit_calibrated_affine",
+                  "offset": 0.0,
+                  "processing_state": "calibrated_reflectance",
+                  "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+                  "scale": 0.0001999969482421875,
+                  "schema_version": 1,
+                  "verification_status": "VERIFIED_ENCODING",
+                  "wavelengths_nm": [
+                    444.0,
+                    475.0,
+                    531.0,
+                    560.0,
+                    650.0,
+                    668.0,
+                    705.0,
+                    717.0,
+                    740.0,
+                    862.0
+                  ]
+                },
+                "source_spectral_band_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "source_units": "fractional physical reflectance",
+                "source_units_attribute": "not supplied",
+                "source_valid_mask_path": "/AOP-GOLDHILL-08-14-23-ExportPackage/Reflectance/Metadata/Source_Valid_Mask",
+                "stored_units": "scaled physical reflectance",
+                "valid_numerical_range": null
+              },
+              "offset": 0.0,
+              "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+              "scale": 0.0001999969482421875,
+              "status": "VALID"
+            },
+            "is_actual_landsat_observation": false,
+            "output_hdr": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi.hdr",
+            "output_img": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi.img",
+            "output_radiometry": {
+              "convention": "physical = scale * stored + offset",
+              "offset": 0.0,
+              "provenance": "Affine translation in verified physical-reflectance units",
+              "scale": 0.0001,
+              "status": "VALID"
+            },
+            "output_scale_factor": 10000.0,
+            "product_type": "landsat_like_translated",
+            "provenance_json": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__translation.json",
+            "schema_version": 1,
+            "scientific_validation_status": "NOT_DECLARED",
+            "source_corrected_hdr": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__corrected.hdr",
+            "source_corrected_img": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__corrected.img",
+            "source_fingerprint": {
+              "header": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__corrected.hdr",
+              "header_sha256": "98a67b823078bbe19c140af0a040dcf38a5abc859fad3aa5997f02150d63e142",
+              "image": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__corrected.img",
+              "image_mtime_ns": 1796406090349702360,
+              "image_size": 283330800
+            },
+            "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+            "spectralbridge_version": "2.3.0rc1",
+            "status": "created",
+            "summary_units": "stored values; divide by output_scale_factor for reflectance",
+            "target_sensor": "Landsat_8_OLI",
+            "training_range_checks": {
+              "1": {
+                "observed_max": 12.313700675964355,
+                "observed_min": 0.00012408973998390138,
+                "status": "overlap",
+                "training_max": 0.9942673828125,
+                "training_min": 0.0
+              },
+              "2": {
+                "observed_max": 14.68882942199707,
+                "observed_min": 1.876814894785639e-05,
+                "status": "overlap",
+                "training_max": 1.00325986328125,
+                "training_min": 0.0
+              },
+              "3": {
+                "observed_max": 22.042953491210938,
+                "observed_min": 0.0014794138260185719,
+                "status": "overlap",
+                "training_max": 1.10986298828125,
+                "training_min": 0.0
+              },
+              "4": {
+                "observed_max": 18.819326400756836,
+                "observed_min": 1.2277741006982978e-05,
+                "status": "overlap",
+                "training_max": 1.15269287109375,
+                "training_min": 0.0
+              },
+              "5": {
+                "observed_max": 0.6519660949707031,
+                "observed_min": 0.023455757647752762,
+                "status": "overlap",
+                "training_max": 1.2641123046875,
+                "training_min": 0.0
+              }
+            },
+            "translated_value_summaries": [
+              {
+                "maximum": 123206.1171875,
+                "median": 239.08700561523438,
+                "minimum": 1.7653781175613403,
+                "target_band_index": 1,
+                "target_wavelength_nm": 443.0,
+                "valid_fraction": 0.8720757503243558
+              },
+              {
+                "maximum": 147655.234375,
+                "median": 295.13330078125,
+                "minimum": 10.552803993225098,
+                "target_band_index": 2,
+                "target_wavelength_nm": 482.0,
+                "valid_fraction": 0.8720757503243558
+              },
+              {
+                "maximum": 225473.59375,
+                "median": 537.331787109375,
+                "minimum": -0.5123931169509888,
+                "target_band_index": 3,
+                "target_wavelength_nm": 561.4,
+                "valid_fraction": 0.8720757503243558
+              },
+              {
+                "maximum": 207339.421875,
+                "median": 459.5535888671875,
+                "minimum": 37.79306411743164,
+                "target_band_index": 4,
+                "target_wavelength_nm": 654.6,
+                "valid_fraction": 0.8720757503243558
+              },
+              {
+                "maximum": 6527.20654296875,
+                "median": 2182.24609375,
+                "minimum": 250.78529357910156,
+                "target_band_index": 5,
+                "target_wavelength_nm": 864.7,
+                "valid_fraction": 0.8720757503243558
+              }
+            ],
+            "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI",
+            "translation_signature_sha256": "fda5989607eba4dc9bccb6c47578e68ac28ba8e8cdaf6a5c5fc3a8f4b1f161ed",
+            "value_scale_checks": {},
+            "warnings": [
+              "Both axes are synthetic products convolved from the same corrected NEON source. Coefficients are descriptive diagnostics, not empirical sensor calibration.",
+              "Draft NIWO-derived post-translation brightness applied for configured general use; independent cross-site validation remains unverified.",
+              "One or more production coefficients are marked caution; review band-level validation evidence."
+            ],
+            "weighting": "each site has equal total weight"
+          }
+        ],
+        "translation_qa_paths": [
+          "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__translation_qa.png",
+          "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__translation_qa.json"
+        ],
+        "working_h5_filename": "AOP_GOLDHILL_20230814__working.h5",
+        "working_h5_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__working.h5",
+        "working_raster": "AOP_GOLDHILL_20230814__envi.img",
+        "working_raster_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814__envi.img"
+      }
+    ],
+    "input_source_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2023/AOP-GOLDHILL-08-14-23-ExportPackage/verified_reflectance.tif",
+    "input_source_path_exists": true,
+    "input_source_path_resolved": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2023/AOP-GOLDHILL-08-14-23-ExportPackage/verified_reflectance.tif",
+    "input_source_path_type": "file",
+    "landsat_product": null,
+    "landsat_qa_requested": false,
+    "landsat_search_days": 16,
+    "merge_extractions": false,
+    "merged_path": null,
+    "ndvi_brdf_bins_enabled": false,
+    "parquet_chunk_size": 2048,
+    "platform": "drone",
+    "polygon_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/inputs/drone_campaign_half_diameter_crowns.geojson",
+    "qa_report_stage": "complete",
+    "qa_summary_figure": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/qa/summary/drone_qa_summary.png",
+    "qa_summary_pdf": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/qa_summary.pdf",
+    "qa_summary_pdf_filename": "qa_summary.pdf",
+    "require_solar_geometry": true,
+    "run_id": "66a5e9878b8a3ed1a0e52cd78838485b742db14c8c521b59a1d940fba8f44680",
+    "run_root": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage",
+    "schema_version": 2,
+    "scientific_qa_status": "caution",
+    "skipped_no_polygon_overlap_count": 0,
+    "source_fingerprints": [
+      {
+        "modified_time_ns": 1796397873690876926,
+        "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2023/AOP-GOLDHILL-08-14-23-ExportPackage/verified_reflectance.tif",
+        "size_bytes": 307214481
+      },
+      {
+        "modified_time_ns": 1796401617966165722,
+        "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/inputs/drone_campaign_half_diameter_crowns.geojson",
+        "size_bytes": 14309891
+      },
+      {
+        "modified_time_ns": 1796401331153718882,
+        "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/reviewed_manifest.csv",
+        "size_bytes": 6523
+      },
+      {
+        "modified_time_ns": 1795128418212018832,
+        "path": "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/provenance/drone-calibration-translation/2026-11-19/aop-translation-audit/aop_derived_micasense_to_landsat_fractional_reflectance_registry.json",
+        "size_bytes": 38854
+      }
+    ],
+    "spectral_branch": "affine_cross_sensor_translation",
+    "spectralbridge_version": "2.3.0rc1",
+    "status": "complete",
+    "status_counts": {
+      "blocked_scientific": 0,
+      "failed_other": 0,
+      "success_extracted": 1,
+      "success_qa_only_no_polygon_overlap": 0,
+      "success_qa_only_no_polygons": 0
+    },
+    "success_count": 1,
+    "success_extracted_count": 1,
+    "success_qa_only_no_polygon_overlap_count": 0,
+    "success_qa_only_no_polygons_count": 0,
+    "supported_input_extensions": [
+      ".h5",
+      ".tif",
+      ".tiff"
+    ],
+    "total_wall_time_seconds": 160.993,
+    "translated_merged_path": null,
+    "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+    "translation_coefficient_path": "provenance/drone-calibration-translation/2026-11-19/aop-translation-audit/aop_derived_micasense_to_landsat_fractional_reflectance_registry.json",
+    "translation_naming_style": "micasense",
+    "translation_output_scale_factor": 10000.0,
+    "translation_requested": true,
+    "translation_strict": false,
+    "translation_target_sensors": [
+      "Landsat_8_OLI"
+    ],
+    "translation_weighting": "site_balanced"
+  },
+  "qa_summary_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/drone_qa_summary.json",
+  "qa_summary_pdf": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/qa_summary.pdf",
+  "status": "complete",
+  "translated_libraries": [
+    "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi__polygons.parquet"
+  ],
+  "translated_merged": null,
+  "translation_outputs": [
+    "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/5ef21cd1ff660b02/flight_products/2023_AOP-GOLDHILL-08-14-23-ExportPackage/AOP_GOLDHILL_20230814/AOP_GOLDHILL_20230814_micasense_translated_to_oli_envi.img"
+  ]
+}

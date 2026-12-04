@@ -1,0 +1,244 @@
+{
+  "blocked": [],
+  "failed": [
+    {
+      "error": "Camera/processing mask leaves no eligible pixels",
+      "input": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2024/beartoothManual_1-07-29-24-ExportPackage/verified_reflectance.tif"
+    }
+  ],
+  "matched_source_outputs": [],
+  "merged": null,
+  "merged_csv": null,
+  "outputs": [],
+  "platform": "drone",
+  "processed": [],
+  "qa_summary": {
+    "attempted_total": 1,
+    "average_successful_flight_seconds": null,
+    "blocked_scientific_count": 0,
+    "brightness_adjustment_applied": false,
+    "brightness_adjustment_requested": true,
+    "brightness_offset": 0.0,
+    "cloud_mask_applied": false,
+    "comparison_neon_product": null,
+    "configuration": {
+      "apply_brdf": true,
+      "apply_topo": true,
+      "brdf_validation_policy": "source-footprint-resolved-predictions-v1",
+      "campaign_inputs": {
+        "camera_geometry": {
+          "assignment_policy": "nearest_camera_scenario",
+          "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+          "camera_locations": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2024_beartoothManual_1-07-29-24-ExportPackage/camera/beartoothManual_1-07-29-24-camera-locations.csv",
+          "camera_locations_identity": {
+            "modified_time_ns": 1796399148420454251,
+            "size_bytes": 532551
+          },
+          "camera_sha256": "3d1a24a39aebe24a5b8ca287800cc1a8f86111678a4ebd50b67b20b1c7327f33",
+          "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+          "max_view_zenith_deg": 85,
+          "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed.",
+          "surface": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/staged_sources/2024_beartoothManual_1-07-29-24-ExportPackage/auxiliary/surface/aligned_dem.tif",
+          "surface_identity": {
+            "modified_time_ns": 1796399209513023249,
+            "size_bytes": 3795514
+          }
+        },
+        "processing_mask": {
+          "allowed_values": [
+            0,
+            1,
+            255
+          ],
+          "keep_value": 0,
+          "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/masks/beartoothManual_1_20240729.tif",
+          "path_identity": {
+            "modified_time_ns": 1796399210055795495,
+            "size_bytes": 79249
+          },
+          "provenance": "Existing fixed relative-visible brightness exclusion at 0.1 of pre-correction positive-mean p95; candidate dark pixels, not verified shade. Policy SHA256 bdedcb6e68731d3b44c5ede1a3fbcaa4922518a5c8d37074ed8d8bba58c740b1; source SHA256 4a96e3558532290f1d1309c648434787966c7fa37cf3605bc5c24e7ca2bb7867"
+        }
+      },
+      "extraction_mode": "polygon",
+      "landsat_qa": false,
+      "landsat_search_days": 16,
+      "merge_extractions": false,
+      "require_solar_geometry": true,
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "translation_naming_style": "micasense",
+      "translation_output_scale_factor": 10000.0,
+      "translation_requested": true,
+      "translation_strict": false,
+      "translation_target_sensors": [
+        "Landsat_8_OLI"
+      ],
+      "translation_weighting": "site_balanced",
+      "use_ndvi_brdf_bins": false
+    },
+    "created_utc": "2026-12-04T17:59:48.515158+00:00",
+    "discovered_total": 1,
+    "drone_manifest_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/reviewed_manifest.csv",
+    "drone_manifest_timezone": "UTC",
+    "execution_status": "completed_with_failures",
+    "extraction_mode": "polygon",
+    "failed_other_count": 1,
+    "files": [
+      {
+        "acquisition_datetime_source": "drone_manifest",
+        "acquisition_timezone": "UTC",
+        "base_name": "beartoothManual_1_20240729",
+        "corrected_raster": "beartoothManual_1_20240729__corrected.img",
+        "corrected_raster_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1_20240729/beartoothManual_1_20240729__corrected.img",
+        "correction_failure_reason": null,
+        "correction_status_source": "live_run",
+        "drone_manifest_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/reviewed_manifest.csv",
+        "elapsed_seconds": 1.54,
+        "error": "Camera/processing mask leaves no eligible pixels",
+        "execution_status": "failed",
+        "extraction_mode": "polygon",
+        "flags": {
+          "brdf_ready": false,
+          "brdf_requested": true,
+          "brightness_applied": false,
+          "brightness_requested": true,
+          "cloud_applied": false,
+          "correction_failed": false,
+          "ndvi_brdf_bins_enabled": false,
+          "topo_ready": false,
+          "topo_requested": true,
+          "translation_applied": false,
+          "translation_requested": true
+        },
+        "flight_dir": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1_20240729",
+        "flight_stem": "beartoothManual_1_20240729",
+        "full_extraction_csv_error": null,
+        "full_extraction_csv_filename": null,
+        "full_extraction_csv_path": null,
+        "full_extraction_filename": null,
+        "full_extraction_path": null,
+        "input_h5_filename": null,
+        "input_h5_path": null,
+        "input_source_filename": "verified_reflectance.tif",
+        "input_source_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2024/beartoothManual_1-07-29-24-ExportPackage/verified_reflectance.tif",
+        "input_source_type": "tiff",
+        "manifest_flight_datetime": "2024-08-01T19:28:54+00:00",
+        "matched_source_products": [],
+        "merged_csv_error": null,
+        "merged_csv_filename": null,
+        "merged_csv_path": null,
+        "merged_filename": null,
+        "overlay_debug_filename": "beartoothManual_1_20240729__overlay_debug.png",
+        "overlay_debug_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1_20240729/beartoothManual_1_20240729__overlay_debug.png",
+        "platform": "drone",
+        "polygon_csv_error": null,
+        "polygon_csv_filename": null,
+        "polygon_csv_path": null,
+        "polygon_extraction_attempted": false,
+        "polygon_extraction_ran": false,
+        "polygon_extraction_skipped_reason": null,
+        "polygon_filename": "beartoothManual_1_20240729__polygons.parquet",
+        "polygon_index_filename": "beartoothManual_1_20240729__polygon_index.parquet",
+        "polygon_index_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1_20240729/beartoothManual_1_20240729__polygon_index.parquet",
+        "polygon_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1_20240729/beartoothManual_1_20240729__polygons.parquet",
+        "publication_figure_paths": [],
+        "qa_json_filename": "beartoothManual_1_20240729__qa.json",
+        "qa_json_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1_20240729/beartoothManual_1_20240729__qa.json",
+        "qa_plot_filename": "beartoothManual_1_20240729__qa.png",
+        "qa_plot_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1_20240729/beartoothManual_1_20240729__qa.png",
+        "scientific_qa_status": "not_evaluated",
+        "source_package": "beartoothManual_1-07-29-24-ExportPackage",
+        "source_package_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2024/beartoothManual_1-07-29-24-ExportPackage",
+        "status": "failed_other",
+        "translated_library_paths": [],
+        "translation_products": [],
+        "translation_qa_paths": [],
+        "working_h5_filename": "beartoothManual_1_20240729__working.h5",
+        "working_h5_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1_20240729/beartoothManual_1_20240729__working.h5",
+        "working_raster": "beartoothManual_1_20240729__envi.img",
+        "working_raster_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1_20240729/beartoothManual_1_20240729__envi.img"
+      }
+    ],
+    "input_source_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2024/beartoothManual_1-07-29-24-ExportPackage/verified_reflectance.tif",
+    "input_source_path_exists": true,
+    "input_source_path_resolved": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2024/beartoothManual_1-07-29-24-ExportPackage/verified_reflectance.tif",
+    "input_source_path_type": "file",
+    "landsat_product": null,
+    "landsat_qa_requested": false,
+    "landsat_search_days": 16,
+    "merge_extractions": false,
+    "merged_path": null,
+    "ndvi_brdf_bins_enabled": false,
+    "parquet_chunk_size": 2048,
+    "platform": "drone",
+    "polygon_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/inputs/drone_campaign_half_diameter_crowns.geojson",
+    "qa_report_stage": "complete",
+    "qa_summary_figure": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/qa/summary/drone_qa_summary.png",
+    "qa_summary_pdf": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/qa_summary.pdf",
+    "qa_summary_pdf_filename": "qa_summary.pdf",
+    "require_solar_geometry": true,
+    "run_id": "1dbbfad9f5201ae5731042fc5dd14ad8cfc50b2106d848f4a5119d294809f90a",
+    "run_root": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage",
+    "schema_version": 2,
+    "scientific_qa_status": "not_evaluated",
+    "skipped_no_polygon_overlap_count": 0,
+    "source_fingerprints": [
+      {
+        "modified_time_ns": 1796399202968585215,
+        "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/prepared_sources/original_alpha/2024/beartoothManual_1-07-29-24-ExportPackage/verified_reflectance.tif",
+        "size_bytes": 54789448
+      },
+      {
+        "modified_time_ns": 1796401617966165722,
+        "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/inputs/drone_campaign_half_diameter_crowns.geojson",
+        "size_bytes": 14309891
+      },
+      {
+        "modified_time_ns": 1796401331153718882,
+        "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/reviewed_manifest.csv",
+        "size_bytes": 6523
+      },
+      {
+        "modified_time_ns": 1795128418212018832,
+        "path": "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/provenance/drone-calibration-translation/2026-11-19/aop-translation-audit/aop_derived_micasense_to_landsat_fractional_reflectance_registry.json",
+        "size_bytes": 38854
+      }
+    ],
+    "spectral_branch": "affine_cross_sensor_translation",
+    "spectralbridge_version": "2.3.0rc1",
+    "status": "incomplete",
+    "status_counts": {
+      "blocked_scientific": 0,
+      "failed_other": 1,
+      "success_extracted": 0,
+      "success_qa_only_no_polygon_overlap": 0,
+      "success_qa_only_no_polygons": 0
+    },
+    "success_count": 0,
+    "success_extracted_count": 0,
+    "success_qa_only_no_polygon_overlap_count": 0,
+    "success_qa_only_no_polygons_count": 0,
+    "supported_input_extensions": [
+      ".h5",
+      ".tif",
+      ".tiff"
+    ],
+    "total_wall_time_seconds": 1.611,
+    "translated_merged_path": null,
+    "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+    "translation_coefficient_path": "provenance/drone-calibration-translation/2026-11-19/aop-translation-audit/aop_derived_micasense_to_landsat_fractional_reflectance_registry.json",
+    "translation_naming_style": "micasense",
+    "translation_output_scale_factor": 10000.0,
+    "translation_requested": true,
+    "translation_strict": false,
+    "translation_target_sensors": [
+      "Landsat_8_OLI"
+    ],
+    "translation_weighting": "site_balanced"
+  },
+  "qa_summary_path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/drone_qa_summary.json",
+  "qa_summary_pdf": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/drone_2023_2024_calibrated_v1/90a2a872b2796d70/flight_products/2024_beartoothManual_1-07-29-24-ExportPackage/qa_summary.pdf",
+  "status": "incomplete",
+  "translated_libraries": [],
+  "translated_merged": null,
+  "translation_outputs": []
+}
