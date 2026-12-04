@@ -1,0 +1,116 @@
+{
+  "package": "kremmling_2-06-05-24-ExportPackage",
+  "year": 2024,
+  "blockers": [],
+  "configuration_needed": [
+    "Bind this legacy source to its established encoding using source_radiometry or a checksum-bound sidecar; see the encoding table in docs/vignettes/drone-processing.md. This is missing source configuration, not an unimplemented conversion.",
+    "Select the implemented reviewed_index or acknowledged nearest_camera_scenario policy and record the surface/height interpretation in camera_geometry; no new camera algorithm is required"
+  ],
+  "checks": {
+    "aspect": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_aspect.tif",
+      "bytes": 5388249,
+      "sha256": "b14e49369bda4288d7a202a6141a012703daf88bf21d30b7a9cab0a83c24a580"
+    },
+    "dem_candidate": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_dem.tif",
+      "bytes": 3952121,
+      "sha256": "0d0f24440996efb6758ed0bb3c34516fa056c565681f03569e2811f8a47dca40"
+    },
+    "orthomosaic": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_orthomosaic.tif",
+      "bytes": 56800286,
+      "sha256": "e8d5a9eb95a80fa0a6800d0a0862f2706a281965169cd0e6d6823e76050cd4ff"
+    },
+    "slope": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_slope.tif",
+      "bytes": 5364266,
+      "sha256": "c4f9800aa8bfb0e10803d1b8fec32bced56086e4f5d21ab26d1206fd6e46ddd1"
+    },
+    "source_h5": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+      "bytes": 92482164,
+      "sha256": "1ab799a63732b38bb87719bf07b2d447f1320ce559f06f8a7974efad7f3fef5a"
+    },
+    "camera": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_2-06-05-24-ExportPackage/kremmling_2-06-05-24-camera-locations.csv",
+      "bytes": 523494,
+      "sha256": "dee1bcce43bd966cffc3904c86c160baf78a5502fef6fe5a897b82a51d036ce6"
+    }
+  },
+  "acquisition_timezone": "UTC",
+  "timezone_provenance": "Established field-manifest UTC convention; run_drone_pipeline default",
+  "camera": {
+    "path": "/private/tmp/spectralbridge-six-flight-test-20261130/kremmling_2-06-05-24-ExportPackage/kremmling_2-06-05-24-camera-locations.csv",
+    "source_sha256": "dee1bcce43bd966cffc3904c86c160baf78a5502fef6fe5a897b82a51d036ce6",
+    "declared_crs": "EPSG:5070",
+    "adopted_crs": "EPSG:5070",
+    "crs_overridden": false,
+    "crs_override_provenance": null,
+    "photo_rows": 2650,
+    "distinct_positions": 265,
+    "maximum_rotation_orthogonality_error": 1.1866765348145236e-09,
+    "rotation_determinant_range": [
+      0.9999999985012678,
+      1.0000000013858112
+    ],
+    "orientation_convention": "UNVERIFIED",
+    "vertical_datum": "UNVERIFIED",
+    "timestamps": "NOT_PRESENT_IN_THIS_CONTRACT",
+    "actual_contributors": "UNVERIFIED"
+  },
+  "surface_candidate": {
+    "grid_matches": true,
+    "crs": "EPSG:5070",
+    "units": [
+      null
+    ],
+    "vertical_datum": "UNVERIFIED"
+  },
+  "h5_shape": [
+    1103,
+    1103,
+    10
+  ],
+  "wavelengths_nm": [
+    444,
+    475,
+    531,
+    560,
+    650,
+    668,
+    705,
+    717,
+    740,
+    862
+  ],
+  "source_recognition": "UNRECOGNIZED",
+  "prepared_reference": "/private/tmp/spectralbridge-reconciled-intake-20261130/kremmling_2-06-05-24-ExportPackage/prepared/verified_reflectance.tif",
+  "spectral_options": {
+    "tiff_wavelengths_nm": [
+      444,
+      475,
+      531,
+      560,
+      650,
+      668,
+      705,
+      717,
+      740,
+      862
+    ],
+    "tiff_fwhm_nm": [
+      28,
+      32,
+      14,
+      27,
+      16,
+      14,
+      10,
+      12,
+      18,
+      57
+    ]
+  },
+  "status": "needs_configuration"
+}

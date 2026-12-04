@@ -1,0 +1,19 @@
+{
+  "status": "complete_processing_and_verified_upload",
+  "brightness_applied": false,
+  "dark_pixel_mask_applied": false,
+  "source_recipe": "Original declared alpha applied before bilinear interpolation",
+  "brdf_status": "VALID",
+  "scientific_qa_status": "caution",
+  "qa_warnings": [
+    "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+  ],
+  "report": "provenance/drone-calibration-translation/2026-11-30/mrs2-no-brightness/alpha-aware-execution/baseline_result.json",
+  "delivery": {
+    "destination": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/spectralbridge_processed/mrs2_no_brightness_20261130_calibration_baseline_018b7a23750a5420",
+    "completion_receipt": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/spectralbridge_processed/mrs2_no_brightness_20261130_calibration_baseline_018b7a23750a5420/completion/campaign_complete.json",
+    "verified_objects": 45,
+    "signature": "1ef57de3d040c5042a8fb18932ebc9376562abcb5bfeb52104efdb0547bc5974"
+  },
+  "matching_10k_pair": "../mrs2-matched-null-10k/pair_delivery.json"
+}

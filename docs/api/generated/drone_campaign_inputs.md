@@ -14,6 +14,20 @@ Signatures and documentation below are collected from the current source. Advanc
 
 Audience: **advanced**.
 
+::: spectralbridge.drone_campaign_inputs.identity_test_brightness
+    options:
+      docstring_style: numpy
+      show_signature_annotations: true
+      separate_signature: true
+      show_root_heading: true
+      show_root_full_path: false
+      show_bases: false
+      show_source: false
+      signature_crossrefs: false
+      members: false
+
+Audience: **advanced**.
+
 ::: spectralbridge.drone_campaign_inputs.compose_brightness_calibration
     options:
       docstring_style: numpy

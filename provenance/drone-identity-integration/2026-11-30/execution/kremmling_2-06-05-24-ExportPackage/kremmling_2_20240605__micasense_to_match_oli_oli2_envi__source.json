@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-11-30T17:28:47.000888+00:00",
+  "native_source_band_indices": [
+    1,
+    2,
+    4,
+    6,
+    10
+  ],
+  "output_hdr": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-kremmling_2-06-05-24-ExportPackage/51f1fb45207c2f8a/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605/kremmling_2_20240605__micasense_to_match_oli_oli2_envi.hdr",
+  "output_img": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-kremmling_2-06-05-24-ExportPackage/51f1fb45207c2f8a/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605/kremmling_2_20240605__micasense_to_match_oli_oli2_envi.img",
+  "product_type": "matched_micasense_source",
+  "schema_version": 1,
+  "source": {
+    "header": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-kremmling_2-06-05-24-ExportPackage/51f1fb45207c2f8a/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605/kremmling_2_20240605__corrected.hdr",
+    "header_sha256": "4ed978a78f750356af07b913819b3619628a6004fec7a76f894776fd3b196345",
+    "image": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-kremmling_2-06-05-24-ExportPackage/51f1fb45207c2f8a/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605/kremmling_2_20240605__corrected.img",
+    "image_mtime_ns": 1796059726943830230,
+    "image_size": 48664360
+  },
+  "source_product_signature_sha256": "af2ecc36bd90d47a03106143f8c6191762f5c0eafb4a880040c57236388bfef3",
+  "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+  "spectralbridge_version": "2.3.0rc1",
+  "status": "created",
+  "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI"
+}

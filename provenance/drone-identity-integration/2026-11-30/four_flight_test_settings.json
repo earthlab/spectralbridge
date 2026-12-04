@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+  "flights": {
+    "SPR1-06-28-23-ExportPackage": {
+      "source_identities": {
+        "aspect": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/aligned_aspect.tif",
+          "bytes": 8655166,
+          "sha256": "0630f969fd46a3d4c01927c2749e609dbdee3419b1422d6ff34bb8f37ce1dcfe"
+        },
+        "dem_candidate": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/aligned_dem.tif",
+          "bytes": 6609670,
+          "sha256": "8a87a25e3057a96c2f75e5a54950974e109f72bebfb719a8f6307dff92888ee9"
+        },
+        "orthomosaic": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/aligned_orthomosaic.tif",
+          "bytes": 93745420,
+          "sha256": "c64341c25658acb084964fbcaca5c5c5ba759bfdbd76250ef8036e6d937ac70f"
+        },
+        "slope": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/aligned_slope.tif",
+          "bytes": 8929823,
+          "sha256": "16377379cbcb898fba80320905b537216353bd5068cbfcbc23139bba207c6e1d"
+        },
+        "source_h5": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "bytes": 155313720,
+          "sha256": "05d2111f3a34ef33f22c8955f0f889ed3841a009cd404a0ce73ff7883e6c15b2"
+        },
+        "camera": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SPR1-06-28-23-ExportPackage/SPR1-06-28-23-camera-locations.csv",
+          "bytes": 379690,
+          "sha256": "018017b54a8bcc795d360819cd8b4663e42bbab89e69620039fb290c5703e27f"
+        }
+      },
+      "wavelengths_nm": [
+        444,
+        475,
+        531,
+        560,
+        650,
+        668,
+        705,
+        717,
+        740,
+        862
+      ],
+      "source_radiometry": {
+        "scale": [
+          0.000199688720703125,
+          0.00019964599609375,
+          0.00019967041015625,
+          0.000199603271484375,
+          0.00019974365234375,
+          0.000199798583984375,
+          0.0001994140625,
+          0.0001989990234375,
+          0.0001981231689453125,
+          0.000197442626953125
+        ],
+        "offset": [
+          0.003082275390625,
+          0.003509521484375,
+          0.003265380859375,
+          0.003936767578125,
+          0.002532958984375,
+          0.001983642578125,
+          0.005828857421875,
+          0.009979248046875,
+          0.01873779296875,
+          0.025543212890625
+        ],
+        "status": "VALID",
+        "provenance": "Reuse the established calibrated Metashape orthomosaic convention rho=DN/32768 from the prior drone source-encoding decisions. Invert this flight original-band min/max normalization using the measured, source-SHA-bound original extrema, not a universal /10000 decoder. Numerical evidence: provenance/drone-identity-integration/2026-11-30/source-lineage/SPR1-06-28-23-ExportPackage/numeric_encoding.json. Explicit integration-test source interpretation; independent field accuracy remains UNVERIFIED; historical border residuals are retained.",
+        "encoding": {
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+          "independent_physical_accuracy": "UNVERIFIED",
+          "source_interpretation_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+          "scale_direction": "multiplier",
+          "normalization_evidence_sha256": "17b22461dd31d60751f38224a82d14c2a8c7b39f50787f1843acd76093925427"
+        }
+      },
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "max_view_zenith_deg": 85,
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+        "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+      }
+    },
+    "kremmling_2-06-05-24-ExportPackage": {
+      "source_identities": {
+        "aspect": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_aspect.tif",
+          "bytes": 5388249,
+          "sha256": "b14e49369bda4288d7a202a6141a012703daf88bf21d30b7a9cab0a83c24a580"
+        },
+        "dem_candidate": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_dem.tif",
+          "bytes": 3952121,
+          "sha256": "0d0f24440996efb6758ed0bb3c34516fa056c565681f03569e2811f8a47dca40"
+        },
+        "orthomosaic": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_orthomosaic.tif",
+          "bytes": 56800286,
+          "sha256": "e8d5a9eb95a80fa0a6800d0a0862f2706a281965169cd0e6d6823e76050cd4ff"
+        },
+        "slope": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_slope.tif",
+          "bytes": 5364266,
+          "sha256": "c4f9800aa8bfb0e10803d1b8fec32bced56086e4f5d21ab26d1206fd6e46ddd1"
+        },
+        "source_h5": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "bytes": 92482164,
+          "sha256": "1ab799a63732b38bb87719bf07b2d447f1320ce559f06f8a7974efad7f3fef5a"
+        },
+        "camera": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_2-06-05-24-ExportPackage/kremmling_2-06-05-24-camera-locations.csv",
+          "bytes": 523494,
+          "sha256": "dee1bcce43bd966cffc3904c86c160baf78a5502fef6fe5a897b82a51d036ce6"
+        }
+      },
+      "wavelengths_nm": [
+        444,
+        475,
+        531,
+        560,
+        650,
+        668,
+        705,
+        717,
+        740,
+        862
+      ],
+      "source_radiometry": {
+        "scale": [
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "VALID",
+        "provenance": "Reuse the established calibrated Metashape orthomosaic convention rho=DN/32768 from the prior drone source-encoding decisions. Invert this flight original-band min/max normalization using the measured, source-SHA-bound original extrema, not a universal /10000 decoder. Numerical evidence: provenance/drone-identity-integration/2026-11-30/source-lineage/kremmling_2-06-05-24-ExportPackage/numeric_encoding.json. Explicit integration-test source interpretation; independent field accuracy remains UNVERIFIED; historical border residuals are retained.",
+        "encoding": {
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+          "independent_physical_accuracy": "UNVERIFIED",
+          "source_interpretation_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+          "scale_direction": "multiplier",
+          "normalization_evidence_sha256": "c78ecfaaa1bf7b62bfc7f677ae246c3c7687e1f108df81aca279fe84a4a178db"
+        }
+      },
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "max_view_zenith_deg": 85,
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+        "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+      }
+    },
+    "mtst_13-07-16-24-ExportPackage": {
+      "source_identities": {
+        "aspect": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_aspect.tif",
+          "bytes": 5319939,
+          "sha256": "c977356f84dc92fd411876d30d0cb4461506dec4f82cb30935b11fa21d6b2894"
+        },
+        "dem_candidate": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_dem.tif",
+          "bytes": 4018840,
+          "sha256": "565f23c3ec97e3f3a3e5fc161866406d2bf590abf48c9197fb0bbd3515915494"
+        },
+        "orthomosaic": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_orthomosaic.tif",
+          "bytes": 56982196,
+          "sha256": "60b5d5d4a49de9232a8543ba96a8ee55e78af8e651dcc486414835aee7bd95cf"
+        },
+        "slope": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_slope.tif",
+          "bytes": 5373839,
+          "sha256": "60e1c708c7a3092677caef5669a3499a62f344329563da6d7d7236308093e188"
+        },
+        "source_h5": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "bytes": 92482164,
+          "sha256": "97949638c1d2ad3ce3ae866d250cdad3da28885b6c6d2d8d2faf1edf36c0f134"
+        },
+        "camera": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_13-07-16-24-ExportPackage/mtst_13-07-16-24-camera-locations.csv",
+          "bytes": 536882,
+          "sha256": "d3b199fa8a76fd9e267a936dfb6c8342c25cbd0d5289eda49a8d88bc041ce2c3"
+        }
+      },
+      "wavelengths_nm": [
+        444,
+        475,
+        531,
+        560,
+        650,
+        668,
+        705,
+        717,
+        740,
+        862
+      ],
+      "source_radiometry": {
+        "scale": [
+          0.00019989013671875,
+          0.000199969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875
+        ],
+        "offset": [
+          0.001068115234375,
+          0.000274658203125,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "VALID",
+        "provenance": "Reuse the established calibrated Metashape orthomosaic convention rho=DN/32768 from the prior drone source-encoding decisions. Invert this flight original-band min/max normalization using the measured, source-SHA-bound original extrema, not a universal /10000 decoder. Numerical evidence: provenance/drone-identity-integration/2026-11-30/source-lineage/mtst_13-07-16-24-ExportPackage/numeric_encoding.json. Explicit integration-test source interpretation; independent field accuracy remains UNVERIFIED; historical border residuals are retained.",
+        "encoding": {
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+          "independent_physical_accuracy": "UNVERIFIED",
+          "source_interpretation_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+          "scale_direction": "multiplier",
+          "normalization_evidence_sha256": "20940df28f4038b3ac0414959352f7de77663ed4e34a79e3c166262d6ba66810"
+        }
+      },
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "max_view_zenith_deg": 85,
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+        "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+      }
+    },
+    "sistersRanger_14-06-25-24-ExportPackage": {
+      "source_identities": {
+        "aspect": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/aligned_aspect.tif",
+          "bytes": 5361735,
+          "sha256": "23387bcdd900fefcb722986b87e2c787de9d5b20391eb2e649f3d2a7bbd7c600"
+        },
+        "dem_candidate": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/aligned_dem.tif",
+          "bytes": 3959972,
+          "sha256": "463ce24d877c8819c4933d22df0948daddab717d7d89e526472f554ea2f1c7e3"
+        },
+        "orthomosaic": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/aligned_orthomosaic.tif",
+          "bytes": 55397447,
+          "sha256": "73e00933fe46ee97c9e6a91dee773ca5ea630c86128eb018395b25952bcf6e90"
+        },
+        "slope": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/aligned_slope.tif",
+          "bytes": 5393738,
+          "sha256": "6e32c6ad5b7b7234df47bf74797374640cf8031c40b33e9eb200b2651374506f"
+        },
+        "source_h5": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "bytes": 92230680,
+          "sha256": "88e4205ab64817a70c2323bbf237557e206e0bfef52346cf6d2704a2d841ab5b"
+        },
+        "camera": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14-06-25-24-camera-locations.csv",
+          "bytes": 187949,
+          "sha256": "d70cb129ca0d184c59e6b0a3773cd7c0e01bd95186b81df235fe29098803f51b"
+        }
+      },
+      "wavelengths_nm": [
+        444,
+        475,
+        531,
+        560,
+        650,
+        668,
+        705,
+        717,
+        740,
+        862
+      ],
+      "source_radiometry": {
+        "scale": [
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "VALID",
+        "provenance": "Reuse the established calibrated Metashape orthomosaic convention rho=DN/32768 from the prior drone source-encoding decisions. Invert this flight original-band min/max normalization using the measured, source-SHA-bound original extrema, not a universal /10000 decoder. Numerical evidence: provenance/drone-identity-integration/2026-11-30/source-lineage/sistersRanger_14-06-25-24-ExportPackage/numeric_encoding.json. Explicit integration-test source interpretation; independent field accuracy remains UNVERIFIED; historical border residuals are retained.",
+        "encoding": {
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+          "independent_physical_accuracy": "UNVERIFIED",
+          "source_interpretation_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+          "scale_direction": "multiplier",
+          "normalization_evidence_sha256": "353e7672fa367be4523aa49b495a8b0ca5df2cf50c985a089b3626ee0133a3af"
+        }
+      },
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "max_view_zenith_deg": 85,
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+        "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+      }
+    }
+  }
+}

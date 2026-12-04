@@ -112,7 +112,8 @@ def test_nearest_geometry_requires_acknowledged_scenario(tmp_path):
     assert bind_campaign_cube(cube)['actual_mosaic_contributors'] == 'UNKNOWN'
 
 
-def test_public_drone_pipeline_full_chain_delivery_and_restart(tmp_path, monkeypatch):
+@pytest.mark.parametrize("identity_stand_in", [False, True])
+def test_public_drone_pipeline_full_chain_delivery_and_restart(tmp_path, monkeypatch, identity_stand_in):
     """Real TIFF/H5/ENVI/correction/translation/Parquet/QA path, no science doubles."""
     import pandas as pd
     from spectralbridge import corrections as c
@@ -142,6 +143,10 @@ def test_public_drone_pipeline_full_chain_delivery_and_restart(tmp_path, monkeyp
         with rasterio.open(source.parent / name, 'w', **profile) as out:
             out.write(values.astype('float32'), 1)
     calibration['source_sha256'] = file_sha256(source)
+    if identity_stand_in:
+        from spectralbridge.drone_campaign_inputs import identity_test_brightness
+        calibration = identity_test_brightness(flight_id=calibration['flight_id'],
+                                             source_sha256=file_sha256(source), wavelengths_nm=WAVES)
     rows = []
     for target in ['Landsat_8_OLI', 'Landsat_9_OLI-2']:
         for band in range(1, 6):
@@ -194,8 +199,34 @@ def test_public_drone_pipeline_full_chain_delivery_and_restart(tmp_path, monkeyp
     assert corrected.stat().st_mtime_ns == stamp
     assert repeat['qa_summary']['files'][0]['flags']['reused_existing_corrected']
 
+    if identity_stand_in:
+        assert calibration_after.encoding['brightness_purpose'] == 'SOFTWARE_INTEGRATION_TEST_ONLY'
+        return
     calibration['bands'][0]['gain'] += .02
     updated = run_drone_pipeline(source, **options)
     assert updated['status'] == 'complete', updated
     assert corrected.stat().st_mtime_ns != stamp
     verify_flight(updated, options['translation_target_sensors'], 1000)
+
+
+def test_identity_stand_in_preserves_decode_and_labels_test_only(tmp_path):
+    from spectralbridge.drone_campaign_inputs import (
+        compose_brightness_calibration, identity_test_brightness, IDENTITY_TEST_PURPOSE,
+    )
+    from spectralbridge.radiometry import Radiometry
+    source, _, _, _ = inputs(tmp_path)
+    record = identity_test_brightness(flight_id='flight', source_sha256=file_sha256(source), wavelengths_nm=WAVES)
+    base = dict(scale=.0001, offset=.002, status='VALID', provenance='Synthetic verified units')
+    result = compose_brightness_calibration(record, flight_id='flight', source_sha256=file_sha256(source),
+                                           wavelengths_nm=WAVES, source_radiometry=base)
+    np.testing.assert_allclose(Radiometry.from_record(result).to_physical(np.full(10, 2000)), .202)
+    assert result['encoding']['brightness_purpose'] == IDENTITY_TEST_PURPOSE
+    record['bands'][0]['gain'] = 1.01
+    with pytest.raises(ValueError, match='Identity software-test'):
+        compose_brightness_calibration(record, flight_id='flight', source_sha256=file_sha256(source),
+                                       wavelengths_nm=WAVES, source_radiometry=base)
+    record['bands'][0]['gain'] = 1
+    base['status'] = 'HYPOTHETICAL_UNVERIFIED'
+    with pytest.raises(ValueError):
+        compose_brightness_calibration(record, flight_id='flight', source_sha256=file_sha256(source),
+                                       wavelengths_nm=WAVES, source_radiometry=base)

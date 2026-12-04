@@ -1,0 +1,81 @@
+{
+  "auxiliary_sources": {
+    "surface": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_dem.tif"
+  },
+  "brightness_json": null,
+  "brightness_mode": "none",
+  "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-MRS2-08-14-23-ExportPackage",
+  "camera_filename": "AOP-MRS2-8-14-2023-camera-locations.csv",
+  "camera_geometry": {
+    "assignment_policy": "nearest_camera_scenario",
+    "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+    "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+    "max_view_zenith_deg": 85,
+    "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+  },
+  "pipeline": {
+    "apply_brdf": true,
+    "apply_topo": true,
+    "drone_manifest_timezone": "UTC",
+    "extraction_mode": "full",
+    "parquet_chunk_size": 2048
+  },
+  "source_radiometry": {
+    "offset": 0,
+    "provenance": "Derived fixed10K storage of original calibrated DN, with original alpha handled before interpolation. No brightness correction.",
+    "scale": 0.0001999969482421875,
+    "status": "VALID"
+  },
+  "source_sha256": "0940df93757726158ff557152b2c2df9f67b6b537f0b7f1b43893751ea361de1",
+  "vendor_original": {
+    "fwhm_nm": [
+      28,
+      32,
+      14,
+      27,
+      16,
+      14,
+      10,
+      12,
+      18,
+      57
+    ],
+    "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-MRS2-08-14-23-ExportPackage/AOP-MRS2-8-14-23-M300_ORTHO_georef.tif",
+    "source_radiometry": {
+      "encoding": {
+        "independent_physical_accuracy": "UNVERIFIED",
+        "kind": "scaled_physical_reflectance",
+        "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+      },
+      "offset": 0,
+      "provenance": "Established calibrated Metashape orthomosaic DN/32768 convention; immutable original MRS2 vendor mosaic with declared alpha. No independent field accuracy claim.",
+      "scale": 3.0517578125e-05,
+      "status": "VALID"
+    },
+    "spectral_bands": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "storage_multiplier": 0.15259021896696423
+  },
+  "wavelengths_nm": [
+    444,
+    475,
+    531,
+    560,
+    650,
+    668,
+    705,
+    717,
+    740,
+    862
+  ]
+}

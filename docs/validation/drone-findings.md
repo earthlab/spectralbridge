@@ -21,6 +21,15 @@ insufficient; **experimental** means investigated without production approval;
 **planned** describes functionality not yet implemented. A software `VALID`
 status is narrower than independent scientific validation.
 
+!!! note "Later encoding and production integration"
+    The older experimental products discussed here retain their original
+    radiometry/model status. Recovered Ruby/Goldhill calibrated source encodings
+    were subsequently verified and are supported by the production typed resolver;
+    independent field accuracy remains a separate question. UTC manifest timing
+    and camera-policy integration are also implemented. Follow the
+    [current first-use settings](../vignettes/drone-processing.md#start-here-reuse-the-established-settings)
+    rather than treating historical limitations as missing production features.
+
 ## Camera-position correction and translation update — 20 November 2026
 
 The newer Gordon, Goldhill and Ruby runs use the **November 5 camera-position

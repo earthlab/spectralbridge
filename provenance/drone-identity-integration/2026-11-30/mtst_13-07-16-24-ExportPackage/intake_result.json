@@ -1,0 +1,112 @@
+{
+  "package": "mtst_13-07-16-24-ExportPackage",
+  "year": 2024,
+  "blockers": [
+    "Source reflectance encoding is unrecognized; identity brightness cannot establish source units",
+    "Execution still requires explicit camera assignment/height-datum and acquisition-clock contracts; file presence does not approve them"
+  ],
+  "checks": {
+    "aspect": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_aspect.tif",
+      "bytes": 5319939,
+      "sha256": "c977356f84dc92fd411876d30d0cb4461506dec4f82cb30935b11fa21d6b2894"
+    },
+    "dem_candidate": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_dem.tif",
+      "bytes": 4018840,
+      "sha256": "565f23c3ec97e3f3a3e5fc161866406d2bf590abf48c9197fb0bbd3515915494"
+    },
+    "orthomosaic": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_orthomosaic.tif",
+      "bytes": 56982196,
+      "sha256": "60b5d5d4a49de9232a8543ba96a8ee55e78af8e651dcc486414835aee7bd95cf"
+    },
+    "slope": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_slope.tif",
+      "bytes": 5373839,
+      "sha256": "60e1c708c7a3092677caef5669a3499a62f344329563da6d7d7236308093e188"
+    },
+    "source_h5": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+      "bytes": 92482164,
+      "sha256": "97949638c1d2ad3ce3ae866d250cdad3da28885b6c6d2d8d2faf1edf36c0f134"
+    },
+    "camera": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_13-07-16-24-ExportPackage/mtst_13-07-16-24-camera-locations.csv",
+      "bytes": 536882,
+      "sha256": "d3b199fa8a76fd9e267a936dfb6c8342c25cbd0d5289eda49a8d88bc041ce2c3"
+    }
+  },
+  "camera": {
+    "path": "/private/tmp/spectralbridge-six-flight-test-20261130/mtst_13-07-16-24-ExportPackage/mtst_13-07-16-24-camera-locations.csv",
+    "source_sha256": "d3b199fa8a76fd9e267a936dfb6c8342c25cbd0d5289eda49a8d88bc041ce2c3",
+    "declared_crs": "EPSG:5070",
+    "adopted_crs": "EPSG:5070",
+    "crs_overridden": false,
+    "crs_override_provenance": null,
+    "photo_rows": 2730,
+    "distinct_positions": 273,
+    "maximum_rotation_orthogonality_error": 1.4240668644305288e-09,
+    "rotation_determinant_range": [
+      0.9999999986265122,
+      1.0000000015512434
+    ],
+    "orientation_convention": "UNVERIFIED",
+    "vertical_datum": "UNVERIFIED",
+    "timestamps": "NOT_PRESENT_IN_THIS_CONTRACT",
+    "actual_contributors": "UNVERIFIED"
+  },
+  "surface_candidate": {
+    "grid_matches": true,
+    "crs": "EPSG:5070",
+    "units": [
+      null
+    ],
+    "vertical_datum": "UNVERIFIED"
+  },
+  "h5_shape": [
+    1103,
+    1103,
+    10
+  ],
+  "wavelengths_nm": [
+    444,
+    475,
+    531,
+    560,
+    650,
+    668,
+    705,
+    717,
+    740,
+    862
+  ],
+  "source_recognition": "UNRECOGNIZED",
+  "prepared_reference": "/private/tmp/spectralbridge-four-flight-test-20261130/mtst_13-07-16-24-ExportPackage/prepared/verified_reflectance.tif",
+  "spectral_options": {
+    "tiff_wavelengths_nm": [
+      444,
+      475,
+      531,
+      560,
+      650,
+      668,
+      705,
+      717,
+      740,
+      862
+    ],
+    "tiff_fwhm_nm": [
+      28,
+      32,
+      14,
+      27,
+      16,
+      14,
+      10,
+      12,
+      18,
+      57
+    ]
+  }
+}

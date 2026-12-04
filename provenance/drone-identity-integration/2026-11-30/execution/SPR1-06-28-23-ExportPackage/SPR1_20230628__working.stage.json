@@ -1,0 +1,188 @@
+{
+  "configuration": {
+    "acquisition_datetime": "2023-06-28 17:30:21+00:00",
+    "acquisition_datetime_source": "drone_manifest",
+    "acquisition_timezone": "UTC",
+    "algorithm_version": 5,
+    "brightness_calibration": {
+      "bands": [
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 444.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 475.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 531.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 560.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 650.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 668.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 705.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 717.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 740.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 862.0
+        }
+      ],
+      "calibration_id": "IDENTITY_STAND_IN_SOFTWARE_TEST_ONLY",
+      "equation": "calibrated_reflectance = gain * decoded_reflectance + offset",
+      "flight_id": "SPR1_20230628",
+      "provenance": "User-requested software test: gain=1, offset=0; no measured brightness calibration or empirical accuracy claim.",
+      "purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+      "schema_version": 1,
+      "source_derivation": {
+        "original_source_sha256": "05d2111f3a34ef33f22c8955f0f889ed3841a009cd404a0ce73ff7883e6c15b2",
+        "provider_declaration_sha256": "237e06a8f766f9e5186c4bd82cdb1fa49de2bdcc35d642f2e2711c4e7e25a848",
+        "recipe_sha256": "6534919465457409ab18d81a0d1ec17f99766c4775427d3893415d21d2e53b22"
+      },
+      "source_sha256": "b4eb29ab2b492dbc0c60812a9dd17b90d6b265e1e840b0cd62caba7bab4c1012",
+      "status": "REVIEWED"
+    },
+    "campaign_inputs": {
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+        "camera_locations": "/private/tmp/spectralbridge-four-flight-execution-20261130/staged_sources/2023_SPR1-06-28-23-ExportPackage/camera/SPR1-06-28-23-camera-locations.csv",
+        "camera_locations_identity": {
+          "modified_time_ns": 1796057115887674286,
+          "size_bytes": 379690
+        },
+        "camera_sha256": "018017b54a8bcc795d360819cd8b4663e42bbab89e69620039fb290c5703e27f",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test.",
+        "surface": "/private/tmp/spectralbridge-four-flight-execution-20261130/staged_sources/2023_SPR1-06-28-23-ExportPackage/auxiliary/surface/aligned_dem.tif",
+        "surface_identity": {
+          "modified_time_ns": 1796057152961898717,
+          "size_bytes": 6609670
+        }
+      }
+    },
+    "fwhm_nm": [
+      28.0,
+      32.0,
+      14.0,
+      27.0,
+      16.0,
+      14.0,
+      10.0,
+      12.0,
+      18.0,
+      57.0
+    ],
+    "radiometry": {
+      "convention": "physical = scale * stored + offset",
+      "encoding": {
+        "independent_physical_accuracy": "UNVERIFIED",
+        "kind": "scaled_physical_reflectance",
+        "normalization_evidence_sha256": "17b22461dd31d60751f38224a82d14c2a8c7b39f50787f1843acd76093925427",
+        "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+        "scale_direction": "multiplier",
+        "source_interpretation_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY"
+      },
+      "offset": [
+        0.003082275390625,
+        0.003509521484375,
+        0.003265380859375,
+        0.003936767578125,
+        0.002532958984375,
+        0.001983642578125,
+        0.005828857421875,
+        0.009979248046875,
+        0.01873779296875,
+        0.025543212890625
+      ],
+      "provenance": "Reuse the established calibrated Metashape orthomosaic convention rho=DN/32768 from the prior drone source-encoding decisions. Invert this flight original-band min/max normalization using the measured, source-SHA-bound original extrema, not a universal /10000 decoder. Numerical evidence: provenance/drone-identity-integration/2026-11-30/source-lineage/SPR1-06-28-23-ExportPackage/numeric_encoding.json. Explicit integration-test source interpretation; independent field accuracy remains UNVERIFIED; historical border residuals are retained.",
+      "scale": [
+        0.000199688720703125,
+        0.00019964599609375,
+        0.00019967041015625,
+        0.000199603271484375,
+        0.00019974365234375,
+        0.000199798583984375,
+        0.0001994140625,
+        0.0001989990234375,
+        0.0001981231689453125,
+        0.000197442626953125
+      ],
+      "status": "VALID"
+    },
+    "require_solar_geometry": true,
+    "sensor_azimuth_deg": null,
+    "sensor_zenith_deg": null,
+    "solar_azimuth_deg": null,
+    "solar_zenith_deg": null,
+    "source_encoding_contract_version": 1,
+    "source_encoding_registry_identity": "547e914323bfbba75f127edf201e8f3cccc71e62c3791576e4953d8c7e6870fa",
+    "wavelengths_nm": [
+      444.0,
+      475.0,
+      531.0,
+      560.0,
+      650.0,
+      668.0,
+      705.0,
+      717.0,
+      740.0,
+      862.0
+    ]
+  },
+  "created_utc": "2026-11-30T17:28:00.383372+00:00",
+  "inputs": [
+    {
+      "modified_time_ns": 1796059677274055706,
+      "path": "/private/tmp/spectralbridge-four-flight-execution-20261130/prepared_sources/2023/SPR1-06-28-23-ExportPackage/verified_reflectance.tif",
+      "size_bytes": 91399688
+    },
+    {
+      "modified_time_ns": 1796057143997989041,
+      "path": "/private/tmp/spectralbridge-four-flight-execution-20261130/staged_sources/2023_SPR1-06-28-23-ExportPackage/aligned_slope.tif",
+      "size_bytes": 8929823
+    },
+    {
+      "modified_time_ns": 1796057148685182093,
+      "path": "/private/tmp/spectralbridge-four-flight-execution-20261130/staged_sources/2023_SPR1-06-28-23-ExportPackage/aligned_aspect.tif",
+      "size_bytes": 8655166
+    }
+  ],
+  "outputs": [
+    "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-SPR1-06-28-23-ExportPackage/243e873315068e23/flight_products/2023_SPR1-06-28-23-ExportPackage/SPR1_20230628/SPR1_20230628__working.h5"
+  ],
+  "schema_version": 1,
+  "stage": "tiff_to_working_h5",
+  "stage_signature_sha256": "aa50fa7936a229a6df02f79486fd293d5a31549917a139db66cce93b4f87eef5",
+  "status": "complete"
+}

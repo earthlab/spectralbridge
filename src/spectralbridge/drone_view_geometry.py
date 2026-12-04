@@ -153,7 +153,7 @@ def aggregate_kernels(volume, geometry, eligible, *, centrality=None):
 
 
 def read_metashape_camera_locations(
-    path, *, crs_override=None, crs_override_provenance=None
+    path, *, crs_override=None, crs_override_provenance=None, allow_duplicate_photo_ids=False
 ):
     """Read an explicit Metashape camera export without relabeling its source.
 
@@ -162,7 +162,11 @@ def read_metashape_camera_locations(
     path : str or Path
         CSV containing a ``CRS,<EPSG>`` preamble, a declared camera-row count,
         and ``# PhotoID,X,Y,Z,Omega,Phi,Kappa,r11,...,r33`` column names. Photo
-        rows may share a position; they must have unique identifiers.
+        rows may share a position. Identifiers must be unique unless the caller
+        explicitly uses original row identity for a position-only scenario.
+    allow_duplicate_photo_ids : bool, default=False
+        Preserve repeated labels and every original position row for an explicit
+        nearest-camera scenario. Does not deduplicate, rename or select images.
     crs_override : str or int, optional
         Explicit interpretation of the numeric XY columns, never a coordinate
         transformation or source edit. A different CRS requires evidence below.
@@ -208,7 +212,7 @@ def read_metashape_camera_locations(
     if photos.PhotoID.isna().any():
         raise ValueError("Camera identifiers cannot be missing")
     photos["PhotoID"] = photos.PhotoID.astype(str).str.strip()
-    if photos.PhotoID.eq("").any() or photos.PhotoID.duplicated().any():
+    if photos.PhotoID.eq("").any() or (photos.PhotoID.duplicated().any() and not allow_duplicate_photo_ids):
         raise ValueError("Camera identifiers must be nonempty and unique")
     for name in required[1:]:
         photos[name] = pd.to_numeric(photos[name], errors="coerce")
@@ -241,6 +245,8 @@ def read_metashape_camera_locations(
         crs_overridden=overridden,
         crs_override_provenance=crs_override_provenance if overridden else None,
         photo_rows=len(photos),
+        duplicate_photo_id_rows=int(photos.PhotoID.duplicated(keep=False).sum()),
+        row_identity="original_csv_row_order",
         distinct_positions=len(photos[["X", "Y", "Z"]].drop_duplicates()),
         maximum_rotation_orthogonality_error=float(orthogonality),
         rotation_determinant_range=[float(determinants.min()), float(determinants.max())],

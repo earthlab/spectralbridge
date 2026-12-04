@@ -1,0 +1,154 @@
+{
+  "original_sha256": "0c51cdc52a5f158d0dfb6920fef7a746a27039d710e655f4f8d04e1b28cca3bb",
+  "derivative_sha256": "c64341c25658acb084964fbcaca5c5c5ba759bfdbd76250ef8036e6d937ac70f",
+  "calibrated_dn_divisor": 32768,
+  "normalization": "S = 10000 * (DN - band_min) / (band_max - band_min)",
+  "bands": [
+    {
+      "band": 1,
+      "original_min": 101.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1980201,
+      "absolute_residual_p50_p90_p99_max": [
+        0.00445556640625,
+        0.0221405029296875,
+        0.059967041015625,
+        7119.71435546875
+      ],
+      "scale": 0.000199688720703125,
+      "offset": 0.003082275390625
+    },
+    {
+      "band": 2,
+      "original_min": 115.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1980201,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0046234130859375,
+        0.0229949951171875,
+        0.063232421875,
+        7106.7294921875
+      ],
+      "scale": 0.00019964599609375,
+      "offset": 0.003509521484375
+    },
+    {
+      "band": 3,
+      "original_min": 107.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1980201,
+      "absolute_residual_p50_p90_p99_max": [
+        0.007171630859375,
+        0.034942626953125,
+        0.087310791015625,
+        7044.97314453125
+      ],
+      "scale": 0.00019967041015625,
+      "offset": 0.003265380859375
+    },
+    {
+      "band": 4,
+      "original_min": 129.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1980201,
+      "absolute_residual_p50_p90_p99_max": [
+        0.00787353515625,
+        0.038299560546875,
+        0.093719482421875,
+        7044.59423828125
+      ],
+      "scale": 0.000199603271484375,
+      "offset": 0.003936767578125
+    },
+    {
+      "band": 5,
+      "original_min": 83.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1980201,
+      "absolute_residual_p50_p90_p99_max": [
+        0.007080078125,
+        0.0363616943359375,
+        0.1036376953125,
+        7070.07568359375
+      ],
+      "scale": 0.00019974365234375,
+      "offset": 0.002532958984375
+    },
+    {
+      "band": 6,
+      "original_min": 65.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1980201,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0069122314453125,
+        0.036376953125,
+        0.1067657470703125,
+        7084.12939453125
+      ],
+      "scale": 0.000199798583984375,
+      "offset": 0.001983642578125
+    },
+    {
+      "band": 7,
+      "original_min": 191.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1980201,
+      "absolute_residual_p50_p90_p99_max": [
+        0.01019287109375,
+        0.04840087890625,
+        0.11566162109375,
+        6941.45263671875
+      ],
+      "scale": 0.0001994140625,
+      "offset": 0.005828857421875
+    },
+    {
+      "band": 8,
+      "original_min": 327.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1980201,
+      "absolute_residual_p50_p90_p99_max": [
+        0.014862060546875,
+        0.07275390625,
+        0.174560546875,
+        6811.6904296875
+      ],
+      "scale": 0.0001989990234375,
+      "offset": 0.009979248046875
+    },
+    {
+      "band": 9,
+      "original_min": 614.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1980201,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0301513671875,
+        0.1578369140625,
+        0.390380859375,
+        6578.1884765625
+      ],
+      "scale": 0.0001981231689453125,
+      "offset": 0.01873779296875
+    },
+    {
+      "band": 10,
+      "original_min": 837.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1980201,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0235595703125,
+        0.12109375,
+        0.3004150390625,
+        6535.78076171875
+      ],
+      "scale": 0.000197442626953125,
+      "offset": 0.025543212890625
+    }
+  ],
+  "limitations": "Original-band affine encoding verified numerically; historical resampling/alpha edge discrepancies retained. Independent field accuracy is unverified.",
+  "original_remote": {
+    "path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SPR1-06-28-23-ExportPackage/SPR1-6-28-23-M300_ORTHO.tif",
+    "bytes": 100408328,
+    "file": "SPR1-6-28-23-M300_ORTHO.tif"
+  }
+}

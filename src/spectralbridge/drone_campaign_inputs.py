@@ -15,6 +15,17 @@ import numpy as np
 from .radiometry import Radiometry
 
 BRIGHTNESS_EQUATION = "calibrated_reflectance = gain * decoded_reflectance + offset"
+IDENTITY_TEST_PURPOSE = "SOFTWARE_INTEGRATION_TEST_ONLY"
+
+
+def identity_test_brightness(*, flight_id, source_sha256, wavelengths_nm):
+    """Explicitly reviewed identity operation, not measured field calibration."""
+    return dict(schema_version=1, status="REVIEWED", purpose=IDENTITY_TEST_PURPOSE,
+                calibration_id="IDENTITY_STAND_IN_SOFTWARE_TEST_ONLY",
+                flight_id=flight_id, source_sha256=source_sha256,
+                equation=BRIGHTNESS_EQUATION,
+                provenance="User-requested software test: gain=1, offset=0; no measured brightness calibration or empirical accuracy claim.",
+                bands=[dict(wavelength_nm=float(w), gain=1.0, offset=0.0) for w in wavelengths_nm])
 
 
 def compose_brightness_calibration(record, *, flight_id, source_sha256, wavelengths_nm, source_radiometry):
@@ -54,6 +65,9 @@ def compose_brightness_calibration(record, *, flight_id, source_sha256, waveleng
     offset = np.asarray([row["offset"] for row in bands], dtype=float)
     if not np.isfinite(gain).all() or not np.isfinite(offset).all() or np.any(gain <= 0):
         raise ValueError("Brightness gains must be finite and positive; offsets finite")
+    purpose = record.get("purpose")
+    if purpose == IDENTITY_TEST_PURPOSE and (np.any(gain != 1) or np.any(offset != 0)):
+        raise ValueError("Identity software-test stand-ins require gain=1 and offset=0")
     try:
         scale = np.broadcast_to(np.asarray(base.scale), waves.shape) * gain
         intercept = np.broadcast_to(np.asarray(base.offset), waves.shape) * gain + offset
@@ -68,6 +82,7 @@ def compose_brightness_calibration(record, *, flight_id, source_sha256, waveleng
         brightness_source_sha256=source_sha256,
         brightness_equation=BRIGHTNESS_EQUATION,
         brightness_wavelengths_nm=waves.tolist(),
+        brightness_purpose=purpose or "PROVIDER_CALIBRATION",
     )
     return Radiometry(
         tuple(scale), tuple(intercept), "VALID",
@@ -180,7 +195,8 @@ def apply_campaign_inputs(working_h5, *, camera_geometry=None, processing_mask=N
         if camera_geometry is not None:
             photos, camera_meta = read_metashape_camera_locations(
                 camera_geometry['camera_locations'], crs_override=camera_geometry.get('crs_override'),
-                crs_override_provenance=camera_geometry.get('crs_override_provenance'))
+                crs_override_provenance=camera_geometry.get('crs_override_provenance'),
+                allow_duplicate_photo_ids=camera_geometry['assignment_policy'] == 'nearest_camera_scenario')
             converter = Transformer.from_crs(camera_meta['adopted_crs'], crs, always_xy=True)
             cx, cy = converter.transform(photos.X.to_numpy(), photos.Y.to_numpy())
             positions = np.c_[cx, cy, photos.Z.to_numpy()]

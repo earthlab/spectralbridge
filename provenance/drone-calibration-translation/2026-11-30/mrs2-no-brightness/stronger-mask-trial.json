@@ -1,0 +1,149 @@
+{
+  "status": "no_passing_run",
+  "purpose": "USER_AUTHORIZED_EXPLORATORY_MASK_SELECTION",
+  "thresholds": [
+    0.11,
+    0.12,
+    0.15,
+    0.2,
+    0.3
+  ],
+  "brightness_applied": false,
+  "attempts": [
+    {
+      "threshold_fraction": 0.11,
+      "pixel_counts": {
+        "0": 2847549,
+        "1": 1285031,
+        "255": 143020
+      },
+      "settings_path": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/settings/11pct.json",
+      "report": {
+        "status": "incomplete",
+        "scope": "calibration_baseline",
+        "signature": "379f1a7a5320d4f1f7bcbfa50f610fa1e8321756aa9106f91628e9f07b33f68d",
+        "run_root": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/execution/mrs2_no_brightness_mask11pct_20261130/379f1a7a5320d4f1",
+        "flight_products": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/execution/mrs2_no_brightness_mask11pct_20261130/379f1a7a5320d4f1/flight_products",
+        "flights": {
+          "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage": {
+            "status": "blocked_or_failed",
+            "error": "RuntimeError: Flight has failed or scientifically blocked stages: BRDF INVALID: retained native/topographic-only products; approved downstream processing is blocked."
+          }
+        },
+        "targets": [
+          "Landsat_8_OLI",
+          "Landsat_9_OLI-2"
+        ],
+        "output_scale_factor": 1000.0
+      }
+    },
+    {
+      "threshold_fraction": 0.12,
+      "pixel_counts": {
+        "0": 2764402,
+        "1": 1368178,
+        "255": 143020
+      },
+      "settings_path": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/settings/12pct.json",
+      "report": {
+        "status": "incomplete",
+        "scope": "calibration_baseline",
+        "signature": "bba8bcc88cc26aee41a84d6555285911f9c05fa135f544408cf0d5d87761f241",
+        "run_root": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/execution/mrs2_no_brightness_mask12pct_20261130/bba8bcc88cc26aee",
+        "flight_products": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/execution/mrs2_no_brightness_mask12pct_20261130/bba8bcc88cc26aee/flight_products",
+        "flights": {
+          "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage": {
+            "status": "blocked_or_failed",
+            "error": "RuntimeError: Flight has failed or scientifically blocked stages: BRDF INVALID: retained native/topographic-only products; approved downstream processing is blocked."
+          }
+        },
+        "targets": [
+          "Landsat_8_OLI",
+          "Landsat_9_OLI-2"
+        ],
+        "output_scale_factor": 1000.0
+      }
+    },
+    {
+      "threshold_fraction": 0.15,
+      "pixel_counts": {
+        "0": 2528081,
+        "1": 1604499,
+        "255": 143020
+      },
+      "settings_path": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/settings/15pct.json",
+      "report": {
+        "status": "incomplete",
+        "scope": "calibration_baseline",
+        "signature": "48f0012f33e5d470b794ab6c7fe1b85d1c137c3c8f8ac134ff22de135ec14635",
+        "run_root": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/execution/mrs2_no_brightness_mask15pct_20261130/48f0012f33e5d470",
+        "flight_products": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/execution/mrs2_no_brightness_mask15pct_20261130/48f0012f33e5d470/flight_products",
+        "flights": {
+          "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage": {
+            "status": "blocked_or_failed",
+            "error": "RuntimeError: Flight has failed or scientifically blocked stages: BRDF INVALID: retained native/topographic-only products; approved downstream processing is blocked."
+          }
+        },
+        "targets": [
+          "Landsat_8_OLI",
+          "Landsat_9_OLI-2"
+        ],
+        "output_scale_factor": 1000.0
+      }
+    },
+    {
+      "threshold_fraction": 0.2,
+      "pixel_counts": {
+        "0": 2139701,
+        "1": 1992879,
+        "255": 143020
+      },
+      "settings_path": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/settings/20pct.json",
+      "report": {
+        "status": "incomplete",
+        "scope": "calibration_baseline",
+        "signature": "84489c214e39a29fd7a08ad16a9eccf10420db21f91b76c3842bce90de259c42",
+        "run_root": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/execution/mrs2_no_brightness_mask20pct_20261130/84489c214e39a29f",
+        "flight_products": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/execution/mrs2_no_brightness_mask20pct_20261130/84489c214e39a29f/flight_products",
+        "flights": {
+          "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage": {
+            "status": "blocked_or_failed",
+            "error": "RuntimeError: Flight has failed or scientifically blocked stages: BRDF INVALID: retained native/topographic-only products; approved downstream processing is blocked."
+          }
+        },
+        "targets": [
+          "Landsat_8_OLI",
+          "Landsat_9_OLI-2"
+        ],
+        "output_scale_factor": 1000.0
+      }
+    },
+    {
+      "threshold_fraction": 0.3,
+      "pixel_counts": {
+        "0": 1271334,
+        "1": 2861246,
+        "255": 143020
+      },
+      "settings_path": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/settings/30pct.json",
+      "report": {
+        "status": "incomplete",
+        "scope": "calibration_baseline",
+        "signature": "2c115e96c367872ac71517081d5d1c6a0942228c31c3f4cc809aaefce73b72d3",
+        "run_root": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/execution/mrs2_no_brightness_mask30pct_20261130/2c115e96c367872a",
+        "flight_products": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial/execution/mrs2_no_brightness_mask30pct_20261130/2c115e96c367872a/flight_products",
+        "flights": {
+          "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage": {
+            "status": "blocked_or_failed",
+            "error": "RuntimeError: Flight has failed or scientifically blocked stages: BRDF INVALID: retained native/topographic-only products; approved downstream processing is blocked."
+          }
+        },
+        "targets": [
+          "Landsat_8_OLI",
+          "Landsat_9_OLI-2"
+        ],
+        "output_scale_factor": 1000.0
+      }
+    }
+  ]
+}

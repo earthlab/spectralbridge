@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "scope": "calibration_baseline",
+  "brightness_expected": false,
+  "flights": {
+    "AOP-MRS2-08-14-23-ExportPackage": {
+      "translations": {
+        "Landsat_8_OLI": {
+          "finite_band_values_checked": 19503890,
+          "maximum_absolute_storage_residual": 0.00010395318429345934
+        },
+        "Landsat_9_OLI-2": {
+          "finite_band_values_checked": 19503890,
+          "maximum_absolute_storage_residual": 9.818629007440904e-05
+        }
+      },
+      "parquet": {
+        "AOP_MRS2_20230814__full.parquet": {
+          "rows": 3900778,
+          "bytes": 339125869,
+          "sha256": "e6c6da13089794b2525ae073b2a4257d2e27ee154c202c9807fb1644c59bc852"
+        },
+        "AOP_MRS2_20230814_micasense_translated_to_oli2_envi.parquet": {
+          "rows": 3900778,
+          "bytes": 91789669,
+          "sha256": "7322c9f5f49df986e1bd37fa8e3eaac730b0805f7a2ea7127163a2229e84e04a"
+        },
+        "AOP_MRS2_20230814_micasense_translated_to_oli_envi.parquet": {
+          "rows": 3900778,
+          "bytes": 91791447,
+          "sha256": "c020adff3ab98409778ed6dd72eb0b6e03dbdacc3d0deebd7eaad9abf4e1f797"
+        }
+      },
+      "core_images": {
+        "/private/tmp/spectralbridge-mrs2-baseline-20261130/clean-original-execution/mrs2_original_alpha_no_brightness_20261130/1ef57de3d040c504/flight_products/2023_AOP-MRS2-08-14-23-ExportPackage/AOP_MRS2_20230814/AOP_MRS2_20230814__corrected.img": {
+          "sha256": "bd9111f6a009f519d45e37552063f58c21c0319f97807bc6467269cacb7d04de",
+          "modified_time_ns": 1796074241197469860
+        },
+        "/private/tmp/spectralbridge-mrs2-baseline-20261130/clean-original-execution/mrs2_original_alpha_no_brightness_20261130/1ef57de3d040c504/flight_products/2023_AOP-MRS2-08-14-23-ExportPackage/AOP_MRS2_20230814/AOP_MRS2_20230814_micasense_translated_to_oli_envi.img": {
+          "sha256": "a089b7b6f705583d2fd2cec4203f8acc52e3ee79cc0190bd27a96b4a7cec8701",
+          "modified_time_ns": 1796074241409961017
+        },
+        "/private/tmp/spectralbridge-mrs2-baseline-20261130/clean-original-execution/mrs2_original_alpha_no_brightness_20261130/1ef57de3d040c504/flight_products/2023_AOP-MRS2-08-14-23-ExportPackage/AOP_MRS2_20230814/AOP_MRS2_20230814_micasense_translated_to_oli2_envi.img": {
+          "sha256": "4a3156198012f67b7ca5a6ea1c11bc69778817352b82c81153fc10f057cfd3ee",
+          "modified_time_ns": 1796074241655659572
+        }
+      },
+      "scientific_qa_status": "caution",
+      "qa_warnings": [
+        "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+      ],
+      "source_unchanged": true
+    }
+  }
+}

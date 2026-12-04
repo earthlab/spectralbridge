@@ -1,0 +1,154 @@
+{
+  "original_sha256": "0940df93757726158ff557152b2c2df9f67b6b537f0b7f1b43893751ea361de1",
+  "derivative_sha256": "4c2bb6ac01be92a78a1aff9d2b260836542d7fefe7fef69fc5553d4a90156a54",
+  "calibrated_dn_divisor": 32768,
+  "normalization": "S = 10000 * (DN - band_min) / (band_max - band_min)",
+  "bands": [
+    {
+      "band": 1,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 3990647,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        7.62939453125e-06,
+        3.0517578125e-05,
+        7370.5859375
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 2,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 3990647,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        1.52587890625e-05,
+        3.0517578125e-05,
+        7366.41552734375
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 3,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 3990647,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        1.52587890625e-05,
+        6.103515625e-05,
+        7351.31298828125
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 4,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 3990647,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        3.0517578125e-05,
+        6.103515625e-05,
+        7350.185546875
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 5,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 3990647,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        1.52587890625e-05,
+        6.103515625e-05,
+        7365.17626953125
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 6,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 3990647,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        1.52587890625e-05,
+        6.103515625e-05,
+        7371.60009765625
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 7,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 3990647,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        3.0517578125e-05,
+        6.103515625e-05,
+        7331.13818359375
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 8,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 3990647,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        6.103515625e-05,
+        6.103515625e-05,
+        7281.54736328125
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 9,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 3990647,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        6.103515625e-05,
+        0.0001220703125,
+        7154.4140625
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 10,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 3990647,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        0.0001220703125,
+        0.0001220703125,
+        7048.69482421875
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    }
+  ],
+  "limitations": "Original-band affine encoding verified numerically; historical resampling/alpha edge discrepancies retained. Independent field accuracy is unverified.",
+  "original_remote": {
+    "path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-MRS2-08-14-23-ExportPackage/AOP-MRS2-8-14-23-M300_ORTHO_georef.tif",
+    "file": "AOP-MRS2-8-14-23-M300_ORTHO_georef.tif",
+    "bytes": 155294194
+  }
+}

@@ -736,6 +736,7 @@ def apply_drone_translation(
     output_scale_factor: float = 1.0,
     translation_metadata: dict[str, Any] | None = None,
     experimental_failed_brdf_qa: bool = False,
+    brightness_system_pair: str | None = None,
 ) -> dict[str, Any]:
     """Apply a physical-unit affine plan, optionally storing fraction × scale.
 
@@ -815,6 +816,34 @@ def apply_drone_translation(
         raise ValueError(
             "Translation UNSUPPORTED: coefficient training units are unverified; historical count-scale coefficients require independent review"
         )
+    brightness = None
+    brightness_gains = {}
+    if brightness_system_pair is not None:
+        from importlib import resources
+        from .brightness_config import load_brightness_coefficients
+
+        if brightness_system_pair != "micasense_to_hls_niwo_20230814_masked":
+            raise ValueError("Unsupported drone brightness system pair")
+        if plan.target_sensor != "Landsat_8_OLI" or sorted(
+            band.target_band_index for band in plan.bands
+        ) != [1, 2, 3, 4, 5]:
+            raise ValueError("NIWO brightness requires OLI bands 1-5 (coastal through NIR)")
+        # Validate wavelength identities as well as indices; never map native bands by position.
+        expected = {1: 443, 2: 482, 3: 561.4, 4: 654.6, 5: 864.7}
+        if any(abs(b.target_wavelength_nm - expected[b.target_band_index]) > 1 for b in plan.bands):
+            raise ValueError("NIWO brightness target wavelengths differ from OLI")
+        resource = resources.files("spectralbridge.data.brightness").joinpath(
+            brightness_system_pair + ".json"
+        )
+        raw = resource.read_bytes()
+        brightness = dict(system_pair=brightness_system_pair,
+                          sha256=hashlib.sha256(raw).hexdigest(),
+                          configuration=json.loads(raw),
+                          stage="post_affine_translation", status="DRAFT")
+        brightness_gains = {
+            index: 1 + percent / 100
+            for index, percent in load_brightness_coefficients(brightness_system_pair).items()
+        }
     corrected_img = Path(corrected_img)
     corrected_hdr = Path(corrected_hdr)
     output_stem = Path(output_stem)
@@ -822,7 +851,7 @@ def apply_drone_translation(
     output_hdr = output_stem.with_suffix(".hdr")
     provenance_path = output_stem.with_name(output_stem.name + "__translation.json")
     policy = None
-    if experimental_input or output_scale_factor != 1.0 or translation_metadata:
+    if experimental_input or output_scale_factor != 1.0 or translation_metadata or brightness is not None:
         policy = dict(
             experimental_input=experimental_input,
             experimental_input_provenance=experimental_input_provenance,
@@ -830,6 +859,8 @@ def apply_drone_translation(
             translation_metadata=translation_metadata,
             experimental_failed_brdf_qa=experimental_failed_brdf_qa,
         )
+    if brightness is not None:
+        policy["brightness"] = brightness
     signature = _translation_signature(plan, corrected_img, corrected_hdr, policy)
     if (
         not overwrite
@@ -934,6 +965,7 @@ def apply_drone_translation(
 
     embedded_metadata = {
         "schema_version": 1,
+        "brightness_adjustment": brightness,
         "product_type": "MicaSense translated to Landsat-like reflectance",
         "is_actual_landsat_observation": False,
         "source_corrected_image": str(corrected_img),
@@ -1031,6 +1063,7 @@ def apply_drone_translation(
                         range_bounds[key][0] = min(range_bounds[key][0], observed_min)
                         range_bounds[key][1] = max(range_bounds[key][1], observed_max)
                 target = np.float32(band.slope) * values + np.float32(band.intercept)
+                target = target * np.float32(brightness_gains.get(band.target_band_index, 1.0))
                 target = target * np.float32(output_scale_factor)
                 translated[..., output_index] = np.where(
                     valid, target, np.float32(nodata)
@@ -1090,6 +1123,11 @@ def apply_drone_translation(
             if warning
         }
     )
+    if brightness is not None:
+        coefficient_warnings.append(
+            "Draft NIWO-derived post-translation brightness applied for configured general use; "
+            "independent cross-site validation remains unverified."
+        )
     caution_bands = [
         band.target_band_index
         for band in plan.bands
@@ -1099,6 +1137,7 @@ def apply_drone_translation(
         "schema_version": 1,
         "status": "created",
         "product_type": "landsat_like_translated",
+        "brightness_adjustment": brightness,
         "is_actual_landsat_observation": False,
         "equation": TRANSLATION_EQUATION,
         "created_utc": datetime.now(timezone.utc).isoformat(),

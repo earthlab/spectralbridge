@@ -1,0 +1,45 @@
+{
+  "source_sha256": "c0f92a4e59f78286b8a89ac73ef4e45a04a98f104edf0ad87ff1d9443edfb3ed",
+  "policy_sha256": "bdedcb6e68731d3b44c5ede1a3fbcaa4922518a5c8d37074ed8d8bba58c740b1",
+  "policy": {
+    "status": "CANDIDATE_FOR_VISUAL_REVIEW_NOT_VALIDATED_SHADE",
+    "source_stage": "pre-correction camera-position experiment input",
+    "visible_wavelengths_nm": [
+      475,
+      560,
+      668
+    ],
+    "brightness": "arithmetic mean of three native visible bands / scene positive-visible-mean p95",
+    "normalization": "deterministic systematic spatial sample; same scalar for three visible bands",
+    "threshold_fractions": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "invalid": "any native band nonfinite or source NoData; excluded from normalization and denominator",
+    "encoding": {
+      "0": "retain_candidate",
+      "1": "exclude_candidate",
+      "255": "source_nodata"
+    },
+    "classification": "brightness proxy only; dark vegetation/soil may be excluded and shade may be missed",
+    "corrections_refitted": false,
+    "translation_performed": false
+  },
+  "threshold_fraction": 0.1,
+  "normalizer_p95": 0.09528227485716341,
+  "systematic_stride": 5,
+  "counts": {
+    "0": 3156448,
+    "1": 834199,
+    "255": 284953
+  },
+  "radiometry": {
+    "scale": 0.0001999969482421875,
+    "offset": 0.0,
+    "status": "VALID",
+    "provenance": "Derived fixed10K storage of original calibrated DN, with original alpha handled before interpolation. No brightness correction.",
+    "convention": "physical = scale * stored + offset"
+  },
+  "selection": "Previously specified fixed policy; no threshold tuning"
+}

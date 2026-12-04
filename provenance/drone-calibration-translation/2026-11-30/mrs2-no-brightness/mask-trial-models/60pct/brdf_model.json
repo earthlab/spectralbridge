@@ -1,0 +1,860 @@
+{
+  "source_identity": "6536f3acf58a132775cde12e11ca97386fbd968360b6bfdfe6b18ae547ae9bc0",
+  "radiometry": {
+    "scale": 0.0001999969482421875,
+    "offset": 0.0,
+    "status": "VALID",
+    "provenance": "Explicit no-brightness calibration-baseline source decoding: reuse established calibrated Metashape DN/32768 convention after this exact source original-band min/max inverse. Source lineage SHA256 fae25e1d7d6906231ff60f06ced0f0345a35ed7bc627e06647b16ae50d568240. Independent field accuracy is unverified; historical residuals retained.",
+    "convention": "physical = scale * stored + offset",
+    "encoding": {
+      "kind": "scaled_physical_reflectance",
+      "source_units": "fractional physical reflectance",
+      "stored_units": "scaled physical reflectance",
+      "scale_direction": "multiplier",
+      "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+      "valid_numerical_range": null,
+      "source_units_attribute": "not supplied",
+      "source_dtype": "float32",
+      "nodata": "NaN",
+      "saturation": {
+        "status": "NOT_PROVIDED"
+      },
+      "quality_mask": {
+        "status": "DOCUMENTED",
+        "provenance": "TIFF per-band GDAL masks and declared alpha; finite source samples",
+        "convention": "true means valid"
+      },
+      "source_valid_mask_path": "/AOP-MRS2-08-14-23-ExportPackage/Reflectance/Metadata/Source_Valid_Mask",
+      "independent_physical_accuracy": "UNVERIFIED",
+      "source_interpretation_purpose": "CALIBRATION_BASELINE_NO_BRIGHTNESS",
+      "normalization_evidence_sha256": "fae25e1d7d6906231ff60f06ced0f0345a35ed7bc627e06647b16ae50d568240",
+      "source_spectral_band_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_alpha_band_indices": []
+    }
+  },
+  "kernel_config": {
+    "volume_kernel": "RossThick",
+    "geom_kernel": "LiDenseR",
+    "b_r": 10.0,
+    "h_b": 2.0,
+    "solar_zn_type": "scene"
+  },
+  "ndvi_config": {
+    "enabled": false,
+    "ndvi_min": 0.05,
+    "ndvi_max": 1.0,
+    "n_bins": 25,
+    "perc_min": 10.0,
+    "perc_max": 95.0
+  },
+  "rho_min": 0.0,
+  "rho_max": 2.0,
+  "schema_version": 2,
+  "kernel_math_version": "ross-li-reciprocal-f64-v1",
+  "validation_policy": "source-footprint-resolved-predictions-v1",
+  "wavelengths_nm": [
+    444.0,
+    475.0,
+    531.0,
+    560.0,
+    650.0,
+    668.0,
+    705.0,
+    717.0,
+    740.0,
+    862.0
+  ],
+  "apply_topography": true,
+  "source_path": "/private/tmp/spectralbridge-mrs2-baseline-20261130/stronger-mask-trial-40plus/execution/mrs2_no_brightness_mask60pct_20261130/1f578b0e9fe7ddfa/flight_products/2023_AOP-MRS2-08-14-23-ExportPackage/AOP_MRS2_20230814/AOP_MRS2_20230814__working.h5",
+  "source_shape": [
+    2545,
+    1680,
+    10
+  ],
+  "reference_geometry": {
+    "solar_zenith_deg": 45.0,
+    "view_zenith_deg": 0.0,
+    "relative_azimuth_deg": 0.0
+  },
+  "coefficient_provenance": "scene ordinary least squares; shared Ross-Li v2; coefficients absent unless VALID",
+  "fitting_population": {
+    "total_image_pixels": 4275600,
+    "available_spatial": 323903,
+    "explicit_source_footprint_pixels": 323903,
+    "source_footprint_status": "DOCUMENTED_MASK",
+    "eligibility_units": "verified fractional physical reflectance only",
+    "eligible": null,
+    "status": "EVALUATED_PER_BAND_STRATUM",
+    "source_footprint_valid": 323903,
+    "numerical_angular_valid": 323903
+  },
+  "angular_support": {
+    "solar_zn": {
+      "count": 323903,
+      "min_rad": 0.5358570218086243,
+      "max_rad": 0.5359006524085999,
+      "std_rad": 9.007777013970454e-06
+    },
+    "solar_az": {
+      "count": 323903,
+      "min_rad": 2.475388288497925,
+      "max_rad": 2.475475549697876,
+      "std_rad": 1.8793843823434983e-05
+    },
+    "sensor_zn": {
+      "count": 323903,
+      "min_rad": 6.55648109386675e-05,
+      "max_rad": 0.2423151433467865,
+      "std_rad": 0.07412539002336649
+    },
+    "sensor_az": {
+      "count": 323903,
+      "min_rad": 1.3419999049801845e-05,
+      "max_rad": 6.283151626586914,
+      "std_rad": 1.6288324803753973
+    }
+  },
+  "rank_conditioning_status": "EVALUATED_PER_BAND_STRATUM",
+  "correction_factor_diagnostics_status": "EVALUATED_PER_SUPPORTED_FIT",
+  "validation": {
+    "status": "INVALID",
+    "fits": [
+      {
+        "band": 0,
+        "bin": 0,
+        "available": 323903,
+        "source_nodata_quality_valid": 320105,
+        "radiometrically_eligible_before_geometry": 301617,
+        "eligible": 301617,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 3798,
+        "excluded_below_min": 0,
+        "excluded_above_max": 18488,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 3,
+        "status": "INVALID",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          673.2924730046042,
+          320.78977519609697,
+          2.7931535267902667
+        ],
+        "condition_number": 241.0510079545515,
+        "stable_rank_tolerance": 0.23246566481022654,
+        "reference_prediction": 0.44111564056855834,
+        "reference_standard_error": 0.0016633827651104294,
+        "coefficient_covariance": [
+          [
+            2.7410899842957674e-06,
+            0.00019008099985514228,
+            -4.192416393500464e-06
+          ],
+          [
+            0.00019008099985514223,
+            0.018499392085529923,
+            -0.00046033314135098826
+          ],
+          [
+            -4.192416393500462e-06,
+            -0.0004603331413509882,
+            1.2389296632805309e-05
+          ]
+        ],
+        "residual_rmse": 0.3800394722498371,
+        "unsupported_application_predictions": 76119,
+        "predicted_standard_error_quantiles": [
+          0.0006920074846365466,
+          0.0009043613467755461,
+          0.004739421908618903
+        ],
+        "coefficient_standard_errors": [
+          0.0016556237447849578,
+          0.1360124703309587,
+          0.003519843268215974
+        ],
+        "reference_leverage": 1.915678663860235e-05,
+        "reference_outside_kernel_bounds": false,
+        "reference_prediction_resolved": true,
+        "reference_prediction_lower_margin": 0.4378518413448088,
+        "unresolved_observed_geometry_predictions": 76119,
+        "rejection_components": [
+          "APPLICATION_PREDICTIONS_UNRESOLVED"
+        ],
+        "reason": "Nonpositive or cancellation/uncertainty-dominated model prediction"
+      },
+      {
+        "band": 1,
+        "bin": 0,
+        "available": 323903,
+        "source_nodata_quality_valid": 320105,
+        "radiometrically_eligible_before_geometry": 301618,
+        "eligible": 301618,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 3798,
+        "excluded_below_min": 0,
+        "excluded_above_max": 18487,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 3,
+        "status": "INVALID",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          673.2936628728339,
+          320.78978313190885,
+          2.7932026697051193
+        ],
+        "condition_number": 241.04719294998887,
+        "stable_rank_tolerance": 0.23246607563244742,
+        "reference_prediction": 0.45179192202791363,
+        "reference_standard_error": 0.0016553093379537557,
+        "coefficient_covariance": [
+          [
+            2.7145933568260124e-06,
+            0.00018824142033961038,
+            -4.151829809087158e-06
+          ],
+          [
+            0.0001882414203396103,
+            0.018320281681885008,
+            -0.000455876612340115
+          ],
+          [
+            -4.151829809087155e-06,
+            -0.00045587661234011494,
+            1.2269396105726089e-05
+          ]
+        ],
+        "residual_rmse": 0.37820188800960647,
+        "unsupported_application_predictions": 66826,
+        "predicted_standard_error_quantiles": [
+          0.0006886603053053819,
+          0.0008999871856965459,
+          0.004716416452921723
+        ],
+        "coefficient_standard_errors": [
+          0.0016476023054202164,
+          0.13535243507925895,
+          0.003502769776295052
+        ],
+        "reference_leverage": 1.9156079258032074e-05,
+        "reference_outside_kernel_bounds": false,
+        "reference_prediction_resolved": true,
+        "reference_prediction_lower_margin": 0.4485439566336942,
+        "unresolved_observed_geometry_predictions": 66826,
+        "rejection_components": [
+          "APPLICATION_PREDICTIONS_UNRESOLVED"
+        ],
+        "reason": "Nonpositive or cancellation/uncertainty-dominated model prediction"
+      },
+      {
+        "band": 2,
+        "bin": 0,
+        "available": 323903,
+        "source_nodata_quality_valid": 320105,
+        "radiometrically_eligible_before_geometry": 301619,
+        "eligible": 301619,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 3798,
+        "excluded_below_min": 0,
+        "excluded_above_max": 18486,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 3,
+        "status": "INVALID",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          673.293935060024,
+          320.79084934938646,
+          2.7932037114263046
+        ],
+        "condition_number": 241.04720049803214,
+        "stable_rank_tolerance": 0.23246616960969893,
+        "reference_prediction": 0.4732281484479628,
+        "reference_standard_error": 0.001640045664054286,
+        "coefficient_covariance": [
+          [
+            2.664762781442069e-06,
+            0.00018478618671699266,
+            -4.075624245888726e-06
+          ],
+          [
+            0.00018478618671699252,
+            0.017983980270260012,
+            -0.00044750796028803516
+          ],
+          [
+            -4.075624245888725e-06,
+            -0.00044750796028803516,
+            1.2044155217674373e-05
+          ]
+        ],
+        "residual_rmse": 0.3747146646386324,
+        "unsupported_application_predictions": 46721,
+        "predicted_standard_error_quantiles": [
+          0.0006823093723091613,
+          0.0008916884420822312,
+          0.004672926920848678
+        ],
+        "coefficient_standard_errors": [
+          0.001632410114353029,
+          0.13410436335280077,
+          0.003470469019840744
+        ],
+        "reference_leverage": 1.915605968610073e-05,
+        "reference_outside_kernel_bounds": false,
+        "reference_prediction_resolved": true,
+        "reference_prediction_lower_margin": 0.47001011867700654,
+        "unresolved_observed_geometry_predictions": 46721,
+        "rejection_components": [
+          "APPLICATION_PREDICTIONS_UNRESOLVED"
+        ],
+        "reason": "Nonpositive or cancellation/uncertainty-dominated model prediction"
+      },
+      {
+        "band": 3,
+        "bin": 0,
+        "available": 323903,
+        "source_nodata_quality_valid": 320105,
+        "radiometrically_eligible_before_geometry": 301619,
+        "eligible": 301619,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 3798,
+        "excluded_below_min": 0,
+        "excluded_above_max": 18486,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 3,
+        "status": "INVALID",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          673.293935060024,
+          320.79084934938646,
+          2.7932037114263046
+        ],
+        "condition_number": 241.04720049803214,
+        "stable_rank_tolerance": 0.23246616960969893,
+        "reference_prediction": 0.48379350895608253,
+        "reference_standard_error": 0.0016317537106091836,
+        "coefficient_covariance": [
+          [
+            2.6378851995706774e-06,
+            0.0001829223788400677,
+            -4.034516299954934e-06
+          ],
+          [
+            0.00018292237884006755,
+            0.017802588551096992,
+            -0.00044299426326235397
+          ],
+          [
+            -4.034516299954932e-06,
+            -0.00044299426326235397,
+            1.1922674322568353e-05
+          ]
+        ],
+        "residual_rmse": 0.37282013412495246,
+        "unsupported_application_predictions": 36694,
+        "predicted_standard_error_quantiles": [
+          0.0006788596649782324,
+          0.0008871801291667221,
+          0.004649300936932935
+        ],
+        "coefficient_standard_errors": [
+          0.0016241567657004903,
+          0.1334263412939776,
+          0.0034529225769727814
+        ],
+        "reference_leverage": 1.915605968610073e-05,
+        "reference_outside_kernel_bounds": false,
+        "reference_prediction_resolved": true,
+        "reference_prediction_lower_margin": 0.4805917396389511,
+        "unresolved_observed_geometry_predictions": 36694,
+        "rejection_components": [
+          "APPLICATION_PREDICTIONS_UNRESOLVED"
+        ],
+        "reason": "Nonpositive or cancellation/uncertainty-dominated model prediction"
+      },
+      {
+        "band": 4,
+        "bin": 0,
+        "available": 323903,
+        "source_nodata_quality_valid": 320105,
+        "radiometrically_eligible_before_geometry": 301620,
+        "eligible": 301620,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 3798,
+        "excluded_below_min": 0,
+        "excluded_above_max": 18485,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 3,
+        "status": "INVALID",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          673.2941453184507,
+          320.7921430492855,
+          2.7932093913405724
+        ],
+        "condition_number": 241.0467856100505,
+        "stable_rank_tolerance": 0.23246624220499282,
+        "reference_prediction": 0.5056183065568187,
+        "reference_standard_error": 0.0016197972687366515,
+        "coefficient_covariance": [
+          [
+            2.5993791891035276e-06,
+            0.00018025214021160865,
+            -3.97562103493512e-06
+          ],
+          [
+            0.00018025214021160868,
+            0.017542647898397674,
+            -0.000436525395247134
+          ],
+          [
+            -3.975621034935118e-06,
+            -0.00043652539524713396,
+            1.1748557796187349e-05
+          ]
+        ],
+        "residual_rmse": 0.3700890514466291,
+        "unsupported_application_predictions": 14251,
+        "predicted_standard_error_quantiles": [
+          0.0006738855961172075,
+          0.0008806811098658261,
+          0.0046152339936016895
+        ],
+        "coefficient_standard_errors": [
+          0.0016122590328801162,
+          0.1324486613688401,
+          0.003427616926698103
+        ],
+        "reference_leverage": 1.9155986857657884e-05,
+        "reference_outside_kernel_bounds": false,
+        "reference_prediction_resolved": true,
+        "reference_prediction_lower_margin": 0.5024399870071092,
+        "unresolved_observed_geometry_predictions": 14251,
+        "rejection_components": [
+          "APPLICATION_PREDICTIONS_UNRESOLVED"
+        ],
+        "reason": "Nonpositive or cancellation/uncertainty-dominated model prediction"
+      },
+      {
+        "band": 5,
+        "bin": 0,
+        "available": 323903,
+        "source_nodata_quality_valid": 320105,
+        "radiometrically_eligible_before_geometry": 301620,
+        "eligible": 301620,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 3798,
+        "excluded_below_min": 0,
+        "excluded_above_max": 18485,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 3,
+        "status": "INVALID",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          673.2941453184507,
+          320.7921430492855,
+          2.7932093913405724
+        ],
+        "condition_number": 241.0467856100505,
+        "stable_rank_tolerance": 0.23246624220499282,
+        "reference_prediction": 0.5057194344449834,
+        "reference_standard_error": 0.0016192553691683701,
+        "coefficient_covariance": [
+          [
+            2.5976402469962005e-06,
+            0.00018013155448180678,
+            -3.9729614095717235e-06
+          ],
+          [
+            0.0001801315544818068,
+            0.017530912154250605,
+            -0.0004362333669067153
+          ],
+          [
+            -3.972961409571722e-06,
+            -0.00043623336690671525,
+            1.1740698203428508e-05
+          ]
+        ],
+        "residual_rmse": 0.36996523897881256,
+        "unsupported_application_predictions": 14218,
+        "predicted_standard_error_quantiles": [
+          0.0006736601491920541,
+          0.0008803864799621698,
+          0.004613689977349206
+        ],
+        "coefficient_standard_errors": [
+          0.0016117196552118487,
+          0.1324043509641983,
+          0.0034264702250900283
+        ],
+        "reference_leverage": 1.9155986857657884e-05,
+        "reference_outside_kernel_bounds": false,
+        "reference_prediction_resolved": true,
+        "reference_prediction_lower_margin": 0.5025421768762044,
+        "unresolved_observed_geometry_predictions": 14218,
+        "rejection_components": [
+          "APPLICATION_PREDICTIONS_UNRESOLVED"
+        ],
+        "reason": "Nonpositive or cancellation/uncertainty-dominated model prediction"
+      },
+      {
+        "band": 6,
+        "bin": 0,
+        "available": 323903,
+        "source_nodata_quality_valid": 320105,
+        "radiometrically_eligible_before_geometry": 301621,
+        "eligible": 301621,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 3798,
+        "excluded_below_min": 0,
+        "excluded_above_max": 18484,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 3,
+        "status": "VALID",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          673.2943536146989,
+          320.7934448445763,
+          2.7932148771691034
+        ],
+        "condition_number": 241.04638677031403,
+        "stable_rank_tolerance": 0.23246631412281127,
+        "reference_prediction": 0.5227493456916721,
+        "reference_standard_error": 0.0015991809839796976,
+        "coefficient_covariance": [
+          [
+            2.533641333650402e-06,
+            0.000175693543795241,
+            -3.875076543798219e-06
+          ],
+          [
+            0.00017569354379524103,
+            0.017098930469990586,
+            -0.0004254835181472433
+          ],
+          [
+            -3.875076543798218e-06,
+            -0.0004254835181472432,
+            1.1451364804856864e-05
+          ]
+        ],
+        "residual_rmse": 0.36537934246609166,
+        "unsupported_application_predictions": 0,
+        "predicted_standard_error_quantiles": [
+          0.0006653087200304163,
+          0.0008694736618651247,
+          0.004556492867413273
+        ],
+        "coefficient_standard_errors": [
+          0.0015917416039201847,
+          0.13076287879207382,
+          0.00338398652551349
+        ],
+        "reference_leverage": 1.9155916458808624e-05,
+        "reference_outside_kernel_bounds": false,
+        "reference_prediction_resolved": true,
+        "reference_prediction_lower_margin": 0.519611462743365,
+        "unresolved_observed_geometry_predictions": 0,
+        "rejection_components": [],
+        "predicted_quantiles": [
+          0.011891381939505674,
+          0.015571520615006187,
+          0.23007984884363974,
+          1.8237782873689599,
+          2.031153602172802
+        ],
+        "factor_quantiles": [
+          0.2573657379394977,
+          0.28662987673029383,
+          2.272034462465802,
+          33.57086045841539,
+          43.96035282955539
+        ]
+      },
+      {
+        "band": 7,
+        "bin": 0,
+        "available": 323903,
+        "source_nodata_quality_valid": 320105,
+        "radiometrically_eligible_before_geometry": 301621,
+        "eligible": 301621,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 3798,
+        "excluded_below_min": 0,
+        "excluded_above_max": 18484,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 3,
+        "status": "VALID",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          673.2943536146989,
+          320.7934448445763,
+          2.7932148771691034
+        ],
+        "condition_number": 241.04638677031403,
+        "stable_rank_tolerance": 0.23246631412281127,
+        "reference_prediction": 0.5316764068262736,
+        "reference_standard_error": 0.001587471821486251,
+        "coefficient_covariance": [
+          [
+            2.4966746506692847e-06,
+            0.00017313011563789004,
+            -3.8185378679329324e-06
+          ],
+          [
+            0.00017313011563789007,
+            0.01684945129801576,
+            -0.00041927556987921515
+          ],
+          [
+            -3.818537867932932e-06,
+            -0.0004192755698792151,
+            1.1284285523815787e-05
+          ]
+        ],
+        "residual_rmse": 0.3627040442130837,
+        "unsupported_application_predictions": 0,
+        "predicted_standard_error_quantiles": [
+          0.0006604373465028502,
+          0.0008631073978258807,
+          0.00452313034252131
+        ],
+        "coefficient_standard_errors": [
+          0.00158008691237833,
+          0.1298054363191918,
+          0.0033592090622370893
+        ],
+        "reference_leverage": 1.9155916458808624e-05,
+        "reference_outside_kernel_bounds": false,
+        "reference_prediction_resolved": true,
+        "reference_prediction_lower_margin": 0.5285614892272809,
+        "unresolved_observed_geometry_predictions": 0,
+        "rejection_components": [],
+        "predicted_quantiles": [
+          0.025012860122955338,
+          0.02874576449639185,
+          0.24226548835631911,
+          1.826449967278028,
+          2.0323906532484113
+        ],
+        "factor_quantiles": [
+          0.26160148196730015,
+          0.29109825968734276,
+          2.1946023366080722,
+          18.495817249657716,
+          21.256122019342047
+        ]
+      },
+      {
+        "band": 8,
+        "bin": 0,
+        "available": 323903,
+        "source_nodata_quality_valid": 320105,
+        "radiometrically_eligible_before_geometry": 301621,
+        "eligible": 301621,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 3798,
+        "excluded_below_min": 0,
+        "excluded_above_max": 18484,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 3,
+        "status": "VALID",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          673.2943536146989,
+          320.7934448445763,
+          2.7932148771691034
+        ],
+        "condition_number": 241.04638677031403,
+        "stable_rank_tolerance": 0.23246631412281127,
+        "reference_prediction": 0.5493481200317292,
+        "reference_standard_error": 0.001569523944264544,
+        "coefficient_covariance": [
+          [
+            2.4405392287735145e-06,
+            0.00016923744500834238,
+            -3.7326815733677083e-06
+          ],
+          [
+            0.0001692374450083424,
+            0.016470606959177778,
+            -0.0004098485462181827
+          ],
+          [
+            -3.7326815733677074e-06,
+            -0.00040984854621818265,
+            1.1030568793643546e-05
+          ]
+        ],
+        "residual_rmse": 0.3586033303829273,
+        "unsupported_application_predictions": 0,
+        "predicted_standard_error_quantiles": [
+          0.000652970474809617,
+          0.0008533491486427101,
+          0.004471992056507933
+        ],
+        "coefficient_standard_errors": [
+          0.0015622225285705986,
+          0.12833786253159188,
+          0.003321230012155669
+        ],
+        "reference_leverage": 1.9155916458808624e-05,
+        "reference_outside_kernel_bounds": false,
+        "reference_prediction_resolved": true,
+        "reference_prediction_lower_margin": 0.5462684160647681,
+        "unresolved_observed_geometry_predictions": 0,
+        "rejection_components": [],
+        "predicted_quantiles": [
+          0.051958142473544466,
+          0.05582931870084733,
+          0.2674831469293839,
+          1.8315700468397669,
+          2.0348758184354474
+        ],
+        "factor_quantiles": [
+          0.2699664102618831,
+          0.29993290236406134,
+          2.053767223610384,
+          9.839778324664886,
+          10.572897603324462
+        ]
+      },
+      {
+        "band": 9,
+        "bin": 0,
+        "available": 323903,
+        "source_nodata_quality_valid": 320105,
+        "radiometrically_eligible_before_geometry": 301621,
+        "eligible": 301621,
+        "eligibility_units": "fractional physical reflectance",
+        "excluded_nonfinite_or_nodata": 3798,
+        "excluded_below_min": 0,
+        "excluded_above_max": 18484,
+        "excluded_source_footprint": 0,
+        "rank": 3,
+        "stable_rank": 3,
+        "status": "VALID",
+        "effective_independent_sample_size": null,
+        "effective_sample_size_status": "NOT_ESTIMATED; pixel counts are not independent angular or ecological observations",
+        "singular_values": [
+          673.2943536146989,
+          320.7934448445763,
+          2.7932148771691034
+        ],
+        "condition_number": 241.04638677031403,
+        "stable_rank_tolerance": 0.23246631412281127,
+        "reference_prediction": 0.5772822973950968,
+        "reference_standard_error": 0.001539982025386616,
+        "coefficient_covariance": [
+          [
+            2.349531139202529e-06,
+            0.00016292655421318636,
+            -3.5934892936600254e-06
+          ],
+          [
+            0.0001629265542131864,
+            0.015856415449466768,
+            -0.0003945652298244088
+          ],
+          [
+            -3.593489293660025e-06,
+            -0.0003945652298244088,
+            1.0619237158013447e-05
+          ]
+        ],
+        "residual_rmse": 0.35185362099860074,
+        "unsupported_application_predictions": 0,
+        "predicted_standard_error_quantiles": [
+          0.0006406801234154898,
+          0.0008372872265446908,
+          0.004387819255552032
+        ],
+        "coefficient_standard_errors": [
+          0.0015328180385168126,
+          0.12592225954717762,
+          0.0032587171030964697
+        ],
+        "reference_leverage": 1.9155916458808624e-05,
+        "reference_outside_kernel_bounds": false,
+        "reference_prediction_resolved": true,
+        "reference_prediction_lower_margin": 0.5742605332020533,
+        "unresolved_observed_geometry_predictions": 0,
+        "rejection_components": [],
+        "predicted_quantiles": [
+          0.09098910256049675,
+          0.09488816599419538,
+          0.30283647782871403,
+          1.8364327850452569,
+          2.035733567877457
+        ],
+        "factor_quantiles": [
+          0.2835745828944581,
+          0.3143498101851157,
+          1.9062508636149536,
+          6.0838176325431,
+          6.344521279471615
+        ]
+      }
+    ],
+    "reasons": [],
+    "condition_limit": 2896.309326171875
+  },
+  "topographic_c": [
+    3.2657041549682617,
+    3.3694372177124023,
+    3.5995655059814453,
+    3.7036638259887695,
+    3.847748279571533,
+    3.8031089305877686,
+    3.9541738033294678,
+    4.0040154457092285,
+    4.141766548156738,
+    4.331284523010254
+  ],
+  "fit_input_stage": "topographic_only",
+  "scene_solar_zenith_rad": 0.5358800970837421,
+  "reference_design": [
+    1.0,
+    -0.04586202988221,
+    -1.0
+  ],
+  "ndvi_edges": [
+    -1.0,
+    1.0
+  ],
+  "ndvi_binning_enabled": false,
+  "volume_kernel": "RossThick",
+  "geom_kernel": "LiDenseR",
+  "b_r": 10.0,
+  "h_b": 2.0,
+  "solar_zn_type": "scene"
+}

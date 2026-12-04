@@ -1,0 +1,154 @@
+{
+  "original_sha256": "3211e31a62e2d2c4ce96dfec2fc2ba60d8b41fc87a3140cb5c029068048b4f16",
+  "derivative_sha256": "e8d5a9eb95a80fa0a6800d0a0862f2706a281965169cd0e6d6823e76050cd4ff",
+  "calibrated_dn_divisor": 32768,
+  "normalization": "S = 10000 * (DN - band_min) / (band_max - band_min)",
+  "bands": [
+    {
+      "band": 1,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        0.001148223876953125,
+        0.0287017822265625,
+        45.45460510253906
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 2,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        0.0013427734375,
+        0.0330810546875,
+        38.028228759765625
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 3,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        0.001739501953125,
+        0.043212890625,
+        61.418235778808594
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 4,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        0.001922607421875,
+        0.048065185546875,
+        64.40043640136719
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 5,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        0.00213623046875,
+        0.0525665283203125,
+        60.278350830078125
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 6,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        0.00213623046875,
+        0.0519866943359375,
+        47.36468505859375
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 7,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        0.00238037109375,
+        0.05535888671875,
+        75.46170043945312
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 8,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        0.00262451171875,
+        0.06170654296875,
+        93.17041015625
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 9,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        0.0032958984375,
+        0.0869122314453108,
+        200.2679443359375
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 10,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        0.00360107421875,
+        0.0946026611328108,
+        215.0107421875
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    }
+  ],
+  "limitations": "Original-band affine encoding verified numerically; historical resampling/alpha edge discrepancies retained. Independent field accuracy is unverified.",
+  "original_remote": {
+    "path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/kremmling_2-06-05-24-ExportPackage/kremmling_2-06-05-24_M300_ORTHO.tif",
+    "bytes": 316809764,
+    "file": "kremmling_2-06-05-24_M300_ORTHO.tif"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-11-30T17:29:55.882706+00:00",
+  "native_source_band_indices": [
+    1,
+    2,
+    4,
+    6,
+    10
+  ],
+  "output_hdr": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-sistersRanger_14-06-25-24-ExportPackage/5dc33250e85d00df/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625/sistersRanger_14_20240625__micasense_to_match_oli_oli2_envi.hdr",
+  "output_img": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-sistersRanger_14-06-25-24-ExportPackage/5dc33250e85d00df/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625/sistersRanger_14_20240625__micasense_to_match_oli_oli2_envi.img",
+  "product_type": "matched_micasense_source",
+  "schema_version": 1,
+  "source": {
+    "header": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-sistersRanger_14-06-25-24-ExportPackage/5dc33250e85d00df/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625/sistersRanger_14_20240625__corrected.hdr",
+    "header_sha256": "593fe581a82e4688cf38911f0c844ad2c2472943f8bc9dd08b9a983705722545",
+    "image": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-sistersRanger_14-06-25-24-ExportPackage/5dc33250e85d00df/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625/sistersRanger_14_20240625__corrected.img",
+    "image_mtime_ns": 1796059795829596968,
+    "image_size": 48532000
+  },
+  "source_product_signature_sha256": "12edbe38d445ddd8f63ab5e507b10a3655de518fa8c6de3bf2b4a8f0255cbaa2",
+  "source_sensor": "MicaSense_to-match_OLI_and_OLI-2",
+  "spectralbridge_version": "2.3.0rc1",
+  "status": "created",
+  "translation_pair": "MicaSense_to-match_OLI_and_OLI-2__to__Landsat_8_OLI"
+}

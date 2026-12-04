@@ -1,0 +1,56 @@
+{
+  "original_radiometry": {
+    "scale": 3.0517578125e-05,
+    "offset": 0,
+    "status": "VALID",
+    "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+    "encoding": {
+      "kind": "scaled_physical_reflectance",
+      "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+      "independent_physical_accuracy": "UNVERIFIED"
+    }
+  },
+  "camera_geometry": {
+    "assignment_policy": "nearest_camera_scenario",
+    "max_view_zenith_deg": 85,
+    "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+    "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+    "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+  },
+  "flight_overrides": {
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage": {
+      "acquisition_override": {
+        "datetime_utc": "2023-08-15T18:53:05.500000+00:00",
+        "camera_sha256": "40964dcc5167b033babfa5e24b38b6be60ddf79dd19944c07ed68b4760ef1f15",
+        "provenance": "Reuse exact camera-SHA matched photo midpoint/explicit UTC scenario in provenance/drone-correction-stability/2026-11-05/site_inputs.json. Original source date labels preserved; independent clock certification not claimed."
+      },
+      "expected_camera_sha256": "40964dcc5167b033babfa5e24b38b6be60ddf79dd19944c07ed68b4760ef1f15"
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage": {
+      "expected_camera_sha256": "f1401bbf800abe8945b74f134cfcf45f8b0f26ffb6e35ec19b8d87afb19f8bb8",
+      "acquisition_override": {
+        "datetime_utc": "2023-08-15T20:58:39.500000+00:00",
+        "camera_sha256": "f1401bbf800abe8945b74f134cfcf45f8b0f26ffb6e35ec19b8d87afb19f8bb8",
+        "provenance": "Reuse exact camera-SHA matched photo midpoint/explicit UTC scenario in provenance/drone-correction-stability/2026-11-05/site_inputs.json. Original source date labels preserved; independent clock certification not claimed."
+      }
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage": {
+      "expected_camera_sha256": "3cc4505e80353b50bb04b530e369e168d258724047f2903a7262c5ca9d4ce53d",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "max_view_zenith_deg": 85,
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed.",
+        "crs_override": "EPSG:26913",
+        "crs_override_provenance": "Processing report project and DEM EPSG:26913 (report pages18/19); independently documented in provenance/goldhill-viewing-geometry/2026-11-04/flight_and_crs.json; current XY/raster overlap. Source says5070 and remains unchanged."
+      },
+      "acquisition_override": {
+        "datetime_utc": "2023-08-15T19:53:12.500000+00:00",
+        "camera_sha256": "3cc4505e80353b50bb04b530e369e168d258724047f2903a7262c5ca9d4ce53d",
+        "provenance": "Reuse exact camera-SHA matched photo midpoint/explicit UTC scenario in provenance/drone-correction-stability/2026-11-05/site_inputs.json. Original source date labels preserved; independent clock certification not claimed."
+      }
+    }
+  },
+  "provenance": "Reuse established original-M300 source decoding and standardized declared nearest-camera scenario; every source uses its own declared CRS, original alpha, H5 spectral metadata, terrain and bound checksums. Original embedded VALID radiometry takes precedence. Independent physical accuracy/vertical certification/contributors remain unverified."
+}

@@ -1,0 +1,154 @@
+{
+  "original_sha256": "2a5e8112934e465a45f22681d4e59adbd2c34e35591a75ce3d395f7492650e01",
+  "derivative_sha256": "60b5d5d4a49de9232a8543ba96a8ee55e78af8e651dcc486414835aee7bd95cf",
+  "calibrated_dn_divisor": 32768,
+  "normalization": "S = 10000 * (DN - band_min) / (band_max - band_min)",
+  "bands": [
+    {
+      "band": 1,
+      "original_min": 35.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        3.814697265625e-06,
+        7.62939453125e-06,
+        1.52587890625e-05
+      ],
+      "scale": 0.00019989013671875,
+      "offset": 0.001068115234375
+    },
+    {
+      "band": 2,
+      "original_min": 9.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        7.62939453125e-06,
+        7.62939453125e-06,
+        3.0517578125e-05
+      ],
+      "scale": 0.000199969482421875,
+      "offset": 0.000274658203125
+    },
+    {
+      "band": 3,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        7.62939453125e-06,
+        1.52587890625e-05,
+        3.0517578125e-05
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 4,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        7.62939453125e-06,
+        1.52587890625e-05,
+        3.0517578125e-05
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 5,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        7.62939453125e-06,
+        1.52587890625e-05,
+        3.0517578125e-05
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 6,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        7.62939453125e-06,
+        1.52587890625e-05,
+        3.0517578125e-05
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 7,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        1.52587890625e-05,
+        1.52587890625e-05,
+        3.0517578125e-05
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 8,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        1.52587890625e-05,
+        3.0517578125e-05,
+        6.103515625e-05
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 9,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        3.0517578125e-05,
+        6.103515625e-05,
+        6.103515625e-05
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 10,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1214404,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0,
+        3.0517578125e-05,
+        6.103515625e-05,
+        0.0001220703125
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    }
+  ],
+  "limitations": "Original-band affine encoding verified numerically; historical resampling/alpha edge discrepancies retained. Independent field accuracy is unverified.",
+  "original_remote": {
+    "path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_13-07-16-24-ExportPackage/mtst_13-07-16-24_M300_ORTHO.tif",
+    "bytes": 278400554,
+    "file": "mtst_13-07-16-24_M300_ORTHO.tif"
+  }
+}

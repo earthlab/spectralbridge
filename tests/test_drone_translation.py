@@ -608,3 +608,65 @@ def test_failed_brdf_null_requires_explicit_opt_in_and_retains_invalid_status(tm
     metadata = json.loads(actual["translation metadata"][5:])
     assert metadata["experimental_failed_brdf_qa"]
     assert metadata["run_metadata"]["failed_brdf_qa"]["status"] == "INVALID"
+
+
+def test_niwo_brightness_post_translation_and_restart(tmp_path):
+    from dataclasses import replace
+    from spectralbridge.brightness_config import load_brightness_coefficients
+
+    pair = 'micasense_to_hls_niwo_20230814_masked'
+    coefficients = _write_coefficients(tmp_path / 'coefficients.parquet')
+    img, hdr, native = _write_corrected_envi(tmp_path / 'native')
+    before = img.read_bytes()
+    plan = load_drone_translation_plans(coefficients, weighting='site_balanced',
+                                        source_wavelengths_nm=SOURCE_WAVELENGTHS)[0]
+    stem = tmp_path / 'translated'
+    kwargs = dict(output_stem=stem, plan=plan, brightness_system_pair=pair, chunk_lines=1)
+    result = apply_drone_translation(img, hdr, **kwargs)
+    assert result['brightness_adjustment']['status'] == 'DRAFT'
+    assert len(result['brightness_adjustment']['sha256']) == 64
+    values = memmap_bsq(stem.with_suffix('.img'), hdr_to_dict(stem.with_suffix('.hdr')))
+    assert values[0, 0, 0] == -9999
+    for band, percent in zip(plan.bands, [4.04203, .627942, 7.314622, 11.266579, .290718]):
+        source = native[band.native_source_band_index - 1]
+        valid = source != -9999
+        expected = (band.slope * source + band.intercept) * (1 + percent / 100)
+        assert values[band.target_band_index - 1][valid] == pytest.approx(expected[valid])
+        assert load_brightness_coefficients(pair)[band.target_band_index] == percent
+    assert img.read_bytes() == before
+    assert apply_drone_translation(img, hdr, **kwargs)['status'] == 'reused'
+    assert apply_drone_translation(img, hdr, output_stem=stem, plan=plan)['status'] == 'created'
+    with pytest.raises(ValueError, match='OLI bands'):
+        apply_drone_translation(img, hdr, output_stem=stem,
+                                plan=replace(plan, target_sensor='Landsat_5_TM'),
+                                brightness_system_pair=pair)
+    with pytest.raises(ValueError, match='Unsupported'):
+        apply_drone_translation(img, hdr, output_stem=stem, plan=plan,
+                                brightness_system_pair='landsat_to_micasense')
+
+
+def test_translation_qa_compares_physical_units_across_storage_scales(tmp_path):
+    from spectralbridge.drone_qa import render_drone_translation_qa
+
+    coefficients = _write_coefficients(tmp_path / 'coefficients.parquet')
+    img, hdr, _ = _write_corrected_envi(tmp_path / 'native')
+    plan = load_drone_translation_plans(coefficients, weighting='site_balanced',
+                                        source_wavelengths_nm=SOURCE_WAVELENGTHS)[0]
+    reports = []
+    for factor in [1.0, 10000.0]:
+        result = apply_drone_translation(
+            img, hdr, output_stem=tmp_path / f'translated_{factor:g}', plan=plan,
+            output_scale_factor=factor,
+            brightness_system_pair='micasense_to_hls_niwo_20230814_masked')
+        _, _, report = render_drone_translation_qa(
+            corrected_img=img, translated_img=result['output_img'], plan=plan,
+            translation_result=result, output_png=tmp_path / f'qa_{factor:g}.png')
+        reports.append(report)
+        assert report['comparison_units'] == 'fractional_reflectance'
+        for band, summary in zip(plan.bands, report['bands'], strict=True):
+            gain = 1 + result['brightness_adjustment']['configuration']['bands'][str(band.target_band_index)] / 100
+            assert summary['translated_median'] == pytest.approx(
+                (band.slope * summary['source_median'] + band.intercept) * gain)
+    for first, scaled in zip(reports[0]['bands'], reports[1]['bands'], strict=True):
+        for key in ['source_median', 'translated_median', 'median_relative_shift_percent']:
+            assert first[key] == pytest.approx(scaled[key], rel=1e-5)

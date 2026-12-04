@@ -24,3 +24,13 @@ copies. Installed code uses this directory. Any scientific value change needs a
 test, provenance note, and deliberate synchronization of example copies.
 
 See `docs/reference/json-catalog.md` before editing a JSON value.
+
+Added 2026-12-03: `brightness/micasense_to_hls_niwo_20230814_masked.json`
+preserves the supplied draft NIWO masked MicaSense-to-OLI percent gains verbatim.
+It is an explicit post-translation drone option, not a replacement for either
+Landsat-to-MicaSense table. See the drone-processing vignette for scope and usage.
+
+Scope clarified 2026-12-03: NIWO is the calibration site; the user intends the
+NIWO-derived brightness table as the common correction across drone analyses
+using the supported five-band OLI product, including other flightlines/sites.
+The source filename and draft metadata remain unchanged for reproducibility.

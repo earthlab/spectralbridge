@@ -1,0 +1,83 @@
+{
+  "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage": {
+    "source_sha256": "0940df93757726158ff557152b2c2df9f67b6b537f0b7f1b43893751ea361de1",
+    "source_radiometry": {
+      "scale": 0.0001999969482421875,
+      "offset": 0,
+      "status": "VALID",
+      "provenance": "Derived fixed10K storage of original calibrated DN, with original alpha handled before interpolation. No brightness correction."
+    },
+    "wavelengths_nm": [
+      444,
+      475,
+      531,
+      560,
+      650,
+      668,
+      705,
+      717,
+      740,
+      862
+    ],
+    "brightness_mode": "none",
+    "brightness_json": null,
+    "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-MRS2-08-14-23-ExportPackage",
+    "camera_filename": "AOP-MRS2-8-14-2023-camera-locations.csv",
+    "camera_geometry": {
+      "assignment_policy": "nearest_camera_scenario",
+      "max_view_zenith_deg": 85,
+      "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+      "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+      "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+    },
+    "auxiliary_sources": {
+      "surface": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_dem.tif"
+    },
+    "pipeline": {
+      "apply_topo": true,
+      "apply_brdf": true,
+      "extraction_mode": "full",
+      "parquet_chunk_size": 2048,
+      "drone_manifest_timezone": "UTC"
+    },
+    "vendor_original": {
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-MRS2-08-14-23-ExportPackage/AOP-MRS2-8-14-23-M300_ORTHO_georef.tif",
+      "spectral_bands": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_radiometry": {
+        "scale": 3.0517578125e-05,
+        "offset": 0,
+        "status": "VALID",
+        "provenance": "Established calibrated Metashape orthomosaic DN/32768 convention; immutable original MRS2 vendor mosaic with declared alpha. No independent field accuracy claim.",
+        "encoding": {
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+          "independent_physical_accuracy": "UNVERIFIED"
+        }
+      },
+      "storage_multiplier": 0.15259021896696423,
+      "fwhm_nm": [
+        28,
+        32,
+        14,
+        27,
+        16,
+        14,
+        10,
+        12,
+        18,
+        57
+      ]
+    }
+  }
+}

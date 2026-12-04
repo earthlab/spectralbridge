@@ -207,3 +207,65 @@ def test_retained_value_recipe_preserves_declared_alpha_mask(tmp_path):
         assert out.dataset_mask()[1, 1] == 255
     assert 'tiff_sensor_zenith_deg' not in options
     assert not list(reference.parent.glob('*.msk'))  # Mask is internal and moves atomically with TIFF.
+
+
+def test_alpha_before_interpolation_excludes_only_declared_transparency(tmp_path, monkeypatch):
+    from rasterio.enums import ColorInterp
+    original = tmp_path/'vendor.tif'
+    grid = tmp_path/'grid.tif'
+    profile=dict(driver='GTiff',height=2,width=2,count=2,dtype='uint16',crs='EPSG:26913',
+                 transform=Affine(1,0,450000,0,-1,4430000))
+    with rasterio.open(original,'w',**profile) as dst:
+        dst.write(np.array([[65535,65535],[65535,8000]],'uint16'),1)
+        dst.write(np.array([[0,0],[0,65535]],'uint16'),2)
+        dst.colorinterp=(ColorInterp.gray,ColorInterp.alpha)
+    with rasterio.open(grid,'w',**dict(profile,count=1,height=4,width=4,dtype='float32',
+                                      transform=Affine(.5,0,450000,0,-.5,4430000))) as dst:
+        dst.write(np.ones((1,4,4),'float32'))
+    digest=workflow.sha256(original)
+    kwargs=dict(spectral_bands=(1,),wavelengths_nm=[475],storage_multiplier=1,
+                source_radiometry=dict(scale=1/32768,offset=0,status='VALID',provenance='Synthetic declared calibrated DN'))
+    output,_=workflow.prepare_alpha_aware_vendor_reference(original,grid,tmp_path/'new',**kwargs)
+    with rasterio.open(output) as src:
+        values=src.read(1)
+        assert np.isfinite(values).any()
+        assert np.all(values[np.isfinite(values)]==8000)
+    assert workflow.sha256(original)==digest
+    stamp=output.stat().st_mtime_ns
+    with monkeypatch.context() as patch:
+        patch.setattr('rasterio.warp.reproject', lambda *a, **kw: pytest.fail('Valid source checkpoint must not reproject'))
+        workflow.prepare_alpha_aware_vendor_reference(original,grid,tmp_path/'new',**kwargs)
+    assert output.stat().st_mtime_ns==stamp
+    # A bright opaque feature must survive: alpha is not a brightness filter.
+    with rasterio.open(original,'r+') as dst:
+        dst.write(np.full((2,2),65535,'uint16'),1)
+        dst.write(np.full((2,2),65535,'uint16'),2)
+    output,_=workflow.prepare_alpha_aware_vendor_reference(original,grid,tmp_path/'bright',**kwargs)
+    with rasterio.open(output) as src:
+        assert np.all(src.read(1)==65535)
+    with rasterio.open(original,'r+') as dst:
+        dst.colorinterp=(ColorInterp.gray,ColorInterp.undefined)
+    with pytest.raises(ValueError,match='explicitly declare'):
+        workflow.prepare_alpha_aware_vendor_reference(original,grid,tmp_path/'unclassified',**kwargs)
+
+
+def test_explicit_no_alpha_contract_respects_declared_masks_without_channel_guessing(tmp_path):
+    original, grid = tmp_path / 'ten_band.tif', tmp_path / 'grid.tif'
+    profile = dict(driver='GTiff', width=2, height=2, count=2, dtype='uint16',
+                   crs='EPSG:26913', transform=Affine(1, 0, 450000, 0, -1, 4430000))
+    with rasterio.open(original, 'w', **profile) as dst:
+        dst.write(np.array([[[0, 100], [200, 300]], [[0, 400], [500, 600]]], dtype='uint16'))
+    with rasterio.open(grid, 'w', **dict(profile, count=1)) as dst:
+        dst.write(np.ones((1, 2, 2), dtype='uint16'))
+    kwargs = dict(spectral_bands=[1, 2], wavelengths_nm=[475, 842], storage_multiplier=1,
+                  source_radiometry=dict(scale=.0001, offset=0, status='VALID', provenance='Synthetic no-alpha source'))
+    with pytest.raises(ValueError, match='explicitly declare'):
+        workflow.prepare_alpha_aware_vendor_reference(original, grid, tmp_path / 'strict', **kwargs)
+    output, _ = workflow.prepare_alpha_aware_vendor_reference(
+        original, grid, tmp_path / 'supported', validity_policy='respect_source_masks', **kwargs)
+    with rasterio.open(original) as before, rasterio.open(output) as after:
+        np.testing.assert_array_equal(before.read(), after.read())  # Opaque finite zero is retained.
+    with pytest.raises(ValueError, match='no channel guessing'):
+        workflow.prepare_alpha_aware_vendor_reference(
+            original, grid, tmp_path / 'unclassified', **dict(kwargs, spectral_bands=[1], wavelengths_nm=[475]),
+            validity_policy='respect_source_masks')

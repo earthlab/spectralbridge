@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "native_corrected_bytes_unchanged": true,
+  "mask_and_grid_unchanged": true,
+  "old_target_factor": 1000,
+  "new_target_factor": 10000,
+  "brightness_applied": false,
+  "comparisons": {
+    "Landsat_8_OLI": {
+      "finite_band_values_checked": 19503890,
+      "maximum_10k_storage_difference_from_10_times_previous": 0.00048828125
+    },
+    "Landsat_9_OLI-2": {
+      "finite_band_values_checked": 19503890,
+      "maximum_10k_storage_difference_from_10_times_previous": 0.00048828125
+    }
+  }
+}

@@ -1447,6 +1447,9 @@ def test_canonical_drone_translation_products_run_directly_through_bulk(
 def test_default_registry_recognizes_canonical_drone_tabular_products_once() -> None:
     names = {
         "flight__full.parquet": "drone_corrected_native_full",
+        "flight_micasense_translated_to_oli_envi.parquet": "drone_landsat_8_oli_full",
+        "flight_micasense_translated_to_oli_envi__polygons.parquet": "drone_landsat_8_oli_polygon",
+        "flight__polygons.parquet": "drone_corrected_native_polygon",
         "flight__landsat_like_combined.parquet": "drone_landsat_like_combined",
         "flight__landsat_like_landsat_tm_translated_envi.parquet": (
             "drone_landsat_5_tm_full"

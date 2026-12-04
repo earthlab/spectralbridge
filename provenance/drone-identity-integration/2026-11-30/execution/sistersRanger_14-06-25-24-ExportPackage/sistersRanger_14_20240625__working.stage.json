@@ -1,0 +1,166 @@
+{
+  "configuration": {
+    "acquisition_datetime": "2024-06-25 22:41:11+00:00",
+    "acquisition_datetime_source": "drone_manifest",
+    "acquisition_timezone": "UTC",
+    "algorithm_version": 5,
+    "brightness_calibration": {
+      "bands": [
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 444.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 475.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 531.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 560.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 650.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 668.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 705.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 717.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 740.0
+        },
+        {
+          "gain": 1.0,
+          "offset": 0.0,
+          "wavelength_nm": 862.0
+        }
+      ],
+      "calibration_id": "IDENTITY_STAND_IN_SOFTWARE_TEST_ONLY",
+      "equation": "calibrated_reflectance = gain * decoded_reflectance + offset",
+      "flight_id": "sistersRanger_14_20240625",
+      "provenance": "User-requested software test: gain=1, offset=0; no measured brightness calibration or empirical accuracy claim.",
+      "purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+      "schema_version": 1,
+      "source_derivation": {
+        "original_source_sha256": "88e4205ab64817a70c2323bbf237557e206e0bfef52346cf6d2704a2d841ab5b",
+        "provider_declaration_sha256": "21c4215436afd599624d7e0eb988e412d7eefccd72b6d1cfe9cd7e3f947d2e63",
+        "recipe_sha256": "a0dedfcc400fd51517aab490762b97e5e22a31158ac1bc891caee89aee621f74"
+      },
+      "source_sha256": "63090623eb680ca8f5fccbaf4b3fd1a1f57facf7415f43af10973c1a2d1d2da6",
+      "status": "REVIEWED"
+    },
+    "campaign_inputs": {
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+        "camera_locations": "/private/tmp/spectralbridge-four-flight-execution-20261130/staged_sources/2024_sistersRanger_14-06-25-24-ExportPackage/camera/sistersRanger_14-06-25-24-camera-locations.csv",
+        "camera_locations_identity": {
+          "modified_time_ns": 1796057292035042517,
+          "size_bytes": 187949
+        },
+        "camera_sha256": "d70cb129ca0d184c59e6b0a3773cd7c0e01bd95186b81df235fe29098803f51b",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test.",
+        "surface": "/private/tmp/spectralbridge-four-flight-execution-20261130/staged_sources/2024_sistersRanger_14-06-25-24-ExportPackage/auxiliary/surface/aligned_dem.tif",
+        "surface_identity": {
+          "modified_time_ns": 1796057321184826556,
+          "size_bytes": 3959972
+        }
+      }
+    },
+    "fwhm_nm": [
+      28.0,
+      32.0,
+      14.0,
+      27.0,
+      16.0,
+      14.0,
+      10.0,
+      12.0,
+      18.0,
+      57.0
+    ],
+    "radiometry": {
+      "convention": "physical = scale * stored + offset",
+      "encoding": {
+        "independent_physical_accuracy": "UNVERIFIED",
+        "kind": "scaled_physical_reflectance",
+        "normalization_evidence_sha256": "353e7672fa367be4523aa49b495a8b0ca5df2cf50c985a089b3626ee0133a3af",
+        "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+        "scale_direction": "multiplier",
+        "source_interpretation_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY"
+      },
+      "offset": 0.0,
+      "provenance": "Reuse the established calibrated Metashape orthomosaic convention rho=DN/32768 from the prior drone source-encoding decisions. Invert this flight original-band min/max normalization using the measured, source-SHA-bound original extrema, not a universal /10000 decoder. Numerical evidence: provenance/drone-identity-integration/2026-11-30/source-lineage/sistersRanger_14-06-25-24-ExportPackage/numeric_encoding.json. Explicit integration-test source interpretation; independent field accuracy remains UNVERIFIED; historical border residuals are retained.",
+      "scale": 0.0001999969482421875,
+      "status": "VALID"
+    },
+    "require_solar_geometry": true,
+    "sensor_azimuth_deg": null,
+    "sensor_zenith_deg": null,
+    "solar_azimuth_deg": null,
+    "solar_zenith_deg": null,
+    "source_encoding_contract_version": 1,
+    "source_encoding_registry_identity": "547e914323bfbba75f127edf201e8f3cccc71e62c3791576e4953d8c7e6870fa",
+    "wavelengths_nm": [
+      444.0,
+      475.0,
+      531.0,
+      560.0,
+      650.0,
+      668.0,
+      705.0,
+      717.0,
+      740.0,
+      862.0
+    ]
+  },
+  "created_utc": "2026-11-30T17:29:52.413612+00:00",
+  "inputs": [
+    {
+      "modified_time_ns": 1796059790441240009,
+      "path": "/private/tmp/spectralbridge-four-flight-execution-20261130/prepared_sources/2024/sistersRanger_14-06-25-24-ExportPackage/verified_reflectance.tif",
+      "size_bytes": 55425405
+    },
+    {
+      "modified_time_ns": 1796057312385421678,
+      "path": "/private/tmp/spectralbridge-four-flight-execution-20261130/staged_sources/2024_sistersRanger_14-06-25-24-ExportPackage/aligned_slope.tif",
+      "size_bytes": 5393738
+    },
+    {
+      "modified_time_ns": 1796057316791175362,
+      "path": "/private/tmp/spectralbridge-four-flight-execution-20261130/staged_sources/2024_sistersRanger_14-06-25-24-ExportPackage/aligned_aspect.tif",
+      "size_bytes": 5361735
+    }
+  ],
+  "outputs": [
+    "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-sistersRanger_14-06-25-24-ExportPackage/5dc33250e85d00df/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625/sistersRanger_14_20240625__working.h5"
+  ],
+  "schema_version": 1,
+  "stage": "tiff_to_working_h5",
+  "stage_signature_sha256": "5bfeae285ca8ed11889aee9051a4c373021435ddb69a4172ac9895d0b30ebe2e",
+  "status": "complete"
+}

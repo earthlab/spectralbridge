@@ -1,0 +1,198 @@
+{
+  "status": "complete",
+  "scope": "integration_test",
+  "flights": {
+    "SPR1-06-28-23-ExportPackage": {
+      "translations": {
+        "Landsat_8_OLI": {
+          "finite_band_values_checked": 9893905,
+          "maximum_absolute_storage_residual": 0.010692161944461986
+        },
+        "Landsat_9_OLI-2": {
+          "finite_band_values_checked": 9893905,
+          "maximum_absolute_storage_residual": 0.011823215434560552
+        }
+      },
+      "parquet": {
+        "SPR1_20230628__full.parquet": {
+          "rows": 1978781,
+          "bytes": 173623981,
+          "sha256": "884653f4f4d7cbed53a7dbed8d4a960d7eff0124c3426b37514e4d11aed409be"
+        },
+        "SPR1_20230628_micasense_translated_to_oli2_envi.parquet": {
+          "rows": 1978781,
+          "bytes": 48618397,
+          "sha256": "c8e5bab9a45d2311bb7717264bf318c6f3b4c2740f6d33eef6e444411a79e2c1"
+        },
+        "SPR1_20230628_micasense_translated_to_oli_envi.parquet": {
+          "rows": 1978781,
+          "bytes": 48617657,
+          "sha256": "5d19b2f9a7ae971d168187606ace5598a0df9173d9b490db972902c467810bb2"
+        }
+      },
+      "core_images": {
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-SPR1-06-28-23-ExportPackage/243e873315068e23/flight_products/2023_SPR1-06-28-23-ExportPackage/SPR1_20230628/SPR1_20230628__corrected.img": {
+          "sha256": "44da8a805c04338f280cf1cb67a8124d85fa7504ce9abefb345dd8597d495409",
+          "modified_time_ns": 1796059685958485783
+        },
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-SPR1-06-28-23-ExportPackage/243e873315068e23/flight_products/2023_SPR1-06-28-23-ExportPackage/SPR1_20230628/SPR1_20230628_micasense_translated_to_oli_envi.img": {
+          "sha256": "54eb71308c7ea15b250c520258b5d16a459c1e632e611c7aa92eee38464fc017",
+          "modified_time_ns": 1796059686094675458
+        },
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-SPR1-06-28-23-ExportPackage/243e873315068e23/flight_products/2023_SPR1-06-28-23-ExportPackage/SPR1_20230628/SPR1_20230628_micasense_translated_to_oli2_envi.img": {
+          "sha256": "c3f8aab03f14227e7d68f70925b8cfe9292ec922c7dc7669e2696a07994668fe",
+          "modified_time_ns": 1796059686247258506
+        }
+      },
+      "scientific_qa_status": "caution",
+      "qa_warnings": [
+        "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+      ],
+      "source_unchanged": true
+    },
+    "kremmling_2-06-05-24-ExportPackage": {
+      "translations": {
+        "Landsat_8_OLI": {
+          "finite_band_values_checked": 5982380,
+          "maximum_absolute_storage_residual": 0.000670409985104925
+        },
+        "Landsat_9_OLI-2": {
+          "finite_band_values_checked": 5982380,
+          "maximum_absolute_storage_residual": 0.0002852200032066321
+        }
+      },
+      "parquet": {
+        "kremmling_2_20240605__full.parquet": {
+          "rows": 1196476,
+          "bytes": 106635253,
+          "sha256": "dd89ca4a5ae61e48a442797a3d60870ef0fdbce78fe88a7483411fb8feecdac6"
+        },
+        "kremmling_2_20240605_micasense_translated_to_oli2_envi.parquet": {
+          "rows": 1196476,
+          "bytes": 29673495,
+          "sha256": "5b2f92ec3b881030b6ce02ef0355e7b858550e285f31761988b81a38873908a5"
+        },
+        "kremmling_2_20240605_micasense_translated_to_oli_envi.parquet": {
+          "rows": 1196476,
+          "bytes": 29674651,
+          "sha256": "977b6705d281f40e899caa833f126bc9c0a0ef1488667e02a078f44144a543a6"
+        }
+      },
+      "core_images": {
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-kremmling_2-06-05-24-ExportPackage/51f1fb45207c2f8a/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605/kremmling_2_20240605__corrected.img": {
+          "sha256": "2825f9c1c895a16457db772c75d4a9373036bbec7517125833ac2363efee9605",
+          "modified_time_ns": 1796059726943830230
+        },
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-kremmling_2-06-05-24-ExportPackage/51f1fb45207c2f8a/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605/kremmling_2_20240605_micasense_translated_to_oli_envi.img": {
+          "sha256": "fd8bcac8d5a6c1426988679b426e6c8c54d7eeb3e103e82d25043e5cf7b07489",
+          "modified_time_ns": 1796059727043460204
+        },
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-kremmling_2-06-05-24-ExportPackage/51f1fb45207c2f8a/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605/kremmling_2_20240605_micasense_translated_to_oli2_envi.img": {
+          "sha256": "b422504faf37136439b895f48ce7952d2a2fbdc2f5c01f66c4c4ce8b334b822d",
+          "modified_time_ns": 1796059727136646638
+        }
+      },
+      "scientific_qa_status": "caution",
+      "qa_warnings": [
+        "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+      ],
+      "source_unchanged": true
+    },
+    "mtst_13-07-16-24-ExportPackage": {
+      "translations": {
+        "Landsat_8_OLI": {
+          "finite_band_values_checked": 5982580,
+          "maximum_absolute_storage_residual": 0.00027530394572750083
+        },
+        "Landsat_9_OLI-2": {
+          "finite_band_values_checked": 5982580,
+          "maximum_absolute_storage_residual": 0.0002308453103978536
+        }
+      },
+      "parquet": {
+        "mtst_13_20240716__full.parquet": {
+          "rows": 1196516,
+          "bytes": 109473592,
+          "sha256": "5292080168be7bffc1904b305ef99bbd4acea113d2d1aa3040f1f3abc060192c"
+        },
+        "mtst_13_20240716_micasense_translated_to_oli2_envi.parquet": {
+          "rows": 1196516,
+          "bytes": 30311321,
+          "sha256": "48a691632a44f294d4047c1d5ba38b834ed91a36ae9a0fbefd04fc0a073646e0"
+        },
+        "mtst_13_20240716_micasense_translated_to_oli_envi.parquet": {
+          "rows": 1196516,
+          "bytes": 30312112,
+          "sha256": "76bbfcffc1718a1bee4a3c42171d6bdb559af9f827402e2358f871b231cbc86e"
+        }
+      },
+      "core_images": {
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-mtst_13-07-16-24-ExportPackage/d3242fa3b1f69d0c/flight_products/2024_mtst_13-07-16-24-ExportPackage/mtst_13_20240716/mtst_13_20240716__corrected.img": {
+          "sha256": "7f1c312e4a68c91d2f5b6842c50e76ef62d7f40ae535bec28fa7fddc9a8e9b30",
+          "modified_time_ns": 1796059761288729810
+        },
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-mtst_13-07-16-24-ExportPackage/d3242fa3b1f69d0c/flight_products/2024_mtst_13-07-16-24-ExportPackage/mtst_13_20240716/mtst_13_20240716_micasense_translated_to_oli_envi.img": {
+          "sha256": "e8de517365624181f73801c131c8ae404d21fd7897b47b1545c0e2004e6968d7",
+          "modified_time_ns": 1796059761387165110
+        },
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-mtst_13-07-16-24-ExportPackage/d3242fa3b1f69d0c/flight_products/2024_mtst_13-07-16-24-ExportPackage/mtst_13_20240716/mtst_13_20240716_micasense_translated_to_oli2_envi.img": {
+          "sha256": "10526502fa765536775c610281bbba0d7522ca89d46eeed7d986d6907f17e528",
+          "modified_time_ns": 1796059761475272362
+        }
+      },
+      "scientific_qa_status": "caution",
+      "qa_warnings": [
+        "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+      ],
+      "source_unchanged": true
+    },
+    "sistersRanger_14-06-25-24-ExportPackage": {
+      "translations": {
+        "Landsat_8_OLI": {
+          "finite_band_values_checked": 5971265,
+          "maximum_absolute_storage_residual": 0.000229877861784189
+        },
+        "Landsat_9_OLI-2": {
+          "finite_band_values_checked": 5971265,
+          "maximum_absolute_storage_residual": 0.0005538465484278277
+        }
+      },
+      "parquet": {
+        "sistersRanger_14_20240625__full.parquet": {
+          "rows": 1194253,
+          "bytes": 109337380,
+          "sha256": "9ee8f8bd96d87c27e97a45da37c904644224e720f7b1e1a501c21b9a637e0cbc"
+        },
+        "sistersRanger_14_20240625_micasense_translated_to_oli2_envi.parquet": {
+          "rows": 1194253,
+          "bytes": 30529061,
+          "sha256": "3e5c9403a9ad45f05e7e10abde5cd06ca2bbee2a401e92ac2da22d571f314e63"
+        },
+        "sistersRanger_14_20240625_micasense_translated_to_oli_envi.parquet": {
+          "rows": 1194253,
+          "bytes": 30529361,
+          "sha256": "bda36aff8bb100a3a0af2456f1ba1db5954d6a9f1ea3b61a31bf74270f03706b"
+        }
+      },
+      "core_images": {
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-sistersRanger_14-06-25-24-ExportPackage/5dc33250e85d00df/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625/sistersRanger_14_20240625__corrected.img": {
+          "sha256": "01e62b3b90a1306b480482c3c792f6b7756371b4491cd3e8f98aa624ec73947a",
+          "modified_time_ns": 1796059795829596968
+        },
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-sistersRanger_14-06-25-24-ExportPackage/5dc33250e85d00df/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625/sistersRanger_14_20240625_micasense_translated_to_oli_envi.img": {
+          "sha256": "84894b95d53c71f7f81202338ca0c68962eeef8afc331b58b4e0d9e83d62c7ae",
+          "modified_time_ns": 1796059795925010044
+        },
+        "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-sistersRanger_14-06-25-24-ExportPackage/5dc33250e85d00df/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625/sistersRanger_14_20240625_micasense_translated_to_oli2_envi.img": {
+          "sha256": "181349954613b138ec4bb6cd2dafa4b1f6f029acfa5f6290b6e8721390514440",
+          "modified_time_ns": 1796059796017081390
+        }
+      },
+      "scientific_qa_status": "caution",
+      "qa_warnings": [
+        "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+      ],
+      "source_unchanged": true
+    }
+  }
+}

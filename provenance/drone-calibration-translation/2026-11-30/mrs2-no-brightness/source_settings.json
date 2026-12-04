@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "purpose": "CALIBRATION_BASELINE_NO_BRIGHTNESS",
+  "flights": {
+    "AOP-MRS2-08-14-23-ExportPackage": {
+      "source_identities": {
+        "aspect": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_aspect.tif",
+          "bytes": 17719051,
+          "sha256": "24bf693615247d327ebd9306949be46c4c23ed4c68828563b5d584d111e94946"
+        },
+        "dem_candidate": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_dem.tif",
+          "bytes": 12682452,
+          "sha256": "7e971d144c5d567a733aafca8d7d87fec09a41eb7a581a7b51f2a559a4a2c2a9"
+        },
+        "orthomosaic": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_orthomosaic.tif",
+          "bytes": 191641894,
+          "sha256": "4c2bb6ac01be92a78a1aff9d2b260836542d7fefe7fef69fc5553d4a90156a54"
+        },
+        "slope": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_slope.tif",
+          "bytes": 17663287,
+          "sha256": "bc29f204b7ad3463bc29c080778660052bf0b5ed357f610e7e07e7f602e8c06f"
+        },
+        "source_h5": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "bytes": 324965480,
+          "sha256": "6e3227ad128302361fb32f3ed06fe9e95610550df238b9090a6328f9d06522c6"
+        },
+        "camera": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-MRS2-08-14-23-ExportPackage/AOP-MRS2-8-14-2023-camera-locations.csv",
+          "bytes": 849691,
+          "sha256": "f4ff502d6391ffb9d14b5a3561aee4c2e1d7815444ca7a8d835b71199265e6e2"
+        }
+      },
+      "wavelengths_nm": [
+        444,
+        475,
+        531,
+        560,
+        650,
+        668,
+        705,
+        717,
+        740,
+        862
+      ],
+      "source_radiometry": {
+        "scale": 0.0001999969482421875,
+        "offset": 0.0,
+        "status": "VALID",
+        "provenance": "Explicit no-brightness calibration-baseline source decoding: reuse established calibrated Metashape DN/32768 convention after this exact source original-band min/max inverse. Source lineage SHA256 fae25e1d7d6906231ff60f06ced0f0345a35ed7bc627e06647b16ae50d568240. Independent field accuracy is unverified; historical residuals retained.",
+        "convention": "physical = scale * stored + offset",
+        "encoding": {
+          "kind": "scaled_physical_reflectance",
+          "scale_direction": "multiplier",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+          "independent_physical_accuracy": "UNVERIFIED",
+          "source_interpretation_purpose": "CALIBRATION_BASELINE_NO_BRIGHTNESS",
+          "normalization_evidence_sha256": "fae25e1d7d6906231ff60f06ced0f0345a35ed7bc627e06647b16ae50d568240"
+        }
+      },
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "max_view_zenith_deg": 85,
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+        "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+      }
+    }
+  }
+}

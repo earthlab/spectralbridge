@@ -6,7 +6,7 @@ The reference is generated without importing scientific dependencies. Each defin
 
 Workflow guides explain **how to accomplish a task**; these entries explain **how to call a particular object**. See the [scientific API maturity guide](scientific-analysis.md) before interpreting research outputs.
 
-This revision documents **84 public functions/classes** and **460 advanced functions/classes**. Names that merely look public are not a stability guarantee. Private helpers and CLI/compatibility plumbing are listed separately in the inventory.
+This revision documents **84 public functions/classes** and **479 advanced functions/classes**. Names that merely look public are not a stability guarantee. Private helpers and CLI/compatibility plumbing are listed separately in the inventory.
 
 ## Package exports
 
@@ -101,6 +101,7 @@ Use these existing package-level names in scripts. Aliases lead to their canonic
 
 | Object | Purpose | Audience |
 | --- | --- | --- |
+| [`identity_test_brightness`](generated/drone_campaign_inputs.md#spectralbridge.drone_campaign_inputs.identity_test_brightness) | Explicitly reviewed identity operation, not measured field calibration. | advanced |
 | [`compose_brightness_calibration`](generated/drone_campaign_inputs.md#spectralbridge.drone_campaign_inputs.compose_brightness_calibration) | Compose reviewed per-band calibration with source decoding, exactly once. | advanced |
 | [`file_sha256`](generated/drone_campaign_inputs.md#spectralbridge.drone_campaign_inputs.file_sha256) | Documentation gap: see source and audit before direct use. | advanced |
 | [`campaign_input_identity`](generated/drone_campaign_inputs.md#spectralbridge.drone_campaign_inputs.campaign_input_identity) | Validate explicit policies and fingerprint their backing files for restarts. | advanced |
@@ -613,6 +614,24 @@ Use these existing package-level names in scripts. Aliases lead to their canonic
 | [`half_flight_id`](generated/half_flight.md#spectralbridge.half_flight.half_flight_id) | Append a validated left/right half-route suffix to the original flight identifier. | advanced |
 | [`plan_half_flight`](generated/half_flight.md#spectralbridge.half_flight.plan_half_flight) | Plan heading-aware half-route windows for one NEON H5. | advanced |
 | [`wavelengths_from_hdr`](generated/header_utils.md#spectralbridge.header_utils.wavelengths_from_hdr) | Return header wavelength values and their provenance, with an explicitly supplied sensor fallback. | advanced |
+| [`HomogeneityConfig`](generated/hls_homogeneity.md#spectralbridge.hls_homogeneity.HomogeneityConfig) | Explicit spatial parameters in HLS pixels; no acceptance thresholds. | advanced |
+| [`gaussian_kernel`](generated/hls_homogeneity.md#spectralbridge.hls_homogeneity.gaussian_kernel) | Return a normalized, explicitly truncated spatial Gaussian kernel. | advanced |
+| [`spectral_comparison`](generated/hls_homogeneity.md#spectralbridge.hls_homogeneity.spectral_comparison) | RMSD, spectral angle and relative vector magnitude, preserving signed data. | advanced |
+| [`neighborhood_consistency`](generated/hls_homogeneity.md#spectralbridge.hls_homogeneity.neighborhood_consistency) | Compare a central spectrum to QA/finite-mask-renormalized Gaussian means. | advanced |
+| [`patch_consistency`](generated/hls_homogeneity.md#spectralbridge.hls_homogeneity.patch_consistency) | Same-reference, same-granule/year comparisons; no class-wide prototype. | advanced |
+| [`diagnose_hls_consistency`](generated/hls_homogeneity.md#spectralbridge.hls_homogeneity.diagnose_hls_consistency) | Compute content-bound local metrics with bounded 5x5 raster reads. | advanced |
+| [`PPIConfig`](generated/hls_ppi.md#spectralbridge.hls_ppi.PPIConfig) | Explicit projection settings; threshold is in fractional reflectance units. | advanced |
+| [`pixel_purity_index`](generated/hls_ppi.md#spectralbridge.hls_ppi.pixel_purity_index) | Count random-direction extrema with all ties and at most one hit per direction. | advanced |
+| [`diagnose_hls_ppi`](generated/hls_ppi.md#spectralbridge.hls_ppi.diagnose_hls_ppi) | Append PPI evidence without changing reference membership or review decisions. | advanced |
+| [`proposals`](generated/hls_reference_review.md#spectralbridge.hls_reference_review.proposals) | Build an editable template; every decision starts pending. | advanced |
+| [`apply_review`](generated/hls_reference_review.md#spectralbridge.hls_reference_review.apply_review) | Validate recorded decisions against exact current proposals; never relabel. | advanced |
+| [`export_template`](generated/hls_reference_review.md#spectralbridge.hls_reference_review.export_template) | Copy the verified run's blank template without overwriting reviewer work. | advanced |
+| [`fmask_clear`](generated/hls_reference_screening.md#spectralbridge.hls_reference_screening.fmask_clear) | HLS v2 lower six flags; reject high AOT, preserve climatology flag. | advanced |
+| [`scale_hls`](generated/hls_reference_screening.md#spectralbridge.hls_reference_screening.scale_hls) | Documentation gap: see source and audit before direct use. | advanced |
+| [`source_kernel`](generated/hls_reference_screening.md#spectralbridge.hls_reference_screening.source_kernel) | Full 4x4 support of cubic convolution on the frozen native source lattice. | advanced |
+| [`structural_fraction`](generated/hls_reference_screening.md#spectralbridge.hls_reference_screening.structural_fraction) | Exact 1 m bin area for axis-aligned, integral footprints; outside unknown. | advanced |
+| [`photo_fraction`](generated/hls_reference_screening.md#spectralbridge.hls_reference_screening.photo_fraction) | Documentation gap: see source and audit before direct use. | advanced |
+| [`run`](generated/hls_references.md#spectralbridge.hls_references.run) | Screen frozen local inputs; return a content-verified completed-run manifest. | advanced |
 | [`mask_raster_with_polygons`](generated/mask_raster.md#spectralbridge.mask_raster.mask_raster_with_polygons) | Masks an ENVI raster using polygons from a GeoJSON file. | advanced |
 | [`find_raster_files`](generated/mask_raster.md#spectralbridge.mask_raster.find_raster_files) | Finds raster files ending with '_reflectance', '_envi', or '.img' while excluding | advanced |
 | [`SensorProductPaths`](generated/paths.md#spectralbridge.paths.SensorProductPaths) | Convenience wrapper for per-sensor ENVI/Parquet/QA artefacts. | advanced |

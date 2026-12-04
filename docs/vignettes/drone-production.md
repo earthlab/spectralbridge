@@ -1,12 +1,13 @@
 # Run a remote drone campaign through bulk production
 
-!!! warning "Scientific readiness precedes campaign execution"
-    The Gordon/Goldhill/Ruby calibration remains unverified and current mosaic
-    BRDF is unsupported. The historical cloud notebook's completion and upload
-    steps do not approve these products. Review [correction eligibility](../concepts/correction-eligibility.md)
-    and [current findings](../validation/drone-findings.md) before any campaign.
-    Rich per-stage preflight and automatic bandwise inverse recovery remain
-    [planned](../dev/drone-correction-production-plan.md).
+!!! note "Current camera-aware VM entry point"
+    Use [the VM production notebook](https://github.com/earthlab/spectralbridge/blob/main/examples/drone_cyverse_production.ipynb)
+    for the current camera/brightness/translation workflow, or its isolated
+    [four-flight identity test](https://github.com/earthlab/spectralbridge/blob/main/examples/drone_cyverse_identity_test.ipynb).
+    Begin with [established settings](drone-processing.md#start-here-reuse-the-established-settings):
+    UTC manifest timing, typed source decoding and camera geometry policies
+    already exist. Older research runs retain their recorded experimental
+    status; they do not imply those features are unimplemented.
 
 
 Use this workflow when the authoritative drone ExportPackages live in a remote
@@ -19,10 +20,10 @@ The default CyVerse adapter uses the existing `gocmd` configuration. Install and
 authenticate `gocmd` before starting; SpectralBridge does not collect passwords
 or run interactive credential setup inside scientific functions.
 
-## Clean 2023/2024 cloud notebook
+## Historical cloud notebook and bulk workflow
 
-Use the root `Drone_2023_2024_Cloud_Production.ipynb` with
-`scripts/drone_cloud_workflow.py` for the known `summer-2023-10cm-10k` and
+The preserved root `Drone_2023_2024_Cloud_Production.ipynb` works with
+`scripts/drone_cloud_workflow.py` for the historical recovery workflow on `summer-2023-10cm-10k` and
 `summer-2024-10cm-10k` collections. It inventories both years, downloads each
 package's original TIFF/H5/terrain, verifies ten retained TIFF bands against
 all H5 values in bounded windows, runs the individual producer, gates bulk on
@@ -225,3 +226,149 @@ that alternative. See [the shared contract](../pipeline.md#physical-reflectance-
 and [drone calibration requirements](drone-processing.md#required-calibration-and-mosaic-brdf-limitations).
 
 Last updated: 2026-11-02
+
+### NIWO post-translation brightness pilot (2026-12-03)
+
+The production notebook now appends an isolated MRS2/NIWO masked pilot for the
+supplied draft percent table. In a per-flight VM contract, select
+`brightness_mode='post_translation'`, `brightness_json=None`,
+`translation_brightness_system_pair='micasense_to_hls_niwo_20230814_masked'`,
+an explicit `processing_mask`, and `translation_brightness_provenance` describing
+why that exact flight/mask was selected. Request only `Landsat_8_OLI`.
+This applies the five gains after translation; it does not reinterpret them as
+ten-band source calibration or extend them to OLI-2.
+
+The runner validates these choices before raster transfers, includes the full
+percent JSON/hash and locally available mask hash in its immutable run identity,
+and verifies the brightness record in the translation result, header and
+sidecar. Existing per-flight affine calibration and no-brightness baseline
+contracts retain their separate paths. Changed declarations invalidate a prior
+pilot. Draft status and the original source/camera/model gates are retained.
+See [the coefficient scope and equation](drone-processing.md#niwo-masked-micasense-to-hls-brightness-values).
+
+The user clarified on **2026-12-03** that NIWO is the calibration site and the
+coefficients are intended generally across drone analyses, including other
+sites/dates. The campaign notebook now puts the same coefficient selection and
+that shared applicability declaration into every generated flight contract.
+The general applicability decision is settled; it does not need to be requested
+again per flight. Exact source decoding, camera/terrain settings, masks and
+correction choices remain per-flight inputs. The single-flight pilot and normal
+campaign completeness/QA gates still apply. The configured target is OLI;
+coefficients for other sensor relationships are not inferred from this table.
+
+Translation QA now decodes both native and translated values into fractional
+reflectance when both radiometry declarations are valid. Stored target values
+at ×10,000 therefore produce the same physical medians and relative shifts as
+unscaled storage. The QA JSON records comparison units and per-band brightness
+percent, and the plot names the extra draft brightness gain explicitly.
+
+## Complete campaign preparation, library and delivery (2026-12-04)
+
+The production notebook now uses the campaign-wide UAS **half-diameter crown**
+GeoJSON selected by the user, rather than the local NIWO-only example. It pairs
+every exact location-catalog package with its original M300/M210 multispectral
+mosaic, original-year camera CSV and same-package terrain. MINI RGB mosaics are
+separate products and are not substituted for multispectral input.
+
+`drone_vm_prepare.py` generates the standardized plan and binds one source at a
+time. Each execution contract records its own original SHA-256, original and
+processing CRS/grid, H5 wavelength/FWHM axis, camera CRS/hash, terrain hash,
+radiometric interpretation and processing mask. Explicit valid radiometric
+metadata from that original takes precedence over the configured established
+UInt16 Metashape DN/32768 convention. The latter remains a declared source
+interpretation, not independent evidence of absolute physical accuracy.
+Goldhill's documented CRS interpretation and the recovered three-site photo
+midpoints are retained only for the exact matching camera hashes. Source
+files, declared CRSs and filename identities are never edited.
+
+The process is standardized; source metadata is not copied from NIWO. In the
+explicit nearest-camera scenario, repeated photo labels retain every original
+CSV row and position with stable original row order. Labels are not deduplicated
+or renamed. Other camera loading remains strict about unique labels. Actual
+blended-mosaic contributors and vertical-datum accuracy remain unverified.
+
+Preparation writes `campaign_plan.json`, `flight_contracts.prepared.json` and
+`preparation_status.json` under the configured `WORK`. Unsupported originals,
+ambiguous source associations, changed camera/terrain bytes or grid mismatches
+remain per-flight blockers. Contracts become ready for the pilot only when the
+whole requested manifest population is bound. Hash-verified source-preparation
+checkpoints reuse a valid derived TIFF without reprojecting it again; changed
+source/sidecar/decoding/grid identity or output corruption invalidates reuse.
+
+In the notebook:
+
+1. Set `WORK` to persistent VM storage and enable `REMOTE_READS` to inventory and
+   stage the selected polygon source.
+2. Enable `PREPARE_CONTRACTS` to bind every flight's own metadata, or reuse the
+   completed preparation report. Inspect any exact per-flight blockers.
+3. Run the configured one-flight pilot and review its actual correction/model,
+   polygon and translation QA. The existing current-pilot checks remain active.
+4. Enable `RUN_ALL`. After all expected flights complete, the same cell runs
+   library/bulk closeout and the authorized verified delivery when
+   `DELIVER_COMPLETE_CAMPAIGN=True` (the configured default).
+
+### What bulk closeout assembles
+
+`finalize_vm_campaign()` first checks that the configuration, completed-flight
+ledger and canonical bulk discovery describe exactly the same population. It
+selects the actual OLI translation pair explicitly. This avoids interpreting
+missing unrequested TM/ETM+/OLI-2 relationships as incomplete production.
+Delivery-style OLI raster/full/polygon filenames are recognized alongside the
+existing legacy names. Polygon spatial indexes have no reflectance values and
+are validated as indexes; spectral tables still require physical-unit metadata.
+
+The closeout then writes two intentional scientific datasets under
+`bulk_products/spectral_library/`:
+
+- `drone_native_polygon_spectral_library.parquet`: native corrected polygon
+  spectra, preserving the source-specific wavelength columns and provenance.
+  Different native wavelength schemas are retained, not silently interpolated.
+- `drone_oli_polygon_spectral_library.parquet`: the common five-band OLI-like,
+  brightness-adjusted polygon spectra. Species and original crown attributes
+  are retained. A source/hash/row-count coverage ledger records every flight,
+  including valid flights with no crown overlap, which contribute no invented
+  rows.
+
+The merge reuses the established physical-table utility through an atomic
+output and source/output/implementation-hash checkpoint. This merged polygon
+library is the requested dataset, not a computational cache. Normal bulk
+analysis still reads completed rasters in bounded windows, saves compact
+sufficient-statistic checkpoints, and uses `materialize_observations=False`.
+`run_bulk_pipeline()` reads the OLI polygon library in place for compact library
+summaries; full trace reports are disabled. `summarize_bulk_results()` reads
+only compact completed outputs. The resulting fits describe application of
+existing translation/brightness coefficients and must not be fed back into the
+production registry as new empirical calibration.
+
+### Delivery and restart guarantees
+
+After closeout, `upload_verified_campaign()` uploads the entire run-owned
+`flight_products/` and `bulk_products/` trees plus configuration/result metadata.
+This includes individual rasters, native/translated polygon products, source
+and correction provenance, models and QA, merged libraries, compact bulk
+checkpoints/results, figures and reports. Original downloaded source staging
+is outside the delivery root. No successful campaign upload can omit bulk or
+library completion; changed/missing bulk-manifest files are rejected first.
+Every uploaded object is read back and checked by SHA-256. The completion
+receipt is uploaded and read back **last**. Interrupted transfers can resume,
+while changed payloads use a new identity-named destination. No full-campaign
+completion is published for a failed/incomplete flight, library or bulk stage.
+
+The standalone preparation CLI and fresh pairing/source evidence are retained
+under `provenance/drone-campaign/2026-12-04/`; the notebook uses the same helpers.
+
+Source validity is also per-file metadata. The MRS2 source has a separate,
+explicit alpha channel. Sisters Ranger 14 instead has a ten-band M210 original
+with no alpha, nodata or external validity mask declared. The preparer records
+`validity_policy='respect_source_masks'` for a fully selected no-alpha source:
+it honors any source masks and finite support, preserves opaque zero, and does
+not invent an alpha channel or a missing quality mask. The configured dark-pixel
+processing mask remains a separate subsequent operation. Unknown unused extra
+channels remain unsupported. Existing strict alpha-only callers keep their
+previous default.
+
+The delivery also contains `input_metadata/`: the exact manifest actually used,
+registry and companion metadata, original supplied brightness JSON bytes, and
+source-bound acquisition-time override records. The per-flight contracts pin
+the H5/TIFF/sidecar file set and SHA-256 identities as well as camera and terrain;
+a changed file set or changed source bytes blocks execution until re-binding.

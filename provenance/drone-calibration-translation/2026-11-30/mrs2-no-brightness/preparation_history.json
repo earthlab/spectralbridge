@@ -1,0 +1,187 @@
+{
+  "selected_preparation": "Original declared alpha handled before interpolation; no dark-pixel mask",
+  "selected_dark_threshold": null,
+  "brightness_applied": false,
+  "legacy_unmasked_and_10pct": "BRDF INVALID in six visible bands",
+  "legacy_stronger_mask_attempts": [
+    {
+      "threshold_fraction": 0.11,
+      "pixel_counts": {
+        "0": 2847549,
+        "1": 1285031,
+        "255": 143020
+      },
+      "status": "incomplete"
+    },
+    {
+      "threshold_fraction": 0.12,
+      "pixel_counts": {
+        "0": 2764402,
+        "1": 1368178,
+        "255": 143020
+      },
+      "status": "incomplete"
+    },
+    {
+      "threshold_fraction": 0.15,
+      "pixel_counts": {
+        "0": 2528081,
+        "1": 1604499,
+        "255": 143020
+      },
+      "status": "incomplete"
+    },
+    {
+      "threshold_fraction": 0.2,
+      "pixel_counts": {
+        "0": 2139701,
+        "1": 1992879,
+        "255": 143020
+      },
+      "status": "incomplete"
+    },
+    {
+      "threshold_fraction": 0.3,
+      "pixel_counts": {
+        "0": 1271334,
+        "1": 2861246,
+        "255": 143020
+      },
+      "status": "incomplete"
+    },
+    {
+      "threshold_fraction": 0.4,
+      "pixel_counts": {
+        "0": 752410,
+        "1": 3380170,
+        "255": 143020
+      },
+      "status": "incomplete"
+    },
+    {
+      "threshold_fraction": 0.5,
+      "pixel_counts": {
+        "0": 511655,
+        "1": 3620925,
+        "255": 143020
+      },
+      "status": "incomplete"
+    },
+    {
+      "threshold_fraction": 0.6,
+      "pixel_counts": {
+        "0": 378080,
+        "1": 3754500,
+        "255": 143020
+      },
+      "status": "incomplete"
+    },
+    {
+      "threshold_fraction": 0.8,
+      "pixel_counts": {
+        "0": 254919,
+        "1": 3877661,
+        "255": 143020
+      },
+      "status": "incomplete"
+    }
+  ],
+  "source_alpha_audit": {
+    "original_sha256": "0940df93757726158ff557152b2c2df9f67b6b537f0b7f1b43893751ea361de1",
+    "legacy_sha256": "4c2bb6ac01be92a78a1aff9d2b260836542d7fefe7fef69fc5553d4a90156a54",
+    "original_alpha_band": 11,
+    "original_colorinterp": [
+      "gray",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "alpha"
+    ],
+    "legacy_colorinterp": [
+      "gray",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined",
+      "undefined"
+    ],
+    "alpha_warp_scaled_residual_p50_p99_max": [
+      0.0,
+      0.0,
+      0.0009765625
+    ],
+    "transparent_legacy_valid": 86965,
+    "bright_all_bands_pixels": 126375,
+    "bright_all_bands_with_transparent_alpha": 125620,
+    "fully_opaque_source_pixels": 3909302,
+    "rows": 2545,
+    "columns": 1680,
+    "clean_source_sha256": "353428fca095946e93442cb6eb2d9b5ee535e9d8924ee11a7cb256de25a78b07",
+    "clean_recipe": "Original declared alpha>0 before bilinear reprojection onto unchanged legacy grid; original DN*10000/65535. No brightness adjustment or dark-pixel exclusion."
+  },
+  "selected_all_bands_status": [
+    {
+      "band": 0,
+      "status": "VALID",
+      "unresolved": 0
+    },
+    {
+      "band": 1,
+      "status": "VALID",
+      "unresolved": 0
+    },
+    {
+      "band": 2,
+      "status": "VALID",
+      "unresolved": 0
+    },
+    {
+      "band": 3,
+      "status": "VALID",
+      "unresolved": 0
+    },
+    {
+      "band": 4,
+      "status": "VALID",
+      "unresolved": 0
+    },
+    {
+      "band": 5,
+      "status": "VALID",
+      "unresolved": 0
+    },
+    {
+      "band": 6,
+      "status": "VALID",
+      "unresolved": 0
+    },
+    {
+      "band": 7,
+      "status": "VALID",
+      "unresolved": 0
+    },
+    {
+      "band": 8,
+      "status": "VALID",
+      "unresolved": 0
+    },
+    {
+      "band": 9,
+      "status": "VALID",
+      "unresolved": 0
+    }
+  ],
+  "road": "Real bright road retained; source-quality validity is not brightness/land-cover filtering.",
+  "limitation": "Computational BRDF support, not independent physical calibration or land-cover-independent BRDF evidence."
+}

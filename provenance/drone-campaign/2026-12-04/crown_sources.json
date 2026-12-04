@@ -1,0 +1,18 @@
+{
+  "features": 7393,
+  "implementation_sha256": "d67df683a9d6a5285b7dd9b9dc01a709cd5f2720fca177184aec260d57534a55",
+  "output_sha256": "da1f998fe0acdcdfcc2e9695c6aba30eb8ab250a48f4253ede17334d57b17f40",
+  "policy": "Supplied half-diameter geometry and attributes retained; no cross-source overlaps or invented crowns",
+  "sources": {
+    "AOP_half_diameter": {
+      "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/inputs/aop_polygons_4_22_2025_analysis_ready_half_diam.geojson",
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/analysis_ready_polygons/aop_polygons_4_22_2025_analysis_ready_half_diam.geojson",
+      "sha256": "8286a0ebdaeb885c025c33de2c443ae32afab66dd65239ef31c10c5eb5dd0507"
+    },
+    "UAS_half_diameter": {
+      "path": "/private/tmp/spectralbridge-drone-campaign-20261204/execution/inputs/uas_polygons_4_22_2025_analysis_ready_half_diam.geojson",
+      "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/analysis_ready_polygons/uas_polygons_4_22_2025_analysis_ready_half_diam.geojson",
+      "sha256": "21ffcc7ac0a31dc7eba47315609c38a584c27ffcca4a117e7f3d2f8f5624068d"
+    }
+  }
+}

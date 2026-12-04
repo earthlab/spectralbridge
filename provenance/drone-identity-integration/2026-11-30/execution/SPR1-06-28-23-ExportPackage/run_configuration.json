@@ -1,0 +1,167 @@
+{
+  "contracts": {
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage": {
+      "auxiliary_sources": {
+        "surface": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/aligned_dem.tif"
+      },
+      "brightness_json": "/private/tmp/spectralbridge-four-flight-execution-20261130/contracts/SPR1-06-28-23-ExportPackage/identity_brightness.json",
+      "brightness_record": {
+        "bands": [
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 444.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 475.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 531.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 560.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 650.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 668.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 705.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 717.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 740.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 862.0
+          }
+        ],
+        "calibration_id": "IDENTITY_STAND_IN_SOFTWARE_TEST_ONLY",
+        "equation": "calibrated_reflectance = gain * decoded_reflectance + offset",
+        "flight_id": "SPR1_20230628",
+        "provenance": "User-requested software test: gain=1, offset=0; no measured brightness calibration or empirical accuracy claim.",
+        "purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+        "schema_version": 1,
+        "source_sha256": "05d2111f3a34ef33f22c8955f0f889ed3841a009cd404a0ce73ff7883e6c15b2",
+        "status": "REVIEWED"
+      },
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SPR1-06-28-23-ExportPackage",
+      "camera_filename": "SPR1-06-28-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+      },
+      "pipeline": {
+        "apply_brdf": true,
+        "apply_topo": true,
+        "drone_manifest_timezone": "UTC",
+        "extraction_mode": "full",
+        "parquet_chunk_size": 2048
+      },
+      "source_radiometry": {
+        "convention": "physical = scale * stored + offset",
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "normalization_evidence_sha256": "17b22461dd31d60751f38224a82d14c2a8c7b39f50787f1843acd76093925427",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+          "scale_direction": "multiplier",
+          "source_interpretation_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY"
+        },
+        "offset": [
+          0.003082275390625,
+          0.003509521484375,
+          0.003265380859375,
+          0.003936767578125,
+          0.002532958984375,
+          0.001983642578125,
+          0.005828857421875,
+          0.009979248046875,
+          0.01873779296875,
+          0.025543212890625
+        ],
+        "provenance": "Reuse the established calibrated Metashape orthomosaic convention rho=DN/32768 from the prior drone source-encoding decisions. Invert this flight original-band min/max normalization using the measured, source-SHA-bound original extrema, not a universal /10000 decoder. Numerical evidence: provenance/drone-identity-integration/2026-11-30/source-lineage/SPR1-06-28-23-ExportPackage/numeric_encoding.json. Explicit integration-test source interpretation; independent field accuracy remains UNVERIFIED; historical border residuals are retained.",
+        "scale": [
+          0.000199688720703125,
+          0.00019964599609375,
+          0.00019967041015625,
+          0.000199603271484375,
+          0.00019974365234375,
+          0.000199798583984375,
+          0.0001994140625,
+          0.0001989990234375,
+          0.0001981231689453125,
+          0.000197442626953125
+        ],
+        "status": "VALID"
+      },
+      "source_sha256": "05d2111f3a34ef33f22c8955f0f889ed3841a009cd404a0ce73ff7883e6c15b2",
+      "wavelengths_nm": [
+        444,
+        475,
+        531,
+        560,
+        650,
+        668,
+        705,
+        717,
+        740,
+        862
+      ]
+    }
+  },
+  "implementation": {
+    "scripts/drone_cloud_workflow.py": "9aad631f47399ec856433d528357aa59cde6d64e46189b2554582a00754f1b5d",
+    "scripts/drone_vm_campaign.py": "2cd2d7fd847790b3097ba280040a9584c143340cf80368060937e795c3c93ac3",
+    "src/spectralbridge/corrections.py": "44b2d7e53c4bc77c4d93c3e1f95b252d321d4d9868d55cdaad465e2ada7346b8",
+    "src/spectralbridge/drone_campaign_inputs.py": "f905e19b1e3ba923506e386af99bd70159080ae50e757f095c1d027d3084d1e3",
+    "src/spectralbridge/drone_qa.py": "2d059c3a51fc6e68b77c225da82ee3923fd8108f4395b0ed60bfd4b67bc7d43c",
+    "src/spectralbridge/drone_radiometry.py": "e78287e29cb8d30243c608f590bc7486bc75ebca0021787266ba23b6f8f30973",
+    "src/spectralbridge/drone_translation.py": "ff7469bb9698a3ab223055afc5cdb987e424c7f84162f391d66309b498114065",
+    "src/spectralbridge/drone_view_geometry.py": "bb16d584958be6c0493575090e1a81a8d57dbcc8b7b1bd7a148d4b4ab3e301ef",
+    "src/spectralbridge/envi_writer.py": "5083924cf414b42968a747c1f0c67d7a940d76bb402bd328826d57991cc636b0",
+    "src/spectralbridge/io/neon.py": "0a41e7dfad20599177149e33a5d721f675ebd1a9fa711560b8d9ba6f99549931",
+    "src/spectralbridge/neon_cube.py": "0b39c1bc33f23d28f59a0091b0c9c692d6edc7f92db215c2e79f4d69bfd79fc4",
+    "src/spectralbridge/pipelines/drone.py": "164959f517021877cfde9aa31fb5a07f43f26e05378b907492bd12cd7578c392",
+    "src/spectralbridge/qa_plots.py": "ccbad2de30ef4bf5e39077ef4e133b37da5001bc4e2832dd07b16d0aa6cbbe9f",
+    "src/spectralbridge/radiometry.py": "eeb72705241f9f0756fe5378a73cdedc951ad60b1141b33c15627768e9212c5c",
+    "src/spectralbridge/topographic.py": "618ea9b51119dfe348768cb88e776cb47deba966750032b632991c320b6daa94"
+  },
+  "manifest_sha256": "90d5b9088b713441afc84f68dec0d91d83450e9d767565ee3c2df8c9dba59534",
+  "naming_style": "micasense",
+  "output_scale_factor": 1000.0,
+  "polygon_sha256": null,
+  "registry_sha256": "48bdc4d874cb6dd9df84abb1d69ac8a356d710daadebcb485ed9a93f1fdfd0b0",
+  "run_id": "identity-test-SPR1-06-28-23-ExportPackage",
+  "schema_version": 1,
+  "scope": "integration_test",
+  "targets": [
+    "Landsat_8_OLI",
+    "Landsat_9_OLI-2"
+  ]
+}

@@ -36,9 +36,9 @@ _SPECIES_CANDIDATES = (
 )
 _FIELD_CANDIDATES = {
     "polygon": ("polygon_id", "polygonid"),
-    "flightline": ("flightline_id", "flightline", "bulk_flightline_id"),
+    "flightline": ("flightline_id", "flightline", "bulk_flightline_id", "flight_id"),
     "site": ("site", "site_code", "bulk_site"),
-    "acquisition_date": ("acquisition_date", "date", "bulk_acquisition_date"),
+    "acquisition_date": ("acquisition_date", "date", "bulk_acquisition_date", "acquisition_datetime"),
     "pixel": ("pixel_id", "pixelid"),
 }
 _NODATA_METADATA_KEYS = {

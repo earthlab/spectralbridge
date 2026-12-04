@@ -1,0 +1,102 @@
+{
+  "consistency_policy": {
+    "adaptation": "frozen reference patches and seven direct bands, not a full SLIC/FCM/LGGS replication",
+    "angles": "degrees; undefined for zero vectors; relative brightness (norm(pixel)-norm(reference))/norm(reference)",
+    "avgpi": "mean cosine to inclusive patch mean, not Pearson correlation; singleton groups unassessable",
+    "bands": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7"
+    ],
+    "inclusive_gaussian": "center included; RMSD is sqrt(mean squared band residual); root-sum also supplied for printed equation 3",
+    "interpretation": "spectral/spatial consistency; no biological purity certification or automatic rejection",
+    "leave_center_out": "center excluded and weights renormalized; no neighbors -> missing, never zero",
+    "local_qa": "all seven finite, no fill/lower six Fmask flags/high aerosol; common-band mask; renormalize valid weights",
+    "patch_group": "reference_id x hls_item_id x aerial_year; other retained candidates only for leave-one-out",
+    "radius_pixels": 2,
+    "reference": "Zhang and Liu (2024), sections 3.1.1-3.1.2; DOI 10.1016/j.isprsjprs.2024.02.018",
+    "sigma_pixels": 1.0,
+    "units": "direct fractional HLS NBAR; no scaling beyond source decode, whitening or indices"
+  },
+  "consistency_summary": [
+    {
+      "assessed": 1241,
+      "direction": "lower",
+      "field": "local_gaussian_rmsd",
+      "label": "Gaussian RMSD",
+      "median": 0.004165899972467684,
+      "missing": 0,
+      "q25": 0.0024199797665308974,
+      "q75": 0.0067231814132371615,
+      "units": "reflectance"
+    },
+    {
+      "assessed": 1241,
+      "direction": "lower",
+      "field": "local_gaussian_loo_rmsd",
+      "label": "Gaussian LOO RMSD",
+      "median": 0.004971851057676587,
+      "missing": 0,
+      "q25": 0.002888158391056038,
+      "q75": 0.008023874034727313,
+      "units": "reflectance"
+    },
+    {
+      "assessed": 1241,
+      "direction": "lower",
+      "field": "local_loo_sam_deg",
+      "label": "Local LOO spectral angle",
+      "median": 0.9986148579216313,
+      "missing": 0,
+      "q25": 0.5462446949758828,
+      "q75": 1.815087786717923,
+      "units": "degrees"
+    },
+    {
+      "assessed": 1241,
+      "direction": "signed",
+      "field": "local_relative_brightness_diff",
+      "label": "Relative brightness difference",
+      "median": 0.002348438998687223,
+      "missing": 0,
+      "q25": -0.019853279543607508,
+      "q75": 0.025205480314147388,
+      "units": "ratio"
+    },
+    {
+      "assessed": 1236,
+      "direction": "lower",
+      "field": "patch_loo_sam_deg",
+      "label": "Patch LOO spectral angle",
+      "median": 1.4290311439040333,
+      "missing": 5,
+      "q25": 0.8234106750112338,
+      "q75": 2.894954949341165,
+      "units": "degrees"
+    },
+    {
+      "assessed": 1236,
+      "direction": "higher",
+      "field": "patch_avg_cosine",
+      "label": "Patch AvgPI cosine",
+      "median": 0.999411488817883,
+      "missing": 5,
+      "q25": 0.9979464071714218,
+      "q75": 0.9998106332121715,
+      "units": "unitless"
+    }
+  ],
+  "local_support_counts": {
+    "assessed_full_neighborhood": 1233,
+    "assessed_partial_neighborhood": 8
+  },
+  "patch_status_counts": {
+    "assessed": 1236,
+    "insufficient_patch_peers": 5
+  },
+  "stats_fields": 187
+}

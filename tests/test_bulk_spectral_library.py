@@ -757,3 +757,15 @@ def test_bulk_pipeline_requires_library_for_requested_reports(tmp_path: Path) ->
             input_mode="merged_parquet",
             make_summary_plots=True,
         )
+
+
+def test_drone_library_preserves_explicit_flight_and_acquisition_fields(tmp_path):
+    source = _spectral_library(tmp_path / 'drone.parquet', species_count=1)
+    table = pq.read_table(source)
+    names = ['flight_id' if name == 'flightline_id' else
+             'acquisition_datetime' if name == 'acquisition_date' else name
+             for name in table.column_names]
+    pq.write_table(table.rename_columns(names), source)
+    schema = inspect_spectral_library(source)
+    assert schema.flightline_field == 'flight_id'
+    assert schema.acquisition_date_field == 'acquisition_datetime'

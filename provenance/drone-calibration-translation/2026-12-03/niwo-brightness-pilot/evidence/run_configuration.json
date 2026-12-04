@@ -1,0 +1,155 @@
+{
+  "contracts": {
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage": {
+      "auxiliary_sources": {
+        "surface": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_dem.tif"
+      },
+      "brightness_json": null,
+      "brightness_mode": "post_translation",
+      "brightness_record": null,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-MRS2-08-14-23-ExportPackage",
+      "camera_filename": "AOP-MRS2-8-14-2023-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+      },
+      "pipeline": {
+        "apply_brdf": true,
+        "apply_topo": true,
+        "drone_manifest_timezone": "UTC",
+        "extraction_mode": "full",
+        "parquet_chunk_size": 2048
+      },
+      "processing_mask": {
+        "allowed_values": [
+          0,
+          1,
+          255
+        ],
+        "keep_value": 0,
+        "path": "/private/tmp/spectralbridge-mrs2-pair-20261130/masks/relative-visible-10pct.tif",
+        "provenance": "Existing fixed relative-visible brightness exclusion at 0.1 of pre-correction positive-mean p95; candidate dark pixels, not verified shade. Policy SHA256 bdedcb6e68731d3b44c5ede1a3fbcaa4922518a5c8d37074ed8d8bba58c740b1; source SHA256 c0f92a4e59f78286b8a89ac73ef4e45a04a98f104edf0ad87ff1d9443edfb3ed"
+      },
+      "source_radiometry": {
+        "offset": 0,
+        "provenance": "Derived fixed10K storage of original calibrated DN, with original alpha handled before interpolation. No brightness correction.",
+        "scale": 0.0001999969482421875,
+        "status": "VALID"
+      },
+      "source_sha256": "0940df93757726158ff557152b2c2df9f67b6b537f0b7f1b43893751ea361de1",
+      "translation_brightness_mask_sha256": "edab64479b7aae3b6233ed5ccdb211f1e1f336f37631119425707087340accfe",
+      "translation_brightness_provenance": "User-directed 2026-12-03 pilot of supplied draft NIWO 2023-08-14 masked OLI percent gains. Explicitly selected AOP-MRS2-08-14-23 source with the preserved 10% relative-visible mask from the November 30 matched baseline. Applicability elsewhere is unestablished; mask is a dark-pixel proxy, not validated shade.",
+      "translation_brightness_record": {
+        "configuration": {
+          "apply_rule": "value *= (1 + coeff_percent / 100)",
+          "apply_to": "micasense_drone_oli_product",
+          "bands": {
+            "1": 4.04203,
+            "2": 0.627942,
+            "3": 7.314622,
+            "4": 11.266579,
+            "5": 0.290718
+          },
+          "coefficient_stat": "median",
+          "description": "Draft brightness coefficients to BRIGHTEN shade-masked MicaSense\u2192OLI drone products toward HLS_L30_NIWO_08202023. Same apply rule as landsat_to_micasense.json: value *= (1 + coeff/100). SIGN: positive = brighten the drone. Coeffs = (-1) * median 100*(drone-HLS)/HLS over 23 ROIs (drone was darker than HLS).",
+          "n_roi_band_pairs": 115,
+          "n_rois": 23,
+          "sign_convention": {
+            "negative": "darken the product the coeffs are applied to",
+            "positive": "brighten the product the coeffs are applied to",
+            "this_file": "all bands positive \u2014 brighten drone toward HLS"
+          },
+          "system_pair": "micasense_to_hls_niwo_20230814_masked",
+          "unit": "percent"
+        },
+        "sha256": "e8c71e88256de821f998121e5b9b234b61914568fff0b57e5d9711c2bdd8a28f",
+        "stage": "post_affine_translation",
+        "status": "DRAFT",
+        "system_pair": "micasense_to_hls_niwo_20230814_masked"
+      },
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "vendor_original": {
+        "fwhm_nm": [
+          28,
+          32,
+          14,
+          27,
+          16,
+          14,
+          10,
+          12,
+          18,
+          57
+        ],
+        "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-MRS2-08-14-23-ExportPackage/AOP-MRS2-8-14-23-M300_ORTHO_georef.tif",
+        "source_radiometry": {
+          "encoding": {
+            "independent_physical_accuracy": "UNVERIFIED",
+            "kind": "scaled_physical_reflectance",
+            "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+          },
+          "offset": 0,
+          "provenance": "Established calibrated Metashape orthomosaic DN/32768 convention; immutable original MRS2 vendor mosaic with declared alpha. No independent field accuracy claim.",
+          "scale": 3.0517578125e-05,
+          "status": "VALID"
+        },
+        "spectral_bands": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "storage_multiplier": 0.15259021896696423
+      },
+      "wavelengths_nm": [
+        444,
+        475,
+        531,
+        560,
+        650,
+        668,
+        705,
+        717,
+        740,
+        862
+      ]
+    }
+  },
+  "implementation": {
+    "scripts/drone_cloud_workflow.py": "4e060553adcc3dcaeaeb8dbd14077e9bfdb6eb904445a945ecca2a7852bbfeef",
+    "scripts/drone_vm_campaign.py": "e9745d1dc053ce6c44e327105ab743a43baaf212ae757c5e2b4b5887abaccb5a",
+    "src/spectralbridge/corrections.py": "44b2d7e53c4bc77c4d93c3e1f95b252d321d4d9868d55cdaad465e2ada7346b8",
+    "src/spectralbridge/drone_campaign_inputs.py": "f905e19b1e3ba923506e386af99bd70159080ae50e757f095c1d027d3084d1e3",
+    "src/spectralbridge/drone_qa.py": "ab4d03bf7a10528f1d82c1c72ec588e8ce639bbd4caa0f5873b5f0f4220396fd",
+    "src/spectralbridge/drone_radiometry.py": "e78287e29cb8d30243c608f590bc7486bc75ebca0021787266ba23b6f8f30973",
+    "src/spectralbridge/drone_translation.py": "2ae7ed9350266195271ba8d77efa43be044ef215f3dc8975b0825b7f86bba6dc",
+    "src/spectralbridge/drone_view_geometry.py": "bb16d584958be6c0493575090e1a81a8d57dbcc8b7b1bd7a148d4b4ab3e301ef",
+    "src/spectralbridge/envi_writer.py": "5083924cf414b42968a747c1f0c67d7a940d76bb402bd328826d57991cc636b0",
+    "src/spectralbridge/io/neon.py": "0a41e7dfad20599177149e33a5d721f675ebd1a9fa711560b8d9ba6f99549931",
+    "src/spectralbridge/neon_cube.py": "0b39c1bc33f23d28f59a0091b0c9c692d6edc7f92db215c2e79f4d69bfd79fc4",
+    "src/spectralbridge/pipelines/drone.py": "5923baa1bf1950498c8d5baf1a9df9d53322a2cbcbc39a0c36f953d72ca152ac",
+    "src/spectralbridge/qa_plots.py": "ccbad2de30ef4bf5e39077ef4e133b37da5001bc4e2832dd07b16d0aa6cbbe9f",
+    "src/spectralbridge/radiometry.py": "eeb72705241f9f0756fe5378a73cdedc951ad60b1141b33c15627768e9212c5c",
+    "src/spectralbridge/topographic.py": "618ea9b51119dfe348768cb88e776cb47deba966750032b632991c320b6daa94"
+  },
+  "manifest_sha256": "90d5b9088b713441afc84f68dec0d91d83450e9d767565ee3c2df8c9dba59534",
+  "naming_style": "micasense",
+  "output_scale_factor": 10000.0,
+  "polygon_sha256": null,
+  "registry_sha256": "48bdc4d874cb6dd9df84abb1d69ac8a356d710daadebcb485ed9a93f1fdfd0b0",
+  "run_id": "niwo_masked_post_oli_brightness_20261203",
+  "schema_version": 1,
+  "scope": "pilot",
+  "targets": [
+    "Landsat_8_OLI"
+  ]
+}

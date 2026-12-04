@@ -1,0 +1,88 @@
+{
+  "status": "pass",
+  "execution": "local staged CyVerse mirror through VM runner; no network/VM execution or upload",
+  "signature": "ea6db6b95c808886a2f3e03ea35066dedba2324c41413a94dca4a6d7ef4dc5cb",
+  "flight_id": "AOP_MRS2_20230814",
+  "corrected_image_sha256": "2c8064970631288a3cce92c6857b18ce94aa0e5660c6bf46c69da65bd9268f6d",
+  "original_source_sha256": "0940df93757726158ff557152b2c2df9f67b6b537f0b7f1b43893751ea361de1",
+  "native_image_identical_to_masked_baseline": true,
+  "bands": [
+    {
+      "band": 1,
+      "percent": 4.04203,
+      "valid_pixels": 3093847,
+      "max_fractional_equation_error": 3.83234039502689e-08,
+      "max_fractional_baseline_gain_error": 1.9412197294066402e-08,
+      "native_mean_fraction": 0.02290972234869496,
+      "adjusted_mean_fraction": 0.022974861400232683
+    },
+    {
+      "band": 2,
+      "percent": 0.627942,
+      "valid_pixels": 3093847,
+      "max_fractional_equation_error": 4.2426144181151315e-08,
+      "max_fractional_baseline_gain_error": 3.162316405957988e-08,
+      "native_mean_fraction": 0.027528580010715904,
+      "adjusted_mean_fraction": 0.02870678688568052
+    },
+    {
+      "band": 3,
+      "percent": 7.314622,
+      "valid_pixels": 3093847,
+      "max_fractional_equation_error": 6.22315924347916e-08,
+      "max_fractional_baseline_gain_error": 3.7158069288167894e-08,
+      "native_mean_fraction": 0.04826431194547128,
+      "adjusted_mean_fraction": 0.04780755084858578
+    },
+    {
+      "band": 4,
+      "percent": 11.266579,
+      "valid_pixels": 3093847,
+      "max_fractional_equation_error": 5.691141874430983e-08,
+      "max_fractional_baseline_gain_error": 4.3787858450272665e-08,
+      "native_mean_fraction": 0.04045903665811947,
+      "adjusted_mean_fraction": 0.048332893534998964
+    },
+    {
+      "band": 5,
+      "percent": 0.290718,
+      "valid_pixels": 3093847,
+      "max_fractional_equation_error": 1.1174911773714769e-07,
+      "max_fractional_baseline_gain_error": 8.324613565147132e-08,
+      "native_mean_fraction": 0.20295197600479584,
+      "adjusted_mean_fraction": 0.2043267858369952
+    }
+  ],
+  "parquet_rows": 3093847,
+  "max_parquet_fractional_error": 4.4631958018293005e-08,
+  "brdf_status": "VALID",
+  "scientific_qa_status": "caution",
+  "correction_flags": {
+    "brdf_applied": true,
+    "brdf_fallback_due_to_nodata": false,
+    "brdf_ready": true,
+    "brdf_requested": true,
+    "brightness_applied": true,
+    "brightness_requested": true,
+    "camera_geometry_applied": true,
+    "cloud_applied": false,
+    "correction_failed": false,
+    "ndvi_brdf_bins_enabled": false,
+    "processing_mask_applied": true,
+    "reused_existing_corrected": true,
+    "topo_applied": true,
+    "topo_fallback_due_to_nodata": false,
+    "topo_ready": true,
+    "topo_requested": true,
+    "translation_applied": true,
+    "translation_requested": true
+  },
+  "warnings": [
+    "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+  ],
+  "limitations": [
+    "Draft scene-specific gains; no independent HLS accuracy validation.",
+    "Nearest-camera contributors and vertical-datum assumptions retained.",
+    "10% relative-visible exclusion is a dark-pixel proxy, not verified shade."
+  ]
+}

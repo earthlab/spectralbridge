@@ -533,7 +533,8 @@ _BUILTIN_PRODUCTS = (
         product_role="target_sensor",
         sensor_name="Landsat_8_OLI",
         matching_group="oli_reflective",
-        filename_patterns=(r"__landsat_like_landsat_oli_translated_envi\.img$",),
+        filename_patterns=(r"__landsat_like_landsat_oli_translated_envi\.img$",
+                           r"_micasense_translated_to_oli_envi\.img$"),
         processing_stage="affine_cross_sensor_translation",
         product_semantics="landsat_like_translated",
         expected_band_count=5,
@@ -611,6 +612,7 @@ _DRONE_TRANSLATED_TABLES = tuple(
             sensor_name=sensor,
             filename_patterns=(
                 rf"__landsat_like_{slug}_translated_envi\.parquet$",
+                *((r"_micasense_translated_to_oli_envi\.parquet$",) if sensor == "Landsat_8_OLI" else ()),
             ),
             processing_stage="affine_cross_sensor_translation",
             product_semantics="landsat_like_translated",
@@ -634,6 +636,7 @@ _DRONE_TRANSLATED_TABLES = tuple(
             sensor_name=sensor,
             filename_patterns=(
                 rf"__landsat_like_{slug}_translated_envi__polygons\.parquet$",
+                *((r"_micasense_translated_to_oli_envi__polygons\.parquet$",) if sensor == "Landsat_8_OLI" else ()),
             ),
             processing_stage="affine_cross_sensor_translation",
             product_semantics="landsat_like_translated",
@@ -668,7 +671,7 @@ _BUILTIN_TABULAR_PRODUCTS = (
     TabularProductDescriptor(
         key="drone_corrected_native_polygon",
         product_role="native_corrected_tabular",
-        filename_patterns=(r"(?<!translated_envi)__polygons\.parquet$",),
+        filename_patterns=(r"(?<!translated_envi)(?<!_micasense_translated_to_oli_envi)__polygons\.parquet$",),
         sensor_name="MicaSense_native_corrected",
         processing_stage="polygon_extraction",
         product_semantics="native_corrected_observation",

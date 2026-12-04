@@ -1,0 +1,46 @@
+{
+  "agentic_selection_during_rerun": false,
+  "archive_input_inventory_sha256": "2301befae4aaabd270641365210e0e6743f78dab89ce09e01395ce693d586012",
+  "area_preserving_geometry_normalizations": [
+    {
+      "area_change_m2": 0.0,
+      "method": "zero-width topology normalization; area-preserving",
+      "reference_id": "power-gunnison_aspen-deciduous-001"
+    },
+    {
+      "area_change_m2": 1.3096723705530167e-10,
+      "method": "zero-width topology normalization; area-preserving",
+      "reference_id": "power-gunnison_aspen-deciduous-009"
+    },
+    {
+      "area_change_m2": 4.547473508864641e-13,
+      "method": "zero-width topology normalization; area-preserving",
+      "reference_id": "r2-gunnison_aspen-deciduous-009"
+    },
+    {
+      "area_change_m2": 1.4551915228366852e-11,
+      "method": "zero-width topology normalization; area-preserving",
+      "reference_id": "r2-yellowstone-non-vegetated-005"
+    }
+  ],
+  "code_sha256": {
+    "scripts/build_hls_cohort_report.py": "8b81ee44db002fe9d8d822a09161e1fa8c50d04b98a2eaeb0cff571b2f91ce8e",
+    "scripts/hls_cohort_inspection.py": "af310011da73a8a9be3d531fb1feb58aafaa3e977fbd2eff83b54ddf0751a1e3",
+    "scripts/package_hls_inspection.py": "5481169c46076f4b4b2b0b5c959f77a12353006d8aec6d8979542bb7c022eb82",
+    "scripts/rerun_hls_cohort.py": "8ef15ebbe414cf2f8c76ec7e19f3147279cb4caf5d610495b0eeb7615438f57c",
+    "scripts/verify_hls_cohort_inspection.py": "3cee18c7cefb62b3fbe8850a5c30d752b2bdc94a51ed8f623fde6d6918e96c07"
+  },
+  "cohort_cells": 1241,
+  "context_patches": 61,
+  "date": "2026-12-03",
+  "granules": 9,
+  "human_approvals_created": false,
+  "input_manifest_sha256": "22a39e6389b5423e08ddc9fb384a9c2763b98ebda3b209245ada107d798a5743",
+  "original_source_files_preserved": true,
+  "outputs": {
+    "output/landsat_cohort_review_20261203/pixel_ledger.csv": "4b1796752e441e771347718c00687e85190c968e841db28f3cf68f9035df985b",
+    "output/landsat_cohort_review_20261203/pixel_ledger.html": "55c2b12ffdc7d08ddd0b941972bd6ebc38ad2b29309a37d8bd333fcf4b27d96f",
+    "output/landsat_full_cohort_pixel_table_20261203.zip": "9d07687be164b8150bf35dbf8f3f7012b36ab4a21a5c8d499c936e0a58158dbf",
+    "output/pdf/landsat_full_cohort_ppi_inspection_20261203.pdf": "efd699ecdadc7e1edf0708ece8cd2c2b7479e437dac9f19504b16eed71b882c8"
+  }
+}

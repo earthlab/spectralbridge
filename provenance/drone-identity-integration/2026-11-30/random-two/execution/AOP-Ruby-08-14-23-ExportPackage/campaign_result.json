@@ -1,0 +1,18 @@
+{
+  "flight_products": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products",
+  "flights": {
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage": {
+      "error": "RuntimeError: Flight has failed or scientifically blocked stages",
+      "status": "blocked_or_failed"
+    }
+  },
+  "output_scale_factor": 1000.0,
+  "run_root": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a",
+  "scope": "integration_test",
+  "signature": "032f9f5dd73f3f6add2965b03c4eae403e99c693432c5521c3b8bfcf877fcce8",
+  "status": "incomplete",
+  "targets": [
+    "Landsat_8_OLI",
+    "Landsat_9_OLI-2"
+  ]
+}

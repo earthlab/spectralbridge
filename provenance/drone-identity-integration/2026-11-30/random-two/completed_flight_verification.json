@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "scope": "integration_test",
+  "brightness_expected": true,
+  "flights": {
+    "sistersRanger_6-06-25-24-ExportPackage": {
+      "translations": {
+        "Landsat_8_OLI": {
+          "finite_band_values_checked": 5971655,
+          "maximum_absolute_storage_residual": 0.0007306930328923045
+        },
+        "Landsat_9_OLI-2": {
+          "finite_band_values_checked": 5971655,
+          "maximum_absolute_storage_residual": 0.0002614363847897039
+        }
+      },
+      "parquet": {
+        "sistersRanger_6_20240625__full.parquet": {
+          "rows": 1194331,
+          "bytes": 109330343,
+          "sha256": "e6e28f70b70832be19f160c987724ce3326e3ee33bdc0f6b7e43f142d05c1450"
+        },
+        "sistersRanger_6_20240625_micasense_translated_to_oli2_envi.parquet": {
+          "rows": 1194331,
+          "bytes": 30931014,
+          "sha256": "77dd1a24e589abf7c7e465e3011a46f5b3fdef9188a327a71062f543d8515af9"
+        },
+        "sistersRanger_6_20240625_micasense_translated_to_oli_envi.parquet": {
+          "rows": 1194331,
+          "bytes": 30930672,
+          "sha256": "6e2021f790c101585a7d10e1c0dd829048224a64d0e354ee2b26f73f1f8fedcb"
+        }
+      },
+      "core_images": {
+        "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-sistersRanger_6-06-25-24-ExportPackage/1609f93930d81070/flight_products/2024_sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6_20240625/sistersRanger_6_20240625__corrected.img": {
+          "sha256": "5704dd43bd21f9dd6f8845532097f9977963c82ebbefdd24631ea78fd70db311",
+          "modified_time_ns": 1796060663337370233
+        },
+        "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-sistersRanger_6-06-25-24-ExportPackage/1609f93930d81070/flight_products/2024_sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6_20240625/sistersRanger_6_20240625_micasense_translated_to_oli_envi.img": {
+          "sha256": "a7c4017e2f901757cc54a1e146e35aeaf1b81db93f3fdf1565b659aeeb1288fd",
+          "modified_time_ns": 1796060663437665335
+        },
+        "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-sistersRanger_6-06-25-24-ExportPackage/1609f93930d81070/flight_products/2024_sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6_20240625/sistersRanger_6_20240625_micasense_translated_to_oli2_envi.img": {
+          "sha256": "86560902ec92d9d4f59579e3b97d9b32bcb19f09019f7a9b1d4d0d791b2b6642",
+          "modified_time_ns": 1796060663520106462
+        }
+      },
+      "scientific_qa_status": "caution",
+      "qa_warnings": [
+        "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+      ],
+      "source_unchanged": true
+    }
+  }
+}

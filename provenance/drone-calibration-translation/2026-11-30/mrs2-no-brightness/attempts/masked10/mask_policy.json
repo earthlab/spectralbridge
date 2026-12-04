@@ -1,0 +1,53 @@
+{
+  "source_sha256": "6036501fe7deb382f00b52a91268b707e1657c0d7aa0655dea8761b4127f431a",
+  "policy_sha256": "bdedcb6e68731d3b44c5ede1a3fbcaa4922518a5c8d37074ed8d8bba58c740b1",
+  "policy": {
+    "status": "CANDIDATE_FOR_VISUAL_REVIEW_NOT_VALIDATED_SHADE",
+    "source_stage": "pre-correction camera-position experiment input",
+    "visible_wavelengths_nm": [
+      475,
+      560,
+      668
+    ],
+    "brightness": "arithmetic mean of three native visible bands / scene positive-visible-mean p95",
+    "normalization": "deterministic systematic spatial sample; same scalar for three visible bands",
+    "threshold_fractions": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "invalid": "any native band nonfinite or source NoData; excluded from normalization and denominator",
+    "encoding": {
+      "0": "retain_candidate",
+      "1": "exclude_candidate",
+      "255": "source_nodata"
+    },
+    "classification": "brightness proxy only; dark vegetation/soil may be excluded and shade may be missed",
+    "corrections_refitted": false,
+    "translation_performed": false
+  },
+  "threshold_fraction": 0.1,
+  "normalizer_p95": 0.14627664325137898,
+  "systematic_stride": 5,
+  "counts": {
+    "0": 2934761,
+    "1": 1197819,
+    "255": 143020
+  },
+  "radiometry": {
+    "scale": 0.0001999969482421875,
+    "offset": 0.0,
+    "status": "VALID",
+    "provenance": "Explicit no-brightness calibration-baseline source decoding: reuse established calibrated Metashape DN/32768 convention after this exact source original-band min/max inverse. Source lineage SHA256 fae25e1d7d6906231ff60f06ced0f0345a35ed7bc627e06647b16ae50d568240. Independent field accuracy is unverified; historical residuals retained.",
+    "convention": "physical = scale * stored + offset",
+    "encoding": {
+      "kind": "scaled_physical_reflectance",
+      "scale_direction": "multiplier",
+      "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+      "independent_physical_accuracy": "UNVERIFIED",
+      "source_interpretation_purpose": "CALIBRATION_BASELINE_NO_BRIGHTNESS",
+      "normalization_evidence_sha256": "fae25e1d7d6906231ff60f06ced0f0345a35ed7bc627e06647b16ae50d568240"
+    }
+  },
+  "selection": "Previously specified fixed policy; no threshold tuning"
+}

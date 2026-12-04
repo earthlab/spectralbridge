@@ -1,0 +1,232 @@
+{
+  "status": "complete",
+  "scope": "integration_test",
+  "execution_environment": "Local host using SHA256-bound actual CyVerse source bytes and the same public VM producer; not a Linux VM execution",
+  "flights": {
+    "SPR1-06-28-23-ExportPackage": {
+      "status": "complete",
+      "scientific_qa_status": "caution",
+      "qa_warnings": [
+        "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+      ],
+      "full_extraction_rows": 1978781,
+      "translation_targets": [
+        "Landsat_8_OLI",
+        "Landsat_9_OLI-2"
+      ],
+      "finite_translated_band_values_checked": 19787810,
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": false,
+        "reused_existing_corrected": true,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      }
+    },
+    "kremmling_2-06-05-24-ExportPackage": {
+      "status": "complete",
+      "scientific_qa_status": "caution",
+      "qa_warnings": [
+        "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+      ],
+      "full_extraction_rows": 1196476,
+      "translation_targets": [
+        "Landsat_8_OLI",
+        "Landsat_9_OLI-2"
+      ],
+      "finite_translated_band_values_checked": 11964760,
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": false,
+        "reused_existing_corrected": true,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      }
+    },
+    "mtst_13-07-16-24-ExportPackage": {
+      "status": "complete",
+      "scientific_qa_status": "caution",
+      "qa_warnings": [
+        "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+      ],
+      "full_extraction_rows": 1196516,
+      "translation_targets": [
+        "Landsat_8_OLI",
+        "Landsat_9_OLI-2"
+      ],
+      "finite_translated_band_values_checked": 11965160,
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": false,
+        "reused_existing_corrected": true,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      }
+    },
+    "sistersRanger_14-06-25-24-ExportPackage": {
+      "status": "complete",
+      "scientific_qa_status": "caution",
+      "qa_warnings": [
+        "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+      ],
+      "full_extraction_rows": 1194253,
+      "translation_targets": [
+        "Landsat_8_OLI",
+        "Landsat_9_OLI-2"
+      ],
+      "finite_translated_band_values_checked": 11942530,
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": false,
+        "reused_existing_corrected": true,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      }
+    }
+  },
+  "nonfatal_renderer_warnings": {
+    "SPR1": 4030,
+    "kremmling_2": 25,
+    "mtst_13": 7,
+    "sistersRanger_14": 66
+  },
+  "renderer_warning_meaning": "Existing QA renderer excluded deltas with absolute magnitude >1000 from its plot; full processed rasters retained, no source repair or scientific approval implied.",
+  "restart": {
+    "SPR1-06-28-23-ExportPackage": {
+      "status": "pass",
+      "corrected_reused": true,
+      "unchanged_core_images": [
+        {
+          "file": "SPR1_20230628__corrected.img",
+          "sha256": "44da8a805c04338f280cf1cb67a8124d85fa7504ce9abefb345dd8597d495409",
+          "modified_time_ns": 1796059685958485783
+        },
+        {
+          "file": "SPR1_20230628_micasense_translated_to_oli_envi.img",
+          "sha256": "54eb71308c7ea15b250c520258b5d16a459c1e632e611c7aa92eee38464fc017",
+          "modified_time_ns": 1796059686094675458
+        },
+        {
+          "file": "SPR1_20230628_micasense_translated_to_oli2_envi.img",
+          "sha256": "c3f8aab03f14227e7d68f70925b8cfe9292ec922c7dc7669e2696a07994668fe",
+          "modified_time_ns": 1796059686247258506
+        }
+      ]
+    },
+    "kremmling_2-06-05-24-ExportPackage": {
+      "status": "pass",
+      "corrected_reused": true,
+      "unchanged_core_images": [
+        {
+          "file": "kremmling_2_20240605__corrected.img",
+          "sha256": "2825f9c1c895a16457db772c75d4a9373036bbec7517125833ac2363efee9605",
+          "modified_time_ns": 1796059726943830230
+        },
+        {
+          "file": "kremmling_2_20240605_micasense_translated_to_oli_envi.img",
+          "sha256": "fd8bcac8d5a6c1426988679b426e6c8c54d7eeb3e103e82d25043e5cf7b07489",
+          "modified_time_ns": 1796059727043460204
+        },
+        {
+          "file": "kremmling_2_20240605_micasense_translated_to_oli2_envi.img",
+          "sha256": "b422504faf37136439b895f48ce7952d2a2fbdc2f5c01f66c4c4ce8b334b822d",
+          "modified_time_ns": 1796059727136646638
+        }
+      ]
+    },
+    "mtst_13-07-16-24-ExportPackage": {
+      "status": "pass",
+      "corrected_reused": true,
+      "unchanged_core_images": [
+        {
+          "file": "mtst_13_20240716__corrected.img",
+          "sha256": "7f1c312e4a68c91d2f5b6842c50e76ef62d7f40ae535bec28fa7fddc9a8e9b30",
+          "modified_time_ns": 1796059761288729810
+        },
+        {
+          "file": "mtst_13_20240716_micasense_translated_to_oli_envi.img",
+          "sha256": "e8de517365624181f73801c131c8ae404d21fd7897b47b1545c0e2004e6968d7",
+          "modified_time_ns": 1796059761387165110
+        },
+        {
+          "file": "mtst_13_20240716_micasense_translated_to_oli2_envi.img",
+          "sha256": "10526502fa765536775c610281bbba0d7522ca89d46eeed7d986d6907f17e528",
+          "modified_time_ns": 1796059761475272362
+        }
+      ]
+    },
+    "sistersRanger_14-06-25-24-ExportPackage": {
+      "status": "pass",
+      "corrected_reused": true,
+      "unchanged_core_images": [
+        {
+          "file": "sistersRanger_14_20240625__corrected.img",
+          "sha256": "01e62b3b90a1306b480482c3c792f6b7756371b4491cd3e8f98aa624ec73947a",
+          "modified_time_ns": 1796059795829596968
+        },
+        {
+          "file": "sistersRanger_14_20240625_micasense_translated_to_oli_envi.img",
+          "sha256": "84894b95d53c71f7f81202338ca0c68962eeef8afc331b58b4e0d9e83d62c7ae",
+          "modified_time_ns": 1796059795925010044
+        },
+        {
+          "file": "sistersRanger_14_20240625_micasense_translated_to_oli2_envi.img",
+          "sha256": "181349954613b138ec4bb6cd2dafa4b1f6f029acfa5f6290b6e8721390514440",
+          "modified_time_ns": 1796059796017081390
+        }
+      ]
+    }
+  }
+}

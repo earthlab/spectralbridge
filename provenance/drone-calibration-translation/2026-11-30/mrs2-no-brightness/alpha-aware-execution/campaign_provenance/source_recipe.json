@@ -1,0 +1,53 @@
+{
+  "recipe": "declared-original-alpha-before-interpolation-v1",
+  "original_sha256": "0940df93757726158ff557152b2c2df9f67b6b537f0b7f1b43893751ea361de1",
+  "grid_reference_sha256": "4c2bb6ac01be92a78a1aff9d2b260836542d7fefe7fef69fc5553d4a90156a54",
+  "original_path": "/private/tmp/spectralbridge-mrs2-baseline-20261130/clean-original-execution/staged_sources/2023_AOP-MRS2-08-14-23-ExportPackage/original_vendor_mosaic.tif",
+  "grid_reference_path": "/private/tmp/spectralbridge-mrs2-baseline-20261130/clean-original-execution/staged_sources/2023_AOP-MRS2-08-14-23-ExportPackage/aligned_orthomosaic.tif",
+  "sources": {
+    "original_vendor_mosaic.tif": "0940df93757726158ff557152b2c2df9f67b6b537f0b7f1b43893751ea361de1",
+    "aligned_orthomosaic.tif": "4c2bb6ac01be92a78a1aff9d2b260836542d7fefe7fef69fc5553d4a90156a54",
+    "aligned_slope.tif": "bc29f204b7ad3463bc29c080778660052bf0b5ed357f610e7e07e7f602e8c06f",
+    "aligned_aspect.tif": "24bf693615247d327ebd9306949be46c4c23ed4c68828563b5d584d111e94946"
+  },
+  "selected_bands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "original_declared_alpha_band": 11,
+  "storage_multiplier": 0.15259021896696423,
+  "source_radiometry": {
+    "scale": 3.0517578125e-05,
+    "offset": 0,
+    "status": "VALID",
+    "provenance": "Established calibrated Metashape orthomosaic DN/32768 convention; immutable original MRS2 vendor mosaic with declared alpha. No independent field accuracy claim.",
+    "encoding": {
+      "kind": "scaled_physical_reflectance",
+      "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+      "independent_physical_accuracy": "UNVERIFIED"
+    }
+  },
+  "derived_radiometry": {
+    "scale": 0.0001999969482421875,
+    "offset": 0.0,
+    "status": "VALID",
+    "provenance": "Established calibrated Metashape orthomosaic DN/32768 convention; immutable original MRS2 vendor mosaic with declared alpha. No independent field accuracy claim.; original declared alpha masked before bilinear reprojection; explicit storage multiplier 0.15259021896696423",
+    "convention": "physical = scale * stored + offset",
+    "encoding": {
+      "kind": "scaled_physical_reflectance",
+      "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+      "independent_physical_accuracy": "UNVERIFIED"
+    }
+  },
+  "output_sha256": "c0f92a4e59f78286b8a89ac73ef4e45a04a98f104edf0ad87ff1d9443edfb3ed",
+  "valid_pixels": 3990647,
+  "policy": "Original pixels unchanged; fresh source product. Alpha is source quality, not brightness/land-cover filtering."
+}

@@ -1,0 +1,1335 @@
+{
+  "imagery_downloaded": false,
+  "limitations": [
+    "No raster pixels, grids, units, source checksums or camera contents validated",
+    "DEM is a located candidate, not an approved physical-height surface",
+    "Filename dates are not acquisition timestamps or identity validation"
+  ],
+  "listing_failures": [],
+  "packages": [
+    {
+      "camera_bytes": 1106508,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-GOLDHILL-08-14-23-ExportPackage",
+      "camera_filename": "AOP-GOLDHILL-8-14-2023-camera-locations.csv",
+      "camera_filename_date": "2023-08-14",
+      "camera_listing": "summer-2023__AOP-GOLDHILL-08-14-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-GOLDHILL-08-14-23-ExportPackage/AOP-GOLDHILL-8-14-2023-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-08-14",
+      "package_name": "AOP-GOLDHILL-08-14-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 29746693,
+        "dem_candidate": 19837981,
+        "orthomosaic": 315281983,
+        "slope": 30092435,
+        "source_h5": 538348400
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__AOP-GOLDHILL-08-14-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 1112774,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-GORDON-08-14-23-ExportPackage",
+      "camera_filename": "AOP-GORDON-8-14-2023-camera-locations.csv",
+      "camera_filename_date": "2023-08-14",
+      "camera_listing": "summer-2023__AOP-GORDON-08-14-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-GORDON-08-14-23-ExportPackage/AOP-GORDON-8-14-2023-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-08-14",
+      "package_name": "AOP-GORDON-08-14-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 26170864,
+        "dem_candidate": 17249669,
+        "orthomosaic": 280067936,
+        "slope": 26772465,
+        "source_h5": 467832104
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__AOP-GORDON-08-14-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 884386,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-MRS1-08-14-23-ExportPackage",
+      "camera_filename": "AOP-MRS1-8-14-2023-camera-locations.csv",
+      "camera_filename_date": "2023-08-14",
+      "camera_listing": "summer-2023__AOP-MRS1-08-14-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-MRS1-08-14-23-ExportPackage/AOP-MRS1-8-14-2023-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-08-14",
+      "package_name": "AOP-MRS1-08-14-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 17613382,
+        "dem_candidate": 12661720,
+        "orthomosaic": 194573572,
+        "slope": 17840167,
+        "source_h5": 324710120
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS1-08-14-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS1-08-14-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS1-08-14-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS1-08-14-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS1-08-14-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__AOP-MRS1-08-14-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS1-08-14-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 849691,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-MRS2-08-14-23-ExportPackage",
+      "camera_filename": "AOP-MRS2-8-14-2023-camera-locations.csv",
+      "camera_filename_date": "2023-08-14",
+      "camera_listing": "summer-2023__AOP-MRS2-08-14-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-MRS2-08-14-23-ExportPackage/AOP-MRS2-8-14-2023-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-08-14",
+      "package_name": "AOP-MRS2-08-14-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 17719051,
+        "dem_candidate": 12682452,
+        "orthomosaic": 191641894,
+        "slope": 17663287,
+        "source_h5": 324965480
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__AOP-MRS2-08-14-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 997120,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-Ruby-08-14-23-ExportPackage",
+      "camera_filename": "AOP-RUBY-8-14-2023-camera-locations.csv",
+      "camera_filename_date": "2023-08-14",
+      "camera_listing": "summer-2023__AOP-Ruby-08-14-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-Ruby-08-14-23-ExportPackage/AOP-RUBY-8-14-2023-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-08-14",
+      "package_name": "AOP-Ruby-08-14-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 8719913,
+        "dem_candidate": 6338350,
+        "orthomosaic": 95071398,
+        "slope": 8847359,
+        "source_h5": 154193480
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__AOP-Ruby-08-14-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 497457,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/CW1-08-08-23-ExportPackage",
+      "camera_filename": "CW1-8-16-23-camera-locations.csv",
+      "camera_filename_date": "2023-08-16",
+      "camera_listing": "summer-2023__CW1-08-08-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/CW1-08-08-23-ExportPackage/CW1-8-16-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-08-08",
+      "package_name": "CW1-08-08-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 12583280,
+        "dem_candidate": 8651246,
+        "orthomosaic": 106903514,
+        "slope": 12669990,
+        "source_h5": 217626120
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW1-08-08-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW1-08-08-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW1-08-08-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW1-08-08-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW1-08-08-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__CW1-08-08-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW1-08-08-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [
+        "Camera filename date differs from package date; verify association/timing before use"
+      ],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 573465,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/CW2-08-16-23-ExportPackage",
+      "camera_filename": "CW2-8-16-23-camera-locations.csv",
+      "camera_filename_date": "2023-08-16",
+      "camera_listing": "summer-2023__CW2-08-16-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/CW2-08-16-23-ExportPackage/CW2-8-16-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-08-16",
+      "package_name": "CW2-08-16-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 17225662,
+        "dem_candidate": 13359433,
+        "orthomosaic": 181866518,
+        "slope": 17241542,
+        "source_h5": 316110264
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW2-08-16-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW2-08-16-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW2-08-16-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW2-08-16-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW2-08-16-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__CW2-08-16-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW2-08-16-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 572175,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/CW3-08-16-23-ExportPackage",
+      "camera_filename": "CW3-8-16-23-camera-locations.csv",
+      "camera_filename_date": "2023-08-16",
+      "camera_listing": "summer-2023__CW3-08-16-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/CW3-08-16-23-ExportPackage/CW3-8-16-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-08-16",
+      "package_name": "CW3-08-16-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 18064667,
+        "dem_candidate": 13208773,
+        "orthomosaic": 193776411,
+        "slope": 18378805,
+        "source_h5": 337257720
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW3-08-16-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW3-08-16-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW3-08-16-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW3-08-16-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW3-08-16-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__CW3-08-16-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW3-08-16-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 585843,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/GAH1-07-25-23-ExportPackage",
+      "camera_filename": "GAH1-07-25-23-camera-locations.csv",
+      "camera_filename_date": "2023-07-25",
+      "camera_listing": "summer-2023__GAH1-07-25-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/GAH1-07-25-23-ExportPackage/GAH1-07-25-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-07-25",
+      "package_name": "GAH1-07-25-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 16973901,
+        "dem_candidate": 12787447,
+        "orthomosaic": 173867669,
+        "slope": 17314566,
+        "source_h5": 324151064
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH1-07-25-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH1-07-25-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH1-07-25-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH1-07-25-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH1-07-25-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__GAH1-07-25-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH1-07-25-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 281075,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/GAH2-07-25-23-ExportPackage",
+      "camera_filename": "GAH2-07-25-23-camera-locations.csv",
+      "camera_filename_date": "2023-07-25",
+      "camera_listing": "summer-2023__GAH2-07-25-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/GAH2-07-25-23-ExportPackage/GAH2-07-25-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-07-25",
+      "package_name": "GAH2-07-25-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 3563429,
+        "dem_candidate": 2404961,
+        "orthomosaic": 37579154,
+        "slope": 3562904,
+        "source_h5": 62472120
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH2-07-25-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH2-07-25-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH2-07-25-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH2-07-25-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH2-07-25-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__GAH2-07-25-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH2-07-25-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 535149,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/JC1-07-11-23-ExportPackage",
+      "camera_filename": "JC1-07-11-23-camera-locations.csv",
+      "camera_filename_date": "2023-07-11",
+      "camera_listing": "summer-2023__JC1-07-11-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/JC1-07-11-23-ExportPackage/JC1-07-11-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-07-11",
+      "package_name": "JC1-07-11-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 17969151,
+        "dem_candidate": 12059663,
+        "orthomosaic": 193078416,
+        "slope": 18218652,
+        "source_h5": 335977880
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/JC1-07-11-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/JC1-07-11-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/JC1-07-11-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/JC1-07-11-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/JC1-07-11-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__JC1-07-11-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/JC1-07-11-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 393136,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/OR3-08-16-23-ExportPackage",
+      "camera_filename": "OR3-08-16-23-camera-locations.csv",
+      "camera_filename_date": "2023-08-16",
+      "camera_listing": "summer-2023__OR3-08-16-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/OR3-08-16-23-ExportPackage/OR3-08-16-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-08-16",
+      "package_name": "OR3-08-16-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 9478427,
+        "dem_candidate": 6536341,
+        "orthomosaic": 95053369,
+        "slope": 9673095,
+        "source_h5": 171933020
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/OR3-08-16-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/OR3-08-16-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/OR3-08-16-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/OR3-08-16-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/OR3-08-16-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__OR3-08-16-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/OR3-08-16-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 483243,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SH67W1-07-11-23-ExportPackage",
+      "camera_filename": "SH67W1-07-11-23-camera-locations.csv",
+      "camera_filename_date": "2023-07-11",
+      "camera_listing": "summer-2023__SH67W1-07-11-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SH67W1-07-11-23-ExportPackage/SH67W1-07-11-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-07-11",
+      "package_name": "SH67W1-07-11-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 17765814,
+        "dem_candidate": 13111105,
+        "orthomosaic": 189459379,
+        "slope": 17892417,
+        "source_h5": 332458320
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W1-07-11-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W1-07-11-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W1-07-11-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W1-07-11-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W1-07-11-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__SH67W1-07-11-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W1-07-11-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 520823,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SH67W2-07-11-23-ExportPackage",
+      "camera_filename": "SH67W2-07-11-23-camera-locations.csv",
+      "camera_filename_date": "2023-07-11",
+      "camera_listing": "summer-2023__SH67W2-07-11-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SH67W2-07-11-23-ExportPackage/SH67W2-07-11-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-07-11",
+      "package_name": "SH67W2-07-11-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 17881044,
+        "dem_candidate": 13190835,
+        "orthomosaic": 191687096,
+        "slope": 17794979,
+        "source_h5": 332751680
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W2-07-11-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W2-07-11-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W2-07-11-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W2-07-11-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W2-07-11-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__SH67W2-07-11-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W2-07-11-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 430336,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SH67_1-07-07-23-ExportPackage",
+      "camera_filename": "SH67_1-07-07-23-camera-locations.csv",
+      "camera_filename_date": "2023-07-07",
+      "camera_listing": "summer-2023__SH67_1-07-07-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SH67_1-07-07-23-ExportPackage/SH67_1-07-07-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-07-07",
+      "package_name": "SH67_1-07-07-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 8956969,
+        "dem_candidate": 6913054,
+        "orthomosaic": 100051198,
+        "slope": 9173244,
+        "source_h5": 166250500
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67_1-07-07-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67_1-07-07-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67_1-07-07-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67_1-07-07-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67_1-07-07-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__SH67_1-07-07-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67_1-07-07-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 379690,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SPR1-06-28-23-ExportPackage",
+      "camera_filename": "SPR1-06-28-23-camera-locations.csv",
+      "camera_filename_date": "2023-06-28",
+      "camera_listing": "summer-2023__SPR1-06-28-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SPR1-06-28-23-ExportPackage/SPR1-06-28-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-06-28",
+      "package_name": "SPR1-06-28-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 8655166,
+        "dem_candidate": 6609670,
+        "orthomosaic": 93745420,
+        "slope": 8929823,
+        "source_h5": 155313720
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__SPR1-06-28-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 15688,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SPR2-06-28-23-ExportPackage",
+      "camera_filename": "SPR2-06-28-23-camera-locations.csv",
+      "camera_filename_date": "2023-06-28",
+      "camera_listing": "summer-2023__SPR2-06-28-23-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SPR2-06-28-23-ExportPackage/SPR2-06-28-23-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2023-06-28",
+      "package_name": "SPR2-06-28-23-ExportPackage",
+      "raster_bytes": {
+        "aspect": 8706234,
+        "dem_candidate": 7048339,
+        "orthomosaic": 95437053,
+        "slope": 8972273,
+        "source_h5": 170785800
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR2-06-28-23-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR2-06-28-23-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR2-06-28-23-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR2-06-28-23-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR2-06-28-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2023-10cm-10k__SPR2-06-28-23-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR2-06-28-23-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2023
+    },
+    {
+      "camera_bytes": 532551,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_1-07-29-24-ExportPackage",
+      "camera_filename": "beartoothManual_1-07-29-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-29",
+      "camera_listing": "summer-2024__beartoothManual_1-07-29-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1-07-29-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-29",
+      "package_name": "beartoothManual_1-07-29-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5428373,
+        "dem_candidate": 3795514,
+        "orthomosaic": 56251109,
+        "slope": 5411187,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_1-07-29-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_1-07-29-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_1-07-29-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_1-07-29-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_1-07-29-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__beartoothManual_1-07-29-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_1-07-29-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 538284,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_2-07-29-24-ExportPackage",
+      "camera_filename": "beartoothManual_2-07-29-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-29",
+      "camera_listing": "summer-2024__beartoothManual_2-07-29-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_2-07-29-24-ExportPackage/beartoothManual_2-07-29-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-29",
+      "package_name": "beartoothManual_2-07-29-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5377827,
+        "dem_candidate": 3710211,
+        "orthomosaic": 57171523,
+        "slope": 5396000,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_2-07-29-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_2-07-29-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_2-07-29-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_2-07-29-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_2-07-29-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__beartoothManual_2-07-29-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_2-07-29-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 539206,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_3-07-29-24-ExportPackage",
+      "camera_filename": "beartoothManual_3-07-29-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-29",
+      "camera_listing": "summer-2024__beartoothManual_3-07-29-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_3-07-29-24-ExportPackage/beartoothManual_3-07-29-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-29",
+      "package_name": "beartoothManual_3-07-29-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5422243,
+        "dem_candidate": 3796590,
+        "orthomosaic": 58756112,
+        "slope": 5398481,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_3-07-29-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_3-07-29-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_3-07-29-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_3-07-29-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_3-07-29-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__beartoothManual_3-07-29-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_3-07-29-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 541010,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_5-07-31-24-ExportPackage",
+      "camera_filename": "beartoothManual_5-07-31-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-31",
+      "camera_listing": "summer-2024__beartoothManual_5-07-31-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_5-07-31-24-ExportPackage/beartoothManual_5-07-31-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-31",
+      "package_name": "beartoothManual_5-07-31-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5339002,
+        "dem_candidate": 3359450,
+        "orthomosaic": 58088933,
+        "slope": 5462288,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_5-07-31-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_5-07-31-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_5-07-31-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_5-07-31-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_5-07-31-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__beartoothManual_5-07-31-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_5-07-31-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 544555,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_6-07-29-24-ExportPackage",
+      "camera_filename": "beartoothManual_6_07_29_24-camera-locations.csv",
+      "camera_filename_date": "2024-07-29",
+      "camera_listing": "summer-2024__beartoothManual_6-07-29-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_6-07-29-24-ExportPackage/beartoothManual_6_07_29_24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-29",
+      "package_name": "beartoothManual_6-07-29-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5304087,
+        "dem_candidate": 3650460,
+        "orthomosaic": 56679166,
+        "slope": 5383993,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_6-07-29-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_6-07-29-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_6-07-29-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_6-07-29-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_6-07-29-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__beartoothManual_6-07-29-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_6-07-29-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 543073,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_7-07-29-24-ExportPackage",
+      "camera_filename": "beartoothManual_7_07_29_24-camera-locations.csv",
+      "camera_filename_date": "2024-07-29",
+      "camera_listing": "summer-2024__beartoothManual_7-07-29-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_7-07-29-24-ExportPackage/beartoothManual_7_07_29_24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-29",
+      "package_name": "beartoothManual_7-07-29-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5523881,
+        "dem_candidate": 3681783,
+        "orthomosaic": 57546112,
+        "slope": 5363580,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_7-07-29-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_7-07-29-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_7-07-29-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_7-07-29-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_7-07-29-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__beartoothManual_7-07-29-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_7-07-29-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 301992,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/hoodRiver_19-07-05-24-ExportPackage",
+      "camera_filename": "hoodRiver_19-07-05-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-05",
+      "camera_listing": "summer-2024__hoodRiver_19-07-05-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/hoodRiver_19-07-05-24-ExportPackage/hoodRiver_19-07-05-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-05",
+      "package_name": "hoodRiver_19-07-05-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5417945,
+        "dem_candidate": 3994752,
+        "orthomosaic": 56386040,
+        "slope": 5394870,
+        "source_h5": 92230680
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_19-07-05-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_19-07-05-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_19-07-05-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_19-07-05-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_19-07-05-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__hoodRiver_19-07-05-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_19-07-05-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 300743,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/hoodRiver_4-07-05-24-ExportPackage",
+      "camera_filename": "hoodRiver_4-07-05-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-05",
+      "camera_listing": "summer-2024__hoodRiver_4-07-05-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/hoodRiver_4-07-05-24-ExportPackage/hoodRiver_4-07-05-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-05",
+      "package_name": "hoodRiver_4-07-05-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5488876,
+        "dem_candidate": 3976097,
+        "orthomosaic": 57683572,
+        "slope": 5406492,
+        "source_h5": 92230680
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_4-07-05-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_4-07-05-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_4-07-05-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_4-07-05-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_4-07-05-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__hoodRiver_4-07-05-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_4-07-05-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 34790,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_10-06-05-24-ExportPackage",
+      "camera_filename": "kremmling_10-06-05-24-camera-locations.csv",
+      "camera_filename_date": "2024-06-05",
+      "camera_listing": "summer-2024__kremmling_10-06-05-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_10-06-05-24-ExportPackage/kremmling_10-06-05-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-06-05",
+      "package_name": "kremmling_10-06-05-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5413281,
+        "dem_candidate": 3341971,
+        "orthomosaic": 55609349,
+        "slope": 5433947,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_10-06-05-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_10-06-05-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_10-06-05-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_10-06-05-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_10-06-05-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__kremmling_10-06-05-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_10-06-05-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 523494,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_2-06-05-24-ExportPackage",
+      "camera_filename": "kremmling_2-06-05-24-camera-locations.csv",
+      "camera_filename_date": "2024-06-05",
+      "camera_listing": "summer-2024__kremmling_2-06-05-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_2-06-05-24-ExportPackage/kremmling_2-06-05-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-06-05",
+      "package_name": "kremmling_2-06-05-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5388249,
+        "dem_candidate": 3952121,
+        "orthomosaic": 56800286,
+        "slope": 5364266,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__kremmling_2-06-05-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 540474,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_22-06-05-24-ExportPackage",
+      "camera_filename": "kremmling_22-06-05-24-camera-locations.csv",
+      "camera_filename_date": "2024-06-05",
+      "camera_listing": "summer-2024__kremmling_22-06-05-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_22-06-05-24-ExportPackage/kremmling_22-06-05-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-06-05",
+      "package_name": "kremmling_22-06-05-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5253512,
+        "dem_candidate": 3717236,
+        "orthomosaic": 54871828,
+        "slope": 5371684,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_22-06-05-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_22-06-05-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_22-06-05-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_22-06-05-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_22-06-05-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__kremmling_22-06-05-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_22-06-05-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 536882,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_13-07-16-24-ExportPackage",
+      "camera_filename": "mtst_13-07-16-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-16",
+      "camera_listing": "summer-2024__mtst_13-07-16-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_13-07-16-24-ExportPackage/mtst_13-07-16-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-16",
+      "package_name": "mtst_13-07-16-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5319939,
+        "dem_candidate": 4018840,
+        "orthomosaic": 56982196,
+        "slope": 5373839,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__mtst_13-07-16-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 539482,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_15-07-16-24-ExportPackage",
+      "camera_filename": "mtst_15-07-16-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-16",
+      "camera_listing": "summer-2024__mtst_15-07-16-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_15-07-16-24-ExportPackage/mtst_15-07-16-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-16",
+      "package_name": "mtst_15-07-16-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5465069,
+        "dem_candidate": 3711539,
+        "orthomosaic": 56620105,
+        "slope": 5446477,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_15-07-16-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_15-07-16-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_15-07-16-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_15-07-16-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_15-07-16-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__mtst_15-07-16-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_15-07-16-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 536454,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_26-07-16-24-ExportPackage",
+      "camera_filename": "mtst_26-07-16-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-16",
+      "camera_listing": "summer-2024__mtst_26-07-16-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_26-07-16-24-ExportPackage/mtst_26-07-16-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-16",
+      "package_name": "mtst_26-07-16-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5492593,
+        "dem_candidate": 3809655,
+        "orthomosaic": 57841710,
+        "slope": 5359426,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_26-07-16-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_26-07-16-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_26-07-16-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_26-07-16-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_26-07-16-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__mtst_26-07-16-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_26-07-16-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 543686,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_30-07-17-24-ExportPackage",
+      "camera_filename": "mtst_30-07-17-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-17",
+      "camera_listing": "summer-2024__mtst_30-07-17-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_30-07-17-24-ExportPackage/mtst_30-07-17-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-17",
+      "package_name": "mtst_30-07-17-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5455715,
+        "dem_candidate": 3590031,
+        "orthomosaic": 55507116,
+        "slope": 5508724,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_30-07-17-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_30-07-17-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_30-07-17-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_30-07-17-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_30-07-17-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__mtst_30-07-17-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_30-07-17-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 542857,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_31-07-17-24-ExportPackage",
+      "camera_filename": "mtst_31-07-17-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-17",
+      "camera_listing": "summer-2024__mtst_31-07-17-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_31-07-17-24-ExportPackage/mtst_31-07-17-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-17",
+      "package_name": "mtst_31-07-17-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5208189,
+        "dem_candidate": 3786000,
+        "orthomosaic": 54466158,
+        "slope": 5406305,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_31-07-17-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_31-07-17-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_31-07-17-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_31-07-17-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_31-07-17-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__mtst_31-07-17-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_31-07-17-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 535166,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_35-07-17-24-ExportPackage",
+      "camera_filename": "mtst_35-07-17-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-17",
+      "camera_listing": "summer-2024__mtst_35-07-17-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_35-07-17-24-ExportPackage/mtst_35-07-17-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-17",
+      "package_name": "mtst_35-07-17-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5397822,
+        "dem_candidate": 3534722,
+        "orthomosaic": 56455974,
+        "slope": 5472567,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_35-07-17-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_35-07-17-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_35-07-17-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_35-07-17-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_35-07-17-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__mtst_35-07-17-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_35-07-17-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 551423,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_5-07-17-24-ExportPackage",
+      "camera_filename": "mtst_5-07-17-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-17",
+      "camera_listing": "summer-2024__mtst_5-07-17-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_5-07-17-24-ExportPackage/mtst_5-07-17-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-17",
+      "package_name": "mtst_5-07-17-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5404444,
+        "dem_candidate": 3881158,
+        "orthomosaic": 55462986,
+        "slope": 5454546,
+        "source_h5": 92482164
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_5-07-17-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_5-07-17-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_5-07-17-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_5-07-17-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_5-07-17-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__mtst_5-07-17-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_5-07-17-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 187949,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_14-06-25-24-ExportPackage",
+      "camera_filename": "sistersRanger_14-06-25-24-camera-locations.csv",
+      "camera_filename_date": "2024-06-25",
+      "camera_listing": "summer-2024__sistersRanger_14-06-25-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14-06-25-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-06-25",
+      "package_name": "sistersRanger_14-06-25-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5361735,
+        "dem_candidate": 3959972,
+        "orthomosaic": 55397447,
+        "slope": 5393738,
+        "source_h5": 92230680
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__sistersRanger_14-06-25-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 275439,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_19-07-03-24-ExportPackage",
+      "camera_filename": "sistersRanger_19-07-03-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-03",
+      "camera_listing": "summer-2024__sistersRanger_19-07-03-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_19-07-03-24-ExportPackage/sistersRanger_19-07-03-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-03",
+      "package_name": "sistersRanger_19-07-03-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5389624,
+        "dem_candidate": 3499054,
+        "orthomosaic": 56433104,
+        "slope": 5444206,
+        "source_h5": 92230680
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_19-07-03-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_19-07-03-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_19-07-03-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_19-07-03-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_19-07-03-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__sistersRanger_19-07-03-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_19-07-03-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 240883,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_2-06-28-24-ExportPackage",
+      "camera_filename": "sistersRanger_2-06-28-24-camera-locations.csv",
+      "camera_filename_date": "2024-06-28",
+      "camera_listing": "summer-2024__sistersRanger_2-06-28-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_2-06-28-24-ExportPackage/sistersRanger_2-06-28-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-06-28",
+      "package_name": "sistersRanger_2-06-28-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5438985,
+        "dem_candidate": 3485860,
+        "orthomosaic": 57776883,
+        "slope": 5399923,
+        "source_h5": 92230680
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_2-06-28-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_2-06-28-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_2-06-28-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_2-06-28-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_2-06-28-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__sistersRanger_2-06-28-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_2-06-28-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 179050,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_36-06-25-24-ExportPackage",
+      "camera_filename": "sistersRanger_36-06-25-24-camera-locations.csv",
+      "camera_filename_date": "2024-06-25",
+      "camera_listing": "summer-2024__sistersRanger_36-06-25-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_36-06-25-24-ExportPackage/sistersRanger_36-06-25-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-06-25",
+      "package_name": "sistersRanger_36-06-25-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5294916,
+        "dem_candidate": 3602355,
+        "orthomosaic": 54856335,
+        "slope": 5439423,
+        "source_h5": 92230680
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_36-06-25-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_36-06-25-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_36-06-25-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_36-06-25-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_36-06-25-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__sistersRanger_36-06-25-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_36-06-25-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 235179,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_37-07-03-24-ExportPackage",
+      "camera_filename": "sistersRanger_37-07-03-24-camera-locations.csv",
+      "camera_filename_date": "2024-07-03",
+      "camera_listing": "summer-2024__sistersRanger_37-07-03-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_37-07-03-24-ExportPackage/sistersRanger_37-07-03-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-07-03",
+      "package_name": "sistersRanger_37-07-03-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5308947,
+        "dem_candidate": 3499188,
+        "orthomosaic": 56825383,
+        "slope": 5455322,
+        "source_h5": 92230680
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_37-07-03-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_37-07-03-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_37-07-03-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_37-07-03-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_37-07-03-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__sistersRanger_37-07-03-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_37-07-03-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 157258,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_6-06-25-24-ExportPackage",
+      "camera_filename": "sistersRanger_6-06-25-24-camera-locations.csv",
+      "camera_filename_date": "2024-06-25",
+      "camera_listing": "summer-2024__sistersRanger_6-06-25-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6-06-25-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-06-25",
+      "package_name": "sistersRanger_6-06-25-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5365978,
+        "dem_candidate": 3538147,
+        "orthomosaic": 57419752,
+        "slope": 5353096,
+        "source_h5": 92230680
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__sistersRanger_6-06-25-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 312665,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_8-06-28-24-ExportPackage",
+      "camera_filename": "sistersRanger_8-06-28-24-camera-locations.csv",
+      "camera_filename_date": "2024-06-28",
+      "camera_listing": "summer-2024__sistersRanger_8-06-28-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_8-06-28-24-ExportPackage/sistersRanger_8-06-28-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-06-28",
+      "package_name": "sistersRanger_8-06-28-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5395368,
+        "dem_candidate": 3536922,
+        "orthomosaic": 58187213,
+        "slope": 5438594,
+        "source_h5": 92230680
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_8-06-28-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_8-06-28-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_8-06-28-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_8-06-28-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_8-06-28-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__sistersRanger_8-06-28-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_8-06-28-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    },
+    {
+      "camera_bytes": 327831,
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_9-06-28-24-ExportPackage",
+      "camera_filename": "sistersRanger_9-06-28-24-camera-locations.csv",
+      "camera_filename_date": "2024-06-28",
+      "camera_listing": "summer-2024__sistersRanger_9-06-28-24-ExportPackage.json",
+      "camera_path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_9-06-28-24-ExportPackage/sistersRanger_9-06-28-24-camera-locations.csv",
+      "missing_raster_roles": [],
+      "package_filename_date": "2024-06-28",
+      "package_name": "sistersRanger_9-06-28-24-ExportPackage",
+      "raster_bytes": {
+        "aspect": 5443434,
+        "dem_candidate": 3549471,
+        "orthomosaic": 57237002,
+        "slope": 5420826,
+        "source_h5": 92230680
+      },
+      "raster_files": {
+        "aspect": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_9-06-28-24-ExportPackage/aligned_aspect.tif",
+        "dem_candidate": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_9-06-28-24-ExportPackage/aligned_dem.tif",
+        "orthomosaic": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_9-06-28-24-ExportPackage/aligned_orthomosaic.tif",
+        "slope": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_9-06-28-24-ExportPackage/aligned_slope.tif",
+        "source_h5": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_9-06-28-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5"
+      },
+      "raster_listing": "summer-2024-10cm-10k__sistersRanger_9-06-28-24-ExportPackage.json",
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_9-06-28-24-ExportPackage",
+      "surface_geometry_verified": false,
+      "warnings": [],
+      "year": 2024
+    }
+  ],
+  "remote_writes": false,
+  "schema_version": 1,
+  "summary": {
+    "2023": {
+      "cameras": 17,
+      "complete_raster_packages": 17,
+      "filename_date_warnings": 1,
+      "packages": 17,
+      "raster_roles": {
+        "aspect": 17,
+        "dem_candidate": 17,
+        "orthomosaic": 17,
+        "slope": 17,
+        "source_h5": 17
+      }
+    },
+    "2024": {
+      "cameras": 26,
+      "complete_raster_packages": 26,
+      "filename_date_warnings": 0,
+      "packages": 26,
+      "raster_roles": {
+        "aspect": 26,
+        "dem_candidate": 26,
+        "orthomosaic": 26,
+        "slope": 26,
+        "source_h5": 26
+      }
+    }
+  },
+  "verification": "Authenticated read-only gocmd ls --output_json; filenames/sizes only",
+  "verification_date": "2026-11-30"
+}

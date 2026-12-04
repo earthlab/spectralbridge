@@ -2378,8 +2378,10 @@ def test_convert_drone_tiff_to_h5_creates_neoncube_readable_working_file(
     np.testing.assert_allclose(cube.get_ancillary("solar_zn", radians=False), np.full((4, 4), 88.9, dtype=np.float32))
 
 
+@pytest.mark.parametrize("brightness_pair", [None, "micasense_to_hls_niwo_20230814_masked"])
 def test_production_shaped_tiff_correction_translation_polygon_and_qa(
     tmp_path: Path,
+    brightness_pair,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     package = tmp_path / "SPR1-06-28-23-ExportPackage"
@@ -2463,11 +2465,13 @@ def test_production_shaped_tiff_correction_translation_polygon_and_qa(
         apply_translation=True,
         translation_coefficients=coefficients,
         translation_weighting="site_balanced",
+        translation_brightness_system_pair=brightness_pair,
         landsat_qa=True,
         merge_extractions=True,
     )
 
     assert result["failed"] == []
+    assert result["qa_summary"]["files"][0]["flags"]["brightness_applied"] == (brightness_pair is not None)
     assert len(result["translation_outputs"]) == 1
     assert len(result["translated_libraries"]) == 1
     assert Path(result["translated_merged"]).is_file()
@@ -2534,6 +2538,7 @@ def test_production_shaped_tiff_correction_translation_polygon_and_qa(
         apply_translation=True,
         translation_coefficients=coefficients,
         translation_weighting="site_balanced",
+        translation_brightness_system_pair=brightness_pair,
         landsat_qa=True,
         landsat_product=actual_landsat,
         comparison_neon_product=actual_landsat,

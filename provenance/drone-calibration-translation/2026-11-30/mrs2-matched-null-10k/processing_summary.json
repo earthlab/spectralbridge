@@ -1,0 +1,90 @@
+{
+  "unmasked_null": {
+    "status": "complete",
+    "target_storage_factor": 10000.0,
+    "brdf_status": "VALID",
+    "brdf_fits": 10,
+    "flags": {
+      "brdf_applied": true,
+      "brdf_fallback_due_to_nodata": false,
+      "brdf_ready": true,
+      "brdf_requested": true,
+      "brightness_applied": false,
+      "brightness_requested": false,
+      "camera_geometry_applied": true,
+      "cloud_applied": false,
+      "correction_failed": false,
+      "ndvi_brdf_bins_enabled": false,
+      "processing_mask_applied": false,
+      "reused_existing_corrected": false,
+      "topo_applied": true,
+      "topo_fallback_due_to_nodata": false,
+      "topo_ready": true,
+      "topo_requested": true,
+      "translation_applied": true,
+      "translation_requested": true
+    },
+    "scientific_qa_status": "caution",
+    "qa_warnings": [
+      "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+    ],
+    "parquet": {
+      "AOP_MRS2_20230814__full.parquet": {
+        "rows": 3900778,
+        "reflectance_units": "physical_reflectance_v1"
+      },
+      "AOP_MRS2_20230814_micasense_translated_to_oli_envi.parquet": {
+        "rows": 3900778,
+        "reflectance_units": "physical_reflectance_v1"
+      },
+      "AOP_MRS2_20230814_micasense_translated_to_oli2_envi.parquet": {
+        "rows": 3900778,
+        "reflectance_units": "physical_reflectance_v1"
+      }
+    }
+  },
+  "masked10_null": {
+    "status": "complete",
+    "target_storage_factor": 10000.0,
+    "brdf_status": "VALID",
+    "brdf_fits": 10,
+    "flags": {
+      "brdf_applied": true,
+      "brdf_fallback_due_to_nodata": false,
+      "brdf_ready": true,
+      "brdf_requested": true,
+      "brightness_applied": false,
+      "brightness_requested": false,
+      "camera_geometry_applied": true,
+      "cloud_applied": false,
+      "correction_failed": false,
+      "ndvi_brdf_bins_enabled": false,
+      "processing_mask_applied": true,
+      "reused_existing_corrected": false,
+      "topo_applied": true,
+      "topo_fallback_due_to_nodata": false,
+      "topo_ready": true,
+      "topo_requested": true,
+      "translation_applied": true,
+      "translation_requested": true
+    },
+    "scientific_qa_status": "caution",
+    "qa_warnings": [
+      "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+    ],
+    "parquet": {
+      "AOP_MRS2_20230814__full.parquet": {
+        "rows": 3093847,
+        "reflectance_units": "physical_reflectance_v1"
+      },
+      "AOP_MRS2_20230814_micasense_translated_to_oli_envi.parquet": {
+        "rows": 3093847,
+        "reflectance_units": "physical_reflectance_v1"
+      },
+      "AOP_MRS2_20230814_micasense_translated_to_oli2_envi.parquet": {
+        "rows": 3093847,
+        "reflectance_units": "physical_reflectance_v1"
+      }
+    }
+  }
+}

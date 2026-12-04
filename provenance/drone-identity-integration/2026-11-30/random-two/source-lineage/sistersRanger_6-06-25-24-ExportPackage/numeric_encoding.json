@@ -1,0 +1,154 @@
+{
+  "original_sha256": "f6d599b8ec014bb565a555dc6e7674162b59db5d5926ffe18b0385260ba07f3e",
+  "derivative_sha256": "7d37c44d3d6c4a2fc52e01eb5c85b48cf46d4da7efdbcd87aadf0b6bed10a1b4",
+  "calibrated_dn_divisor": 32768,
+  "normalization": "S = 10000 * (DN - band_min) / (band_max - band_min)",
+  "bands": [
+    {
+      "band": 1,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1212200,
+      "absolute_residual_p50_p90_p99_max": [
+        3.0517578125e-05,
+        0.0030517578125,
+        0.016754150390625,
+        221.32171630859375
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 2,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1212200,
+      "absolute_residual_p50_p90_p99_max": [
+        3.0517578125e-05,
+        0.0031585693359375,
+        0.016311721801757884,
+        195.47723388671875
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 3,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1212200,
+      "absolute_residual_p50_p90_p99_max": [
+        3.814697265625e-05,
+        0.00506591796875,
+        0.02197265625,
+        215.5213623046875
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 4,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1212200,
+      "absolute_residual_p50_p90_p99_max": [
+        5.7220458984375e-05,
+        0.005523681640625,
+        0.023162841796875,
+        181.110107421875
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 5,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1212200,
+      "absolute_residual_p50_p90_p99_max": [
+        6.103515625e-05,
+        0.0048828125,
+        0.02227783203125,
+        174.4749755859375
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 6,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1212200,
+      "absolute_residual_p50_p90_p99_max": [
+        6.103515625e-05,
+        0.005096435546875,
+        0.0242919921875,
+        179.6162109375
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 7,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1212200,
+      "absolute_residual_p50_p90_p99_max": [
+        6.103515625e-05,
+        0.00799560546875,
+        0.03228759765625,
+        149.2310791015625
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 8,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1212200,
+      "absolute_residual_p50_p90_p99_max": [
+        6.103515625e-05,
+        0.01031494140625,
+        0.043701171875,
+        149.502197265625
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 9,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1212200,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0001220703125,
+        0.01263427734375,
+        0.05596923828125,
+        198.67535400390625
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    },
+    {
+      "band": 10,
+      "original_min": 0.0,
+      "original_max": 65535.0,
+      "paired_pixels": 1212200,
+      "absolute_residual_p50_p90_p99_max": [
+        0.0001220703125,
+        0.0137939453125,
+        0.0595703125,
+        160.736572265625
+      ],
+      "scale": 0.0001999969482421875,
+      "offset": 0.0
+    }
+  ],
+  "limitations": "Original-band affine encoding verified numerically; historical resampling/alpha edge discrepancies retained. Independent field accuracy is unverified.",
+  "original_remote": {
+    "path": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6-06-25-24-M210_ORTHO.tif",
+    "file": "sistersRanger_6-06-25-24-M210_ORTHO.tif",
+    "bytes": 315109184
+  }
+}

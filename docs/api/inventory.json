@@ -6716,7 +6716,7 @@
         }
       ],
       "path": "src/spectralbridge/bulk/analyses/spectral_library.py",
-      "sha256": "dfcea8d1f83cad67aa041b7028b75c3386b1cb0f679b35b7a649b1297db330b8"
+      "sha256": "ebae6c8b7825bb93b7cc335ce35082d5713f11c8ccaf602b5e0b0423650703a4"
     },
     {
       "area": "bulk",
@@ -8862,7 +8862,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 278,
+          "line": 279,
           "methods": [],
           "name": "_pair_regression_eligibility",
           "parameters": [
@@ -8899,7 +8899,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 310,
+          "line": 311,
           "methods": [],
           "name": "_qa_inventory",
           "parameters": [
@@ -8924,7 +8924,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 379,
+          "line": 380,
           "methods": [],
           "name": "_translation_eligibility",
           "parameters": [
@@ -8955,7 +8955,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 414,
+          "line": 415,
           "methods": [],
           "name": "_source_record",
           "parameters": [
@@ -9120,7 +9120,7 @@
             "spectralbridge.bulk.flightline_outputs.discover_completed_flightlines"
           ],
           "kind": "function",
-          "line": 502,
+          "line": 503,
           "methods": [],
           "name": "discover_completed_flightlines",
           "parameters": [
@@ -9181,7 +9181,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 1147,
+          "line": 1148,
           "methods": [],
           "name": "_schema_fingerprint",
           "parameters": [
@@ -9206,7 +9206,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 1153,
+          "line": 1154,
           "methods": [],
           "name": "_extract_sensor",
           "parameters": [
@@ -9249,7 +9249,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 1188,
+          "line": 1189,
           "methods": [],
           "name": "_merge_sensor_caches",
           "parameters": [
@@ -9282,7 +9282,7 @@
             "spectralbridge.bulk.flightline_outputs.extract_flightline_cache"
           ],
           "kind": "function",
-          "line": 1231,
+          "line": 1232,
           "methods": [],
           "name": "extract_flightline_cache",
           "parameters": [
@@ -9337,7 +9337,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 1360,
+          "line": 1361,
           "methods": [],
           "name": "_spectralbridge_version",
           "parameters": [],
@@ -9355,7 +9355,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 1366,
+          "line": 1367,
           "methods": [],
           "name": "_cache_source_record",
           "parameters": [
@@ -9385,7 +9385,7 @@
         }
       ],
       "path": "src/spectralbridge/bulk/flightline_outputs.py",
-      "sha256": "3f6d70fc63f7188e27e74dbf975f8d23d0be7d9b899b7de5bfac7291737fef47"
+      "sha256": "671693f61931b8f24d263e8a2e619348c12eab6b933192a6fed9d651a8f76012"
     },
     {
       "area": "bulk",
@@ -11351,7 +11351,7 @@
         }
       ],
       "path": "src/spectralbridge/bulk/registry.py",
-      "sha256": "ce27ee27aeb5751ab196fb49270627f91bae5d0d370ef371c6eac2c9b7c46b83"
+      "sha256": "7b9f2263d0428d4be666336a9bff58ebeed1d67a99d6ccba93ef1201e0605230"
     },
     {
       "area": "bulk",
@@ -16687,11 +16687,48 @@
           "audience": "advanced",
           "classification_reason": "Direct module API; no package-level stability guarantee",
           "docs_references": [],
+          "docstring": "Explicitly reviewed identity operation, not measured field calibration.",
+          "examples": [],
+          "exports": [],
+          "kind": "function",
+          "line": 21,
+          "methods": [],
+          "name": "identity_test_brightness",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "keyword-only",
+              "name": "flight_id"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "keyword-only",
+              "name": "source_sha256"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "keyword-only",
+              "name": "wavelengths_nm"
+            }
+          ],
+          "path": "spectralbridge.drone_campaign_inputs.identity_test_brightness",
+          "signature": "identity_test_brightness(*, flight_id, source_sha256, wavelengths_nm)",
+          "summary": "Explicitly reviewed identity operation, not measured field calibration.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
           "docstring": "Compose reviewed per-band calibration with source decoding, exactly once.\n\nGain/offset operate in fractional reflectance, not stored TIFF/DN units.\nThis returns an existing Radiometry record; it does not change source pixels\nor claim that the public pipeline's historical brightness flag applies it.",
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 20,
+          "line": 31,
           "methods": [],
           "name": "compose_brightness_calibration",
           "parameters": [
@@ -16757,7 +16794,7 @@
           ],
           "exports": [],
           "kind": "function",
-          "line": 80,
+          "line": 95,
           "methods": [],
           "name": "file_sha256",
           "parameters": [
@@ -16782,7 +16819,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 94,
+          "line": 109,
           "methods": [],
           "name": "campaign_input_identity",
           "parameters": [
@@ -16813,7 +16850,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 133,
+          "line": 148,
           "methods": [],
           "name": "apply_campaign_inputs",
           "parameters": [
@@ -16850,7 +16887,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 261,
+          "line": 277,
           "methods": [],
           "name": "bind_campaign_cube",
           "parameters": [
@@ -16875,7 +16912,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 278,
+          "line": 294,
           "methods": [],
           "name": "brightness_record",
           "parameters": [
@@ -16900,7 +16937,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 283,
+          "line": 299,
           "methods": [],
           "name": "apply_working_brightness",
           "parameters": [
@@ -16936,7 +16973,7 @@
         }
       ],
       "path": "src/spectralbridge/drone_campaign_inputs.py",
-      "sha256": "bf4bdcfc68c58a3545ec2619f976af7b92b30ef8703f09f226dc4189aeffa163"
+      "sha256": "605836fab88668cbb642525ed06d2469c944ecc8c95958bf946206e35714e3bd"
     },
     {
       "area": "drone",
@@ -19676,7 +19713,7 @@
             "spectralbridge.drone_qa.render_common_support_comparison"
           ],
           "kind": "function",
-          "line": 238,
+          "line": 258,
           "methods": [],
           "name": "render_common_support_comparison",
           "parameters": [
@@ -19709,7 +19746,7 @@
             "spectralbridge.drone_qa.render_drone_translation_publication"
           ],
           "kind": "function",
-          "line": 301,
+          "line": 321,
           "methods": [],
           "name": "render_drone_translation_publication",
           "parameters": [
@@ -19733,7 +19770,7 @@
         }
       ],
       "path": "src/spectralbridge/drone_qa.py",
-      "sha256": "2d059c3a51fc6e68b77c225da82ee3923fd8108f4395b0ed60bfd4b67bc7d43c"
+      "sha256": "ab4d03bf7a10528f1d82c1c72ec588e8ce639bbd4caa0f5873b5f0f4220396fd"
     },
     {
       "area": "drone",
@@ -20482,10 +20519,12 @@
         "hdr_to_dict": "spectralbridge.envi.hdr_to_dict",
         "is_valid_envi_pair": "spectralbridge.utils_checks.is_valid_envi_pair",
         "library_radiometry": "spectralbridge.radiometry.library_radiometry",
+        "load_brightness_coefficients": "spectralbridge.brightness_config.load_brightness_coefficients",
         "load_drone_translation_coefficients": "spectralbridge.drone_translation_registry.load_drone_translation_coefficients",
         "memmap_bsq": "spectralbridge.envi.memmap_bsq",
         "packaged_drone_translation_coefficients_path": "spectralbridge.drone_translation_registry.packaged_drone_translation_coefficients_path",
         "require_physical_table": "spectralbridge.radiometry.require_physical_table",
+        "resources": "importlib.resources",
         "sensor_band_identity": "spectralbridge.sensor_pairs.sensor_band_identity",
         "timezone": "datetime.timezone"
       },
@@ -21384,10 +21423,16 @@
               "default": "False",
               "kind": "keyword-only",
               "name": "experimental_failed_brdf_qa"
+            },
+            {
+              "annotation": "str | None",
+              "default": "None",
+              "kind": "keyword-only",
+              "name": "brightness_system_pair"
             }
           ],
           "path": "spectralbridge.drone_translation.apply_drone_translation",
-          "signature": "apply_drone_translation(corrected_img: str | Path, corrected_hdr: str | Path, *, output_stem: str | Path, plan: DroneTranslationPlan, overwrite: bool=False, chunk_lines: int=256, experimental_input: bool=False, experimental_input_provenance: str | None=None, output_scale_factor: float=1.0, translation_metadata: dict[str, Any] | None=None, experimental_failed_brdf_qa: bool=False) -> dict[str, Any]",
+          "signature": "apply_drone_translation(corrected_img: str | Path, corrected_hdr: str | Path, *, output_stem: str | Path, plan: DroneTranslationPlan, overwrite: bool=False, chunk_lines: int=256, experimental_input: bool=False, experimental_input_provenance: str | None=None, output_scale_factor: float=1.0, translation_metadata: dict[str, Any] | None=None, experimental_failed_brdf_qa: bool=False, brightness_system_pair: str | None=None) -> dict[str, Any]",
           "summary": "Apply a physical-unit affine plan, optionally storing fraction \u00d7 scale.",
           "summary_basis": "source docstring"
         },
@@ -21402,7 +21447,7 @@
             "spectralbridge.drone_translation.coefficient_rows_for_parquet"
           ],
           "kind": "function",
-          "line": 1173,
+          "line": 1212,
           "methods": [],
           "name": "coefficient_rows_for_parquet",
           "parameters": [
@@ -21429,7 +21474,7 @@
             "spectralbridge.drone_translation.enrich_translated_spectral_library"
           ],
           "kind": "function",
-          "line": 1209,
+          "line": 1248,
           "methods": [],
           "name": "enrich_translated_spectral_library",
           "parameters": [
@@ -21489,7 +21534,7 @@
         }
       ],
       "path": "src/spectralbridge/drone_translation.py",
-      "sha256": "ff7469bb9698a3ab223055afc5cdb987e424c7f84162f391d66309b498114065"
+      "sha256": "da99bff88b6abd627a359d46e030e289f473444c55ceb28c4d880fd1fd23ff3b"
     },
     {
       "area": "drone",
@@ -22246,7 +22291,7 @@
           "docs_references": [
             "docs/vignettes/drone-processing.md"
           ],
-          "docstring": "Read an explicit Metashape camera export without relabeling its source.\n\nParameters\n----------\npath : str or Path\n    CSV containing a ``CRS,<EPSG>`` preamble, a declared camera-row count,\n    and ``# PhotoID,X,Y,Z,Omega,Phi,Kappa,r11,...,r33`` column names. Photo\n    rows may share a position; they must have unique identifiers.\ncrs_override : str or int, optional\n    Explicit interpretation of the numeric XY columns, never a coordinate\n    transformation or source edit. A different CRS requires evidence below.\ncrs_override_provenance : str, optional\n    Nonempty independent source/reason for an override, retained verbatim.\n\nReturns\n-------\ntuple\n    Photo DataFrame and metadata with source hash, declared/adopted CRS,\n    counts and rotation checks. Coordinates require a projected metre CRS.\n    Orthogonal matrices do not establish their camera/world convention.\n    Physical radiometry, timestamps, vertical datum and actual orthomosaic\n    contributors are not certified by reading this file.",
+          "docstring": "Read an explicit Metashape camera export without relabeling its source.\n\nParameters\n----------\npath : str or Path\n    CSV containing a ``CRS,<EPSG>`` preamble, a declared camera-row count,\n    and ``# PhotoID,X,Y,Z,Omega,Phi,Kappa,r11,...,r33`` column names. Photo\n    rows may share a position. Identifiers must be unique unless the caller\n    explicitly uses original row identity for a position-only scenario.\nallow_duplicate_photo_ids : bool, default=False\n    Preserve repeated labels and every original position row for an explicit\n    nearest-camera scenario. Does not deduplicate, rename or select images.\ncrs_override : str or int, optional\n    Explicit interpretation of the numeric XY columns, never a coordinate\n    transformation or source edit. A different CRS requires evidence below.\ncrs_override_provenance : str, optional\n    Nonempty independent source/reason for an override, retained verbatim.\n\nReturns\n-------\ntuple\n    Photo DataFrame and metadata with source hash, declared/adopted CRS,\n    counts and rotation checks. Coordinates require a projected metre CRS.\n    Orthogonal matrices do not establish their camera/world convention.\n    Physical radiometry, timestamps, vertical datum and actual orthomosaic\n    contributors are not certified by reading this file.",
           "examples": [],
           "exports": [],
           "kind": "function",
@@ -22271,16 +22316,22 @@
               "default": "None",
               "kind": "keyword-only",
               "name": "crs_override_provenance"
+            },
+            {
+              "annotation": null,
+              "default": "False",
+              "kind": "keyword-only",
+              "name": "allow_duplicate_photo_ids"
             }
           ],
           "path": "spectralbridge.drone_view_geometry.read_metashape_camera_locations",
-          "signature": "read_metashape_camera_locations(path, *, crs_override=None, crs_override_provenance=None)",
+          "signature": "read_metashape_camera_locations(path, *, crs_override=None, crs_override_provenance=None, allow_duplicate_photo_ids=False)",
           "summary": "Read an explicit Metashape camera export without relabeling its source.",
           "summary_basis": "source docstring"
         }
       ],
       "path": "src/spectralbridge/drone_view_geometry.py",
-      "sha256": "bb16d584958be6c0493575090e1a81a8d57dbcc8b7b1bd7a148d4b4ab3e301ef"
+      "sha256": "49f65a8ca3678988dd9d82807a0a96cbcefffbf136d3e4ea2348094f4ccc9356"
     },
     {
       "area": "io",
@@ -27491,6 +27542,1264 @@
       ],
       "path": "src/spectralbridge/header_utils.py",
       "sha256": "c46bc9267d5d3d0d7af588857d6f5a7c90209c0dee3f6de09b31a6a6569b3c58"
+    },
+    {
+      "area": "utilities",
+      "constants": [],
+      "declared_exports": [],
+      "docstring": "Local and patch spectral consistency diagnostics for frozen HLS references.\n\nInspired by Zhang and Liu (2024), sections 3.1.1-3.1.2, DOI\n10.1016/j.isprsjprs.2024.02.018. This is a documented adaptation on seven direct\nNBAR bands and saved reference patches, without SLIC, fuzzy clustering or\nunmixing. No metric is a biological purity fraction or an acceptance cutoff.",
+      "export_expressions": [],
+      "imports": {
+        "ExitStack": "contextlib.ExitStack",
+        "Path": "pathlib.Path",
+        "Window": "rasterio.windows.Window",
+        "_sha": "spectralbridge.hls_references._sha",
+        "asdict": "dataclasses.asdict",
+        "dataclass": "dataclasses.dataclass",
+        "fmask_clear": "spectralbridge.hls_reference_screening.fmask_clear",
+        "scale_hls": "spectralbridge.hls_reference_screening.scale_hls",
+        "signature_sha256": "spectralbridge.bulk.provenance.signature_sha256",
+        "write_json_atomic": "spectralbridge.bulk.provenance.write_json_atomic",
+        "write_text_atomic": "spectralbridge.bulk.provenance.write_text_atomic"
+      },
+      "module": "spectralbridge.hls_homogeneity",
+      "objects": [
+        {
+          "attributes": [
+            {
+              "annotation": "int",
+              "default": "2",
+              "name": "radius_pixels"
+            },
+            {
+              "annotation": "float",
+              "default": "1.0",
+              "name": "sigma_pixels"
+            }
+          ],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Explicit spatial parameters in HLS pixels; no acceptance thresholds.",
+          "examples": [],
+          "exports": [],
+          "kind": "class",
+          "line": 32,
+          "methods": [
+            {
+              "docstring": "",
+              "line": 38,
+              "name": "validate",
+              "parameters": [],
+              "private": false,
+              "signature": "validate(self)"
+            }
+          ],
+          "name": "HomogeneityConfig",
+          "parameters": [],
+          "path": "spectralbridge.hls_homogeneity.HomogeneityConfig",
+          "signature": null,
+          "summary": "Explicit spatial parameters in HLS pixels; no acceptance thresholds.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Return a normalized, explicitly truncated spatial Gaussian kernel.",
+          "examples": [],
+          "exports": [],
+          "kind": "function",
+          "line": 49,
+          "methods": [],
+          "name": "gaussian_kernel",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": "None",
+              "kind": "positional-or-keyword",
+              "name": "config"
+            }
+          ],
+          "path": "spectralbridge.hls_homogeneity.gaussian_kernel",
+          "signature": "gaussian_kernel(config=None)",
+          "summary": "Return a normalized, explicitly truncated spatial Gaussian kernel.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "RMSD, spectral angle and relative vector magnitude, preserving signed data.\n\nAngle uses a stable half-angle formula. It is undefined for either zero\nvector. Relative brightness is (norm(spectrum)-norm(reference))/norm(reference)\nand is undefined for a zero reference. No epsilon substitutes missing values.",
+          "examples": [
+            "examples/plant_spectral_comparison.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 59,
+          "methods": [],
+          "name": "spectral_comparison",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "spectrum"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "reference"
+            }
+          ],
+          "path": "spectralbridge.hls_homogeneity.spectral_comparison",
+          "signature": "spectral_comparison(spectrum, reference)",
+          "summary": "RMSD, spectral angle and relative vector magnitude, preserving signed data.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Compare a central spectrum to QA/finite-mask-renormalized Gaussian means.\n\ncube is row x column x band in fractional reflectance; clear is its Boolean\nQA support. Inclusive RMSD follows the paper's smoothing convention; the\nprinted equation's root-sum form is also supplied as local_gaussian_l2.\nLeave-center-out references provide an additional self-influence sensitivity.\nAny unsupported score remains NaN; no valid neighbors never produces zero.",
+          "examples": [],
+          "exports": [],
+          "kind": "function",
+          "line": 90,
+          "methods": [],
+          "name": "neighborhood_consistency",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "cube"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "clear"
+            },
+            {
+              "annotation": null,
+              "default": "None",
+              "kind": "positional-or-keyword",
+              "name": "config"
+            }
+          ],
+          "path": "spectralbridge.hls_homogeneity.neighborhood_consistency",
+          "signature": "neighborhood_consistency(cube, clear, config=None)",
+          "summary": "Compare a central spectrum to QA/finite-mask-renormalized Gaussian means.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Same-reference, same-granule/year comparisons; no class-wide prototype.\n\nPatch AvgPI analogue is mean cosine similarity to the inclusive patch mean\n(not Pearson correlation). Singleton groups are unassessable. Individual\nangles/RMSDs use other retained pixels only, never the candidate itself.",
+          "examples": [],
+          "exports": [],
+          "kind": "function",
+          "line": 170,
+          "methods": [],
+          "name": "patch_consistency",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "table"
+            }
+          ],
+          "path": "spectralbridge.hls_homogeneity.patch_consistency",
+          "signature": "patch_consistency(table)",
+          "summary": "Same-reference, same-granule/year comparisons; no class-wide prototype.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "internal",
+          "classification_reason": "Private/compatibility/CLI module or implementation utility",
+          "docs_references": [],
+          "docstring": "",
+          "examples": [],
+          "exports": [],
+          "kind": "function",
+          "line": 215,
+          "methods": [],
+          "name": "_read_window",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "src"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "row"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "col"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "radius"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "fill"
+            }
+          ],
+          "path": "spectralbridge.hls_homogeneity._read_window",
+          "signature": "_read_window(src, row, col, radius, fill)",
+          "summary": "",
+          "summary_basis": "not documented"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Compute content-bound local metrics with bounded 5x5 raster reads.\n\nThe input and output retain every member. Source granules are read from the\nexisting manifest; no download, new label or spectral selection occurs.",
+          "examples": [],
+          "exports": [],
+          "kind": "function",
+          "line": 221,
+          "methods": [],
+          "name": "diagnose_hls_consistency",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "table"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "manifest"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "output"
+            },
+            {
+              "annotation": null,
+              "default": "None",
+              "kind": "positional-or-keyword",
+              "name": "config"
+            }
+          ],
+          "path": "spectralbridge.hls_homogeneity.diagnose_hls_consistency",
+          "signature": "diagnose_hls_consistency(table, manifest, output, config=None)",
+          "summary": "Compute content-bound local metrics with bounded 5x5 raster reads.",
+          "summary_basis": "source docstring"
+        }
+      ],
+      "path": "src/spectralbridge/hls_homogeneity.py",
+      "sha256": "dea7218d468b3a6d8a1af5c5a9a1aca207685260bdffedf60c3af54cf8edc515"
+    },
+    {
+      "area": "utilities",
+      "constants": [],
+      "declared_exports": [],
+      "docstring": "Seeded pixel purity index diagnostics for local HLS reference populations.\n\nPPI measures spectral extremeness in a specified population. It is not a cover\nfraction, a biological label check, or a field validation. Direct B1\u2013B7 NBAR\nreflectance is used without MNF, whitening, per-band scaling or clipping.",
+      "export_expressions": [],
+      "imports": {
+        "Integral": "numbers.Integral",
+        "Path": "pathlib.Path",
+        "asdict": "dataclasses.asdict",
+        "dataclass": "dataclasses.dataclass",
+        "signature_sha256": "spectralbridge.bulk.provenance.signature_sha256",
+        "write_json_atomic": "spectralbridge.bulk.provenance.write_json_atomic"
+      },
+      "module": "spectralbridge.hls_ppi",
+      "objects": [
+        {
+          "attributes": [
+            {
+              "annotation": "int",
+              "default": "10000",
+              "name": "iterations"
+            },
+            {
+              "annotation": "int",
+              "default": "0",
+              "name": "seed"
+            },
+            {
+              "annotation": "float",
+              "default": "0.0",
+              "name": "threshold"
+            },
+            {
+              "annotation": "int",
+              "default": "32",
+              "name": "projection_batch"
+            },
+            {
+              "annotation": "int",
+              "default": "4096",
+              "name": "row_batch"
+            },
+            {
+              "annotation": "int",
+              "default": "1000",
+              "name": "report_every"
+            }
+          ],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Explicit projection settings; threshold is in fractional reflectance units.",
+          "examples": [],
+          "exports": [],
+          "kind": "class",
+          "line": 20,
+          "methods": [
+            {
+              "docstring": "",
+              "line": 30,
+              "name": "validate",
+              "parameters": [],
+              "private": false,
+              "signature": "validate(self)"
+            }
+          ],
+          "name": "PPIConfig",
+          "parameters": [],
+          "path": "spectralbridge.hls_ppi.PPIConfig",
+          "signature": null,
+          "summary": "Explicit projection settings; threshold is in fractional reflectance units.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Count random-direction extrema with all ties and at most one hit per direction.\n\nParameters\n----------\nspectra : array-like\n    Finite observations-by-bands data in one common unit system.\nconfig : PPIConfig, optional\n    Local PCG64 seed, projection count and absolute extreme-distance threshold.\nprogress : callable, optional\n    Called with completed and total projection counts at report boundaries.\n\nReturns\n-------\ndict\n    Counts, effective iteration count, status and convergence records. A\n    constant population or fewer than two observations is unassessable.\n\nNotes\n-----\nUnit vectors are normalized independent Gaussian draws (uniform spherical\ndirections). Each projection flags observations at or within threshold of\neither end. All exact ties count; overlapping tails count once. Zero-range\nprojections are skipped, not interpreted as all observations being pure.\nTemporary projection storage is bounded by row_batch * projection_batch.\nNo acceptance threshold or automatic convergence claim is supplied.",
+          "examples": [],
+          "exports": [],
+          "kind": "function",
+          "line": 45,
+          "methods": [],
+          "name": "pixel_purity_index",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "spectra"
+            },
+            {
+              "annotation": null,
+              "default": "None",
+              "kind": "positional-or-keyword",
+              "name": "config"
+            },
+            {
+              "annotation": null,
+              "default": "None",
+              "kind": "positional-or-keyword",
+              "name": "progress"
+            }
+          ],
+          "path": "spectralbridge.hls_ppi.pixel_purity_index",
+          "signature": "pixel_purity_index(spectra, config=None, progress=None)",
+          "summary": "Count random-direction extrema with all ties and at most one hit per direction.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Append PPI evidence without changing reference membership or review decisions.\n\nThe comparison population is unique, finite, core/context-QA- and date-valid\ncells in the enumerated reference contexts of each selected HLS granule.\nCover, category, human acceptance and PPI never select this background.\nPer-granule checkpoints reuse verified projection counts on restart.",
+          "examples": [],
+          "exports": [],
+          "kind": "function",
+          "line": 178,
+          "methods": [],
+          "name": "diagnose_hls_ppi",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "selected"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "audit"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "granules"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "config"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "read_spectra"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "output"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "identity"
+            }
+          ],
+          "path": "spectralbridge.hls_ppi.diagnose_hls_ppi",
+          "signature": "diagnose_hls_ppi(selected, audit, granules, config, read_spectra, output, identity)",
+          "summary": "Append PPI evidence without changing reference membership or review decisions.",
+          "summary_basis": "source docstring"
+        }
+      ],
+      "path": "src/spectralbridge/hls_ppi.py",
+      "sha256": "900016273db86ab97aa64a0a59c13c6f4ea01aa6c8d0edf32a9998f53c911826"
+    },
+    {
+      "area": "utilities",
+      "constants": [],
+      "declared_exports": [],
+      "docstring": "Explicit human review records for AI-assisted HLS reference proposals.\n\nReviewer identity and decisions are supplied by people; this module neither\ncreates approvals nor treats visual acceptance as measured material purity.",
+      "export_expressions": [],
+      "imports": {
+        "Path": "pathlib.Path",
+        "_sha": "spectralbridge.hls_references._sha",
+        "date": "datetime.date"
+      },
+      "module": "spectralbridge.hls_reference_review",
+      "objects": [
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Build an editable template; every decision starts pending.",
+          "examples": [
+            "examples/publication_figures/build_landsat_pixel_review_pdfs.py",
+            "examples/publication_figures/landsat_design_audit.py",
+            "examples/publication_figures/landsat_evergreen_pointcloud.py",
+            "examples/publication_figures/landsat_hls_reference_expansion.py",
+            "examples/publication_figures/landsat_hls_sampling_batch.py",
+            "examples/publication_figures/landsat_regional_candidates.py",
+            "examples/publication_figures/landsat_seasonal_archive.py",
+            "examples/publication_figures/landsat_spatial_expansion.py",
+            "examples/publication_figures/landsat_structural_reference.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 30,
+          "methods": [],
+          "name": "proposals",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "table"
+            }
+          ],
+          "path": "spectralbridge.hls_reference_review.proposals",
+          "signature": "proposals(table)",
+          "summary": "Build an editable template; every decision starts pending.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Validate recorded decisions against exact current proposals; never relabel.",
+          "examples": [],
+          "exports": [],
+          "kind": "function",
+          "line": 39,
+          "methods": [],
+          "name": "apply_review",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "table"
+            },
+            {
+              "annotation": null,
+              "default": "None",
+              "kind": "positional-or-keyword",
+              "name": "review_path"
+            }
+          ],
+          "path": "spectralbridge.hls_reference_review.apply_review",
+          "signature": "apply_review(table, review_path=None)",
+          "summary": "Validate recorded decisions against exact current proposals; never relabel.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Copy the verified run's blank template without overwriting reviewer work.",
+          "examples": [],
+          "exports": [],
+          "kind": "function",
+          "line": 115,
+          "methods": [],
+          "name": "export_template",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "run_directory"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "destination"
+            }
+          ],
+          "path": "spectralbridge.hls_reference_review.export_template",
+          "signature": "export_template(run_directory, destination)",
+          "summary": "Copy the verified run's blank template without overwriting reviewer work.",
+          "summary_basis": "source docstring"
+        }
+      ],
+      "path": "src/spectralbridge/hls_reference_review.py",
+      "sha256": "7b75dd891dcad70c55171d8f346e989e2ec2bc00e7336d79ad94e193abc9bc0f"
+    },
+    {
+      "area": "utilities",
+      "constants": [],
+      "declared_exports": [],
+      "docstring": "Numerical contracts shared by historical and agent-free HLS screening.",
+      "export_expressions": [],
+      "imports": {
+        "box": "shapely.box"
+      },
+      "module": "spectralbridge.hls_reference_screening",
+      "objects": [
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "HLS v2 lower six flags; reject high AOT, preserve climatology flag.",
+          "examples": [
+            "examples/publication_figures/landsat_hls_reference_rebuild.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 7,
+          "methods": [],
+          "name": "fmask_clear",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "values"
+            }
+          ],
+          "path": "spectralbridge.hls_reference_screening.fmask_clear",
+          "signature": "fmask_clear(values)",
+          "summary": "HLS v2 lower six flags; reject high AOT, preserve climatology flag.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "",
+          "examples": [
+            "examples/publication_figures/landsat_hls_reference_rebuild.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 14,
+          "methods": [],
+          "name": "scale_hls",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "values"
+            }
+          ],
+          "path": "spectralbridge.hls_reference_screening.scale_hls",
+          "signature": "scale_hls(values)",
+          "summary": "",
+          "summary_basis": "not documented"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Full 4x4 support of cubic convolution on the frozen native source lattice.\n\nValid for same-UTM, same-phase native Landsat scenes only. Unlike weighted\nfractions, this conservative area diagnostic never cancels negative weights.",
+          "examples": [
+            "examples/publication_figures/build_landsat_pixel_review_pdfs.py",
+            "examples/publication_figures/landsat_hls_reference_rebuild.py",
+            "examples/publication_figures/prepare_landsat_pixel_review.py",
+            "examples/publication_figures/prepare_landsat_review_summary.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 19,
+          "methods": [],
+          "name": "source_kernel",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "x"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "y"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "anchor"
+            }
+          ],
+          "path": "spectralbridge.hls_reference_screening.source_kernel",
+          "signature": "source_kernel(x, y, anchor)",
+          "summary": "Full 4x4 support of cubic convolution on the frozen native source lattice.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Exact 1 m bin area for axis-aligned, integral footprints; outside unknown.",
+          "examples": [
+            "examples/publication_figures/landsat_hls_reference_rebuild.py",
+            "examples/publication_figures/prepare_landsat_pixel_review.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 37,
+          "methods": [],
+          "name": "structural_fraction",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "grid"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "geometry"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "anchor"
+            }
+          ],
+          "path": "spectralbridge.hls_reference_screening.structural_fraction",
+          "signature": "structural_fraction(grid, geometry, anchor)",
+          "summary": "Exact 1 m bin area for axis-aligned, integral footprints; outside unknown.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "",
+          "examples": [
+            "examples/publication_figures/landsat_hls_reference_rebuild.py",
+            "examples/publication_figures/prepare_landsat_pixel_review.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 54,
+          "methods": [],
+          "name": "photo_fraction",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "target"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "geometry"
+            }
+          ],
+          "path": "spectralbridge.hls_reference_screening.photo_fraction",
+          "signature": "photo_fraction(target, geometry)",
+          "summary": "",
+          "summary_basis": "not documented"
+        }
+      ],
+      "path": "src/spectralbridge/hls_reference_screening.py",
+      "sha256": "fdbafaadc758a92e546040aa14620cfd784a2add5c4998da6354c883dcc0fd91"
+    },
+    {
+      "area": "utilities",
+      "constants": [],
+      "declared_exports": [],
+      "docstring": "Run local HLS reference screening from frozen, explicit inputs.\n\nRun ``python -m spectralbridge.hls_references --help``. No AI service, catalogue\nsearch, biological interpretation or spectral-based reference selection occurs.",
+      "export_expressions": [],
+      "imports": {
+        "ExitStack": "contextlib.ExitStack",
+        "PPIConfig": "spectralbridge.hls_ppi.PPIConfig",
+        "Path": "pathlib.Path",
+        "Window": "rasterio.windows.Window",
+        "apply_review": "spectralbridge.hls_reference_review.apply_review",
+        "box": "shapely.box",
+        "date": "datetime.date",
+        "diagnose_hls_ppi": "spectralbridge.hls_ppi.diagnose_hls_ppi",
+        "export_template": "spectralbridge.hls_reference_review.export_template",
+        "fmask_clear": "spectralbridge.hls_reference_screening.fmask_clear",
+        "photo_fraction": "spectralbridge.hls_reference_screening.photo_fraction",
+        "proposals": "spectralbridge.hls_reference_review.proposals",
+        "scale_hls": "spectralbridge.hls_reference_screening.scale_hls",
+        "shape": "shapely.geometry.shape",
+        "signature_sha256": "spectralbridge.bulk.provenance.signature_sha256",
+        "source_kernel": "spectralbridge.hls_reference_screening.source_kernel",
+        "structural_fraction": "spectralbridge.hls_reference_screening.structural_fraction",
+        "write_json_atomic": "spectralbridge.bulk.provenance.write_json_atomic",
+        "write_text_atomic": "spectralbridge.bulk.provenance.write_text_atomic"
+      },
+      "module": "spectralbridge.hls_references",
+      "objects": [
+        {
+          "attributes": [],
+          "audience": "internal",
+          "classification_reason": "Private/compatibility/CLI module or implementation utility",
+          "docs_references": [],
+          "docstring": "",
+          "examples": [
+            "examples/audit_aop_drone_translation.py",
+            "examples/audit_translation_scale_chain.py",
+            "examples/brdf_benefit_aop.py",
+            "examples/brdf_benefit_aop_control.py",
+            "examples/brdf_benefit_drone.py",
+            "examples/brdf_benefit_hls.py",
+            "examples/build_brdf_benefit_report.py",
+            "examples/build_drone_mask_pft_pdf_report.py",
+            "examples/build_physical_aop_translation_registry.py",
+            "examples/compare_drone_mask_pft_information.py",
+            "examples/drone_apply_conservative_refits.py",
+            "examples/drone_conservative_shade_translation_trial.py",
+            "examples/drone_lighter_shade_sensitivity.py",
+            "examples/drone_shade_excluded_refit.py",
+            "examples/drone_shade_mask_preview.py",
+            "examples/drone_shade_refit_summary.py",
+            "examples/fetch_aop_translation_headers.py",
+            "examples/manuscript_synthesis/build_figure.py",
+            "examples/manuscript_synthesis/figure_data.py",
+            "examples/manuscript_synthesis/validate_data.py",
+            "examples/publication_figures/build_landsat_pixel_review_pdfs.py",
+            "examples/publication_figures/landsat_design_audit.py",
+            "examples/publication_figures/landsat_evergreen_epochs.py",
+            "examples/publication_figures/landsat_evergreen_pointcloud.py",
+            "examples/publication_figures/landsat_evergreen_review_board.py",
+            "examples/publication_figures/landsat_evergreen_shortlist.py",
+            "examples/publication_figures/landsat_exploratory_pft_tests.py",
+            "examples/publication_figures/landsat_hls_method_comparison.py",
+            "examples/publication_figures/landsat_hls_pft_tests.py",
+            "examples/publication_figures/landsat_hls_power_analysis.py",
+            "examples/publication_figures/landsat_hls_power_planning.py",
+            "examples/publication_figures/landsat_hls_power_reference_build.py",
+            "examples/publication_figures/landsat_hls_reference_expansion.py",
+            "examples/publication_figures/landsat_hls_reference_rebuild.py",
+            "examples/publication_figures/landsat_hls_sampling_batch.py",
+            "examples/publication_figures/landsat_photo_annotation.py",
+            "examples/publication_figures/landsat_purity_audit.py",
+            "examples/publication_figures/landsat_regional_candidates.py",
+            "examples/publication_figures/landsat_seasonal_archive.py",
+            "examples/publication_figures/landsat_spatial_expansion.py",
+            "examples/publication_figures/landsat_structural_reference.py",
+            "examples/publication_figures/prepare_landsat_pixel_review.py",
+            "examples/publication_figures/prepare_landsat_review_summary.py",
+            "examples/publication_figures/refresh_figure_4_hls_expansion.py",
+            "examples/publication_figures/validate_figures.py",
+            "examples/run_shade_masked_drone_translations.py",
+            "examples/run_unmasked_drone_translation_null.py",
+            "examples/spectral_library_analytics_results.py",
+            "examples/summarize_brdf_benefit.py",
+            "examples/summarize_drone_mask_pft_information.py",
+            "examples/upload_shade_masked_drone_translations.py",
+            "examples/upload_unmasked_drone_translation_null.py",
+            "examples/validate_spectral_library_analytics.py",
+            "examples/verify_brdf_benefit_audit.py",
+            "examples/verify_drone_refitted_products.py",
+            "examples/verify_unmasked_drone_translation_null.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 49,
+          "methods": [],
+          "name": "_sha",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "path"
+            }
+          ],
+          "path": "spectralbridge.hls_references._sha",
+          "signature": "_sha(path)",
+          "summary": "",
+          "summary_basis": "not documented"
+        },
+        {
+          "attributes": [],
+          "audience": "internal",
+          "classification_reason": "Private/compatibility/CLI module or implementation utility",
+          "docs_references": [],
+          "docstring": "",
+          "examples": [
+            "examples/publication_figures/build_spectral_library_figures.py",
+            "examples/publication_figures/drone_library_evidence.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 57,
+          "methods": [],
+          "name": "_load",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "manifest"
+            }
+          ],
+          "path": "spectralbridge.hls_references._load",
+          "signature": "_load(manifest)",
+          "summary": "",
+          "summary_basis": "not documented"
+        },
+        {
+          "attributes": [],
+          "audience": "internal",
+          "classification_reason": "Private/compatibility/CLI module or implementation utility",
+          "docs_references": [],
+          "docstring": "Whole cells inside the historical 240 m reference context.",
+          "examples": [
+            "examples/brdf_benefit_hls.py",
+            "examples/manuscript_synthesis/validate_data.py",
+            "examples/publication_figures/landsat_evergreen_shortlist.py",
+            "examples/publication_figures/landsat_hls_power_reference_build.py",
+            "examples/publication_figures/landsat_hls_reference_expansion.py",
+            "examples/publication_figures/landsat_hls_reference_rebuild.py",
+            "examples/publication_figures/landsat_purity_audit.py",
+            "examples/publication_figures/landsat_spatial_expansion.py",
+            "examples/publication_figures/prepare_landsat_pixel_review.py",
+            "examples/publication_figures/refresh_figure_4_hls_expansion.py",
+            "examples/verify_brdf_benefit_audit.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 126,
+          "methods": [],
+          "name": "_cells",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "ref"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "transform"
+            }
+          ],
+          "path": "spectralbridge.hls_references._cells",
+          "signature": "_cells(ref, transform)",
+          "summary": "Whole cells inside the historical 240 m reference context.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "internal",
+          "classification_reason": "Private/compatibility/CLI module or implementation utility",
+          "docs_references": [],
+          "docstring": "",
+          "examples": [
+            "examples/brdf_benefit_aop.py",
+            "examples/brdf_benefit_statistics.py",
+            "examples/build_physical_aop_translation_registry.py",
+            "examples/compare_drone_mask_pft_information.py",
+            "examples/fetch_aop_translation_headers.py",
+            "examples/pft_method_audit.py",
+            "examples/publication_figures/build_spectral_library_figures.py",
+            "examples/publication_figures/drone_library_evidence.py",
+            "examples/publication_figures/figure_data.py",
+            "examples/publication_figures/landsat_design_audit.py",
+            "examples/publication_figures/landsat_evergreen_shortlist.py",
+            "examples/publication_figures/landsat_hls_power_analysis.py",
+            "examples/publication_figures/landsat_hls_power_planning.py",
+            "examples/publication_figures/landsat_hls_power_reference_build.py",
+            "examples/publication_figures/landsat_hls_reference_expansion.py",
+            "examples/publication_figures/landsat_hls_reference_rebuild.py",
+            "examples/publication_figures/landsat_photo_annotation.py",
+            "examples/publication_figures/landsat_purity_audit.py",
+            "examples/publication_figures/landsat_spatial_expansion.py",
+            "examples/publication_figures/prepare_landsat_pixel_review.py",
+            "examples/publication_figures/prepare_landsat_review_summary.py",
+            "examples/publication_figures/validate_figures.py",
+            "examples/researcher_pft_statistics.py",
+            "examples/sensor_pft_transfer.py",
+            "examples/verify_brdf_benefit_audit.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 191,
+          "methods": [],
+          "name": "_audit",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "ref"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "cell"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "item"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "qa"
+            }
+          ],
+          "path": "spectralbridge.hls_references._audit",
+          "signature": "_audit(ref, cell, item, qa)",
+          "summary": "",
+          "summary_basis": "not documented"
+        },
+        {
+          "attributes": [],
+          "audience": "internal",
+          "classification_reason": "Private/compatibility/CLI module or implementation utility",
+          "docs_references": [],
+          "docstring": "Sample seven decoded bands using the same strict QA-grid contract.",
+          "examples": [],
+          "exports": [],
+          "kind": "function",
+          "line": 231,
+          "methods": [],
+          "name": "_read_spectra",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "item"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "rows"
+            }
+          ],
+          "path": "spectralbridge.hls_references._read_spectra",
+          "signature": "_read_spectra(item, rows)",
+          "summary": "Sample seven decoded bands using the same strict QA-grid contract.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "advanced",
+          "classification_reason": "Direct module API; no package-level stability guarantee",
+          "docs_references": [],
+          "docstring": "Screen frozen local inputs; return a content-verified completed-run manifest.",
+          "examples": [
+            "examples/audit_aop_drone_translation.py",
+            "examples/audit_translation_scale_chain.py",
+            "examples/brdf_benefit_aop.py",
+            "examples/brdf_benefit_aop_control.py",
+            "examples/brdf_benefit_drone.py",
+            "examples/brdf_benefit_hls.py",
+            "examples/brdf_benefit_statistics.py",
+            "examples/build_brdf_benefit_report.py",
+            "examples/build_drone_mask_pft_pdf_report.py",
+            "examples/build_physical_aop_translation_registry.py",
+            "examples/compare_drone_mask_pft_information.py",
+            "examples/drone_apply_conservative_refits.py",
+            "examples/drone_conservative_shade_translation_trial.py",
+            "examples/drone_lighter_shade_sensitivity.py",
+            "examples/drone_shade_excluded_refit.py",
+            "examples/drone_shade_mask_preview.py",
+            "examples/drone_shade_refit_summary.py",
+            "examples/fetch_aop_translation_headers.py",
+            "examples/manuscript_synthesis/validate_rebuild.py",
+            "examples/mesma_readiness.py",
+            "examples/pft_method_audit.py",
+            "examples/plant_pft_statistics.py",
+            "examples/plant_quantile_overlays.py",
+            "examples/plant_spectral_atlas.py",
+            "examples/plant_spectral_comparison.py",
+            "examples/plant_spectral_pfts.py",
+            "examples/plant_spectral_quantiles.py",
+            "examples/plant_spectral_regions.py",
+            "examples/plant_spectral_years.py",
+            "examples/publication_figures/build_landsat_pixel_review_pdfs.py",
+            "examples/publication_figures/build_spectral_library_figures.py",
+            "examples/publication_figures/drone_library_evidence.py",
+            "examples/publication_figures/figure_data.py",
+            "examples/publication_figures/landsat_design_audit.py",
+            "examples/publication_figures/landsat_evergreen_epochs.py",
+            "examples/publication_figures/landsat_evergreen_pointcloud.py",
+            "examples/publication_figures/landsat_exploratory_pft_tests.py",
+            "examples/publication_figures/landsat_hls_method_comparison.py",
+            "examples/publication_figures/landsat_hls_pft_tests.py",
+            "examples/publication_figures/landsat_hls_power_analysis.py",
+            "examples/publication_figures/landsat_hls_power_lidar.py",
+            "examples/publication_figures/landsat_hls_power_planning.py",
+            "examples/publication_figures/landsat_hls_reference_expansion.py",
+            "examples/publication_figures/landsat_photo_annotation.py",
+            "examples/publication_figures/landsat_regional_candidates.py",
+            "examples/publication_figures/landsat_seasonal_archive.py",
+            "examples/publication_figures/landsat_spatial_expansion.py",
+            "examples/publication_figures/landsat_structural_reference.py",
+            "examples/publication_figures/prepare_landsat_pixel_review.py",
+            "examples/publication_figures/prepare_landsat_review_summary.py",
+            "examples/publication_figures/refresh_figure_4_hls_expansion.py",
+            "examples/release_candidate_smoke.py",
+            "examples/researcher_evidence_validation.py",
+            "examples/researcher_pft_information.py",
+            "examples/researcher_pft_statistics.py",
+            "examples/run_drone_pipeline.py",
+            "examples/run_neon_pipeline.py",
+            "examples/run_shade_masked_drone_translations.py",
+            "examples/run_unmasked_drone_translation_null.py",
+            "examples/scientific_workflows_offline.py",
+            "examples/sensor_pft_transfer.py",
+            "examples/spectral_library_analytics.py",
+            "examples/spectral_library_analytics_results.py",
+            "examples/summarize_brdf_benefit.py",
+            "examples/summarize_drone_mask_pft_information.py",
+            "examples/upload_shade_masked_drone_translations.py",
+            "examples/upload_unmasked_drone_translation_null.py",
+            "examples/verify_brdf_benefit_audit.py",
+            "examples/verify_drone_refitted_products.py",
+            "examples/verify_unmasked_drone_translation_null.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 251,
+          "methods": [],
+          "name": "run",
+          "parameters": [
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "manifest"
+            },
+            {
+              "annotation": null,
+              "default": null,
+              "kind": "positional-or-keyword",
+              "name": "output"
+            },
+            {
+              "annotation": null,
+              "default": "None",
+              "kind": "positional-or-keyword",
+              "name": "review_decisions"
+            },
+            {
+              "annotation": null,
+              "default": "None",
+              "kind": "positional-or-keyword",
+              "name": "ppi_config"
+            }
+          ],
+          "path": "spectralbridge.hls_references.run",
+          "signature": "run(manifest, output, review_decisions=None, ppi_config=None)",
+          "summary": "Screen frozen local inputs; return a content-verified completed-run manifest.",
+          "summary_basis": "source docstring"
+        },
+        {
+          "attributes": [],
+          "audience": "internal",
+          "classification_reason": "Private/compatibility/CLI module or implementation utility",
+          "docs_references": [],
+          "docstring": "",
+          "examples": [
+            "examples/audit_aop_drone_translation.py",
+            "examples/audit_translation_scale_chain.py",
+            "examples/brdf_benefit_aop.py",
+            "examples/brdf_benefit_aop_control.py",
+            "examples/brdf_benefit_drone.py",
+            "examples/brdf_benefit_hls.py",
+            "examples/brdf_benefit_statistics.py",
+            "examples/build_brdf_benefit_report.py",
+            "examples/build_drone_mask_pft_pdf_report.py",
+            "examples/build_physical_aop_translation_registry.py",
+            "examples/compare_drone_mask_pft_information.py",
+            "examples/drone_apply_conservative_refits.py",
+            "examples/drone_conservative_shade_translation_trial.py",
+            "examples/drone_lighter_shade_sensitivity.py",
+            "examples/drone_shade_excluded_refit.py",
+            "examples/drone_shade_mask_preview.py",
+            "examples/drone_shade_refit_summary.py",
+            "examples/evaluate_quantile_matches.py",
+            "examples/fetch_aop_translation_headers.py",
+            "examples/first_example.py",
+            "examples/manuscript_synthesis/build_figure.py",
+            "examples/manuscript_synthesis/figure_data.py",
+            "examples/manuscript_synthesis/palette.py",
+            "examples/manuscript_synthesis/validate_data.py",
+            "examples/manuscript_synthesis/validate_export.py",
+            "examples/manuscript_synthesis/validate_rebuild.py",
+            "examples/manuscript_synthesis/write_caption.py",
+            "examples/mesma_readiness.py",
+            "examples/pft_method_audit.py",
+            "examples/plant_pft_statistics.py",
+            "examples/plant_quantile_overlays.py",
+            "examples/plant_spectral_atlas.py",
+            "examples/plant_spectral_comparison.py",
+            "examples/plant_spectral_pfts.py",
+            "examples/plant_spectral_quantiles.py",
+            "examples/plant_spectral_regions.py",
+            "examples/plant_spectral_years.py",
+            "examples/publication_figures/build_landsat_pixel_review_pdfs.py",
+            "examples/publication_figures/build_spectral_library_figures.py",
+            "examples/publication_figures/drone_library_evidence.py",
+            "examples/publication_figures/landsat_design_audit.py",
+            "examples/publication_figures/landsat_evergreen_epochs.py",
+            "examples/publication_figures/landsat_evergreen_pointcloud.py",
+            "examples/publication_figures/landsat_evergreen_review_board.py",
+            "examples/publication_figures/landsat_evergreen_shortlist.py",
+            "examples/publication_figures/landsat_exploratory_pft_tests.py",
+            "examples/publication_figures/landsat_hls_method_comparison.py",
+            "examples/publication_figures/landsat_hls_pft_tests.py",
+            "examples/publication_figures/landsat_hls_power_analysis.py",
+            "examples/publication_figures/landsat_hls_power_lidar.py",
+            "examples/publication_figures/landsat_hls_power_planning.py",
+            "examples/publication_figures/landsat_hls_power_reference_batch2.py",
+            "examples/publication_figures/landsat_hls_power_reference_build.py",
+            "examples/publication_figures/landsat_hls_reference_expansion.py",
+            "examples/publication_figures/landsat_hls_reference_rebuild.py",
+            "examples/publication_figures/landsat_hls_sampling_batch.py",
+            "examples/publication_figures/landsat_pft_panel.py",
+            "examples/publication_figures/landsat_photo_annotation.py",
+            "examples/publication_figures/landsat_purity_audit.py",
+            "examples/publication_figures/landsat_regional_candidates.py",
+            "examples/publication_figures/landsat_seasonal_archive.py",
+            "examples/publication_figures/landsat_spatial_expansion.py",
+            "examples/publication_figures/landsat_structural_reference.py",
+            "examples/publication_figures/prepare_landsat_pixel_review.py",
+            "examples/publication_figures/prepare_landsat_review_summary.py",
+            "examples/publication_figures/refresh_figure_4_hls_expansion.py",
+            "examples/publication_figures/validate_figures.py",
+            "examples/real_landsat_validation.py",
+            "examples/release_candidate_smoke.py",
+            "examples/researcher_evidence_validation.py",
+            "examples/researcher_pft_information.py",
+            "examples/researcher_pft_statistics.py",
+            "examples/run_drone_pipeline.py",
+            "examples/run_neon_pipeline.py",
+            "examples/run_shade_masked_drone_translations.py",
+            "examples/run_unmasked_drone_translation_null.py",
+            "examples/scientific_workflows_offline.py",
+            "examples/sensor_pft_transfer.py",
+            "examples/spectral_library_analytics.py",
+            "examples/spectral_library_analytics_results.py",
+            "examples/spectral_library_methods.py",
+            "examples/summarize_brdf_benefit.py",
+            "examples/summarize_drone_mask_pft_information.py",
+            "examples/upload_shade_masked_drone_translations.py",
+            "examples/upload_unmasked_drone_translation_null.py",
+            "examples/validate_spectral_library_analytics.py",
+            "examples/verify_brdf_benefit_audit.py",
+            "examples/verify_drone_refitted_products.py",
+            "examples/verify_unmasked_drone_translation_null.py"
+          ],
+          "exports": [],
+          "kind": "function",
+          "line": 463,
+          "methods": [],
+          "name": "main",
+          "parameters": [],
+          "path": "spectralbridge.hls_references.main",
+          "signature": "main()",
+          "summary": "",
+          "summary_basis": "not documented"
+        }
+      ],
+      "path": "src/spectralbridge/hls_references.py",
+      "sha256": "bce93f1c8cb420ae984c3fec0d4b68733bf7ea9600bfa67e71acc062b794008d"
     },
     {
       "area": "utilities",
@@ -40868,7 +42177,7 @@
           "audience": "public",
           "classification_reason": "Explicit package/subpackage export",
           "docs_references": [],
-          "docstring": "Run the drone pipeline from local HDF5 or reflectance TIFF sources.\n\nParameters\n----------\ninput_h5_dir : str | Path\n    Existing local supported HDF5/TIFF file or directory; discovery recurses through source packages.\npolygon_path : str | Path | None, default=None\n    Existing polygon vector dataset for extraction; coordinates are handled by the established polygon workflow.\noutput_dir : str | Path, default='.'\n    Directory for generated products; bulk outputs must be outside the read-only input tree.\napply_topo : bool, default=True\n    Request topographic correction with verified physical radiometry and required terrain/solar geometry. Applied status is not independent physical validation.\napply_brdf : bool, default=True\n    Request BRDF correction with verified radiometry and supported angular rank, conditioning and predictions. Unsupported requests are scientifically blocked; False explicitly records NOT_REQUESTED.\nuse_ndvi_brdf_bins : bool, default=False\n    Opt into the existing NDVI-stratified BRDF fitting behavior rather than the default fit.\napply_brightness_adjustment : bool, default=False\n    Opt into the established brightness adjustment; does not change the packaged coefficients.\nradiometry : dict[str, Any] | None, default=None\n    Authoritative affine record or verified typed source encoding. Embedded declarations, checksum-bound sidecars and exact known source fingerprints are recognized automatically; value ranges and identity TIFF scale tags are insufficient. Source H5 records remain immutable; provide different flight calibrations in separate calls.\noverwrite : bool, default=False\n    Replace existing requested products; False preserves reusable products or rejects a conflicting destination.\ntiff_wavelengths_nm : Sequence[float] | np.ndarray | None, default=None\n    Explicit per-band center wavelengths in nanometers for TIFF inputs lacking embedded spectral metadata; must match band order/count.\ntiff_fwhm_nm : Sequence[float] | np.ndarray | None, default=None\n    Per-band full widths at half maximum in nanometers, aligned with TIFF bands; None uses supported metadata.\ntiff_solar_zenith_deg : float | None, default=None\n    Explicit TIFF solar zenith in degrees when valid embedded metadata are unavailable.\ntiff_solar_azimuth_deg : float | None, default=None\n    Explicit TIFF solar azimuth in degrees when valid embedded metadata are unavailable.\ntiff_sensor_zenith_deg : float | None, default=None\n    Explicit TIFF view zenith in degrees when valid embedded metadata are unavailable.\ntiff_sensor_azimuth_deg : float | None, default=None\n    Explicit TIFF view azimuth in degrees when valid embedded metadata are unavailable.\ndrone_manifest_path : str | Path | None, default=None\n    Existing flight manifest providing acquisition identity/time; None uses supported discovery or embedded metadata.\ndrone_manifest_timezone : str | None, default='UTC'\n    Timezone used to interpret manifest acquisition times; the default is UTC.\nrequire_solar_geometry : bool, default=True\n    Require scientifically usable solar geometry before correction rather than silently proceeding without it.\nextraction_mode : str | None, default=None\n    'full' writes pixel Parquet, 'polygon' requires polygons; None preserves the entry point's documented default extraction behavior.\nparquet_chunk_size : int, default=2048\n    Positive pixel/window processing budget for bounded extraction; the default and interpretation follow the selected producer.\nmerge_extractions : bool, default=False\n    Explicit opt-in to legacy campaign-wide pixel-table merging; normal bulk consumers use separate completed flights.\napply_translation : bool, default=False\n    Create separate Landsat-like application products using the reviewed coefficient registry; does not overwrite corrected native MicaSense.\ntranslation_coefficients : str | Path | None, default=None\n    Optional reviewed registry JSON path; None uses the packaged static coefficient set.\ntranslation_weighting : str | None, default=None\n    Optional reviewed weighting selection; normal production uses the predetermined site-balanced weighting.\ntranslation_strict : bool, default=False\n    Treat unsupported/flagged translation conditions as blocking rather than returning the configured non-strict status.\nlandsat_qa : bool, default=False\n    Enable actual Landsat comparison QA for translated products; requires apply_translation=True and appropriate data/dependencies.\nlandsat_product : str | Path | None, default=None\n    Optional existing actual Landsat product for independent comparison; None permits the documented search path.\nlandsat_search_days : int, default=16\n    Nonnegative acquisition-date search radius in days for actual Landsat comparison.\ncomparison_neon_product : str | Path | None, default=None\n    Optional independent NEON product for common-support comparison QA.\nraise_on_incomplete : bool, default=True\n    Raise DronePipelineIncompleteError when flights fail or are scientifically blocked; its results attribute retains structured status.\nbrightness_calibration : dict or path, optional\n    Reviewed per-flight gain/offset JSON bound to source SHA-256 and wavelengths. Composes source decoding once; original source bytes are unchanged.\ncamera_geometry : dict, optional\n    Explicit camera CSV, same-grid surface, assignment policy, height datum and provenance. Nearest-camera scenarios require acknowledgement and remain labelled as assumptions.\nprocessing_mask : dict, optional\n    Same-grid categorical exclusion mask with explicit keep value/codes and provenance; applies to fitting and application without changing source pixels.\ntranslation_target_sensors : sequence of str, optional\n    Explicit complete target subset from the reviewed translation registry.\ntranslation_naming_style : str, default='legacy'\n    Existing legacy or opt-in MicaSense delivery naming helper.\ntranslation_output_scale_factor : float, default=1.0\n    Positive storage multiplier for translated fractional reflectance; physical units remain explicit in headers.\nsolar_qa_timezone : str | None, default=None\n    Optional timezone override for solar-geometry QA; None follows the existing metadata/timezone resolution.\n\nReturns\n-------\ndict[str, Any]\n    Per-flight processed/reused/failed/blocked outcomes and QA/output paths; incomplete runs normally raise with this payload attached.\n\nRaises\n------\nDroneCorrectionUnavailableError\n    If scientifically required correction inputs cannot be validated.\nDronePipelineIncompleteError\n    If any requested flight is incomplete and raise_on_incomplete is True; inspect the attached results.\nValueError\n    If the supplied options, dimensions, support or provenance violate the input contract.\n\nNotes\n-----\n``extraction_mode=\"full\"`` writes a full-pixel Parquet table from the\ncorrected drone ENVI product. ``\"polygon\"`` uses ``polygon_path`` and the\nexisting polygon extraction path. The default preserves historical\nbehavior: polygon mode when polygons are supplied, otherwise QA-only.\nPer-flight extraction products remain separate by default;\n``merge_extractions=True`` opts into legacy campaign-wide pixel-table\nmaterialization. Bulk analysis does not require that merge.\nTranslation is opt-in and consumes a versioned packaged registry by default,\nor an explicitly supplied reviewed bulk artifact. The predetermined\nproduction weighting is site-balanced. It creates separate Landsat-like\nproducts; corrected native MicaSense is never overwritten.\nBy default an incomplete run raises :class:`DronePipelineIncompleteError`\nwith the structured result available as ``exc.results``.\n\nSee Also\n--------\nspectralbridge.pipelines.pipeline.process_one_flightline : Related source-derived API contract.\n\nExamples\n--------\nRequires an existing supported source tree with usable spectral/spatial/solar metadata. Choose a separate output directory.\n\n>>> from spectralbridge import run_drone_pipeline\n>>> result = run_drone_pipeline(input_h5_dir=source_dir, output_dir=output_dir)  # doctest: +SKIP",
+          "docstring": "Run the drone pipeline from local HDF5 or reflectance TIFF sources.\n\nParameters\n----------\ninput_h5_dir : str | Path\n    Existing local supported HDF5/TIFF file or directory; discovery recurses through source packages.\npolygon_path : str | Path | None, default=None\n    Existing polygon vector dataset for extraction; coordinates are handled by the established polygon workflow.\noutput_dir : str | Path, default='.'\n    Directory for generated products; bulk outputs must be outside the read-only input tree.\napply_topo : bool, default=True\n    Request topographic correction with verified physical radiometry and required terrain/solar geometry. Applied status is not independent physical validation.\napply_brdf : bool, default=True\n    Request BRDF correction with verified radiometry and supported angular rank, conditioning and predictions. Unsupported requests are scientifically blocked; False explicitly records NOT_REQUESTED.\nuse_ndvi_brdf_bins : bool, default=False\n    Opt into the existing NDVI-stratified BRDF fitting behavior rather than the default fit.\napply_brightness_adjustment : bool, default=False\n    Opt into the established brightness adjustment; does not change the packaged coefficients.\nradiometry : dict[str, Any] | None, default=None\n    Authoritative affine record or verified typed source encoding. Embedded declarations, checksum-bound sidecars and exact known source fingerprints are recognized automatically; value ranges and identity TIFF scale tags are insufficient. Source H5 records remain immutable; provide different flight calibrations in separate calls.\noverwrite : bool, default=False\n    Replace existing requested products; False preserves reusable products or rejects a conflicting destination.\ntiff_wavelengths_nm : Sequence[float] | np.ndarray | None, default=None\n    Explicit per-band center wavelengths in nanometers for TIFF inputs lacking embedded spectral metadata; must match band order/count.\ntiff_fwhm_nm : Sequence[float] | np.ndarray | None, default=None\n    Per-band full widths at half maximum in nanometers, aligned with TIFF bands; None uses supported metadata.\ntiff_solar_zenith_deg : float | None, default=None\n    Explicit TIFF solar zenith in degrees when valid embedded metadata are unavailable.\ntiff_solar_azimuth_deg : float | None, default=None\n    Explicit TIFF solar azimuth in degrees when valid embedded metadata are unavailable.\ntiff_sensor_zenith_deg : float | None, default=None\n    Explicit TIFF view zenith in degrees when valid embedded metadata are unavailable.\ntiff_sensor_azimuth_deg : float | None, default=None\n    Explicit TIFF view azimuth in degrees when valid embedded metadata are unavailable.\ndrone_manifest_path : str | Path | None, default=None\n    Existing flight manifest providing acquisition identity/time; None uses supported discovery or embedded metadata.\ndrone_manifest_timezone : str | None, default='UTC'\n    Timezone used to interpret manifest acquisition times; the default is UTC.\nrequire_solar_geometry : bool, default=True\n    Require scientifically usable solar geometry before correction rather than silently proceeding without it.\nextraction_mode : str | None, default=None\n    'full' writes pixel Parquet, 'polygon' requires polygons; None preserves the entry point's documented default extraction behavior.\nparquet_chunk_size : int, default=2048\n    Positive pixel/window processing budget for bounded extraction; the default and interpretation follow the selected producer.\nmerge_extractions : bool, default=False\n    Explicit opt-in to legacy campaign-wide pixel-table merging; normal bulk consumers use separate completed flights.\napply_translation : bool, default=False\n    Create separate Landsat-like application products using the reviewed coefficient registry; does not overwrite corrected native MicaSense.\ntranslation_coefficients : str | Path | None, default=None\n    Optional reviewed registry JSON path; None uses the packaged static coefficient set.\ntranslation_weighting : str | None, default=None\n    Optional reviewed weighting selection; normal production uses the predetermined site-balanced weighting.\ntranslation_strict : bool, default=False\n    Treat unsupported/flagged translation conditions as blocking rather than returning the configured non-strict status.\nlandsat_qa : bool, default=False\n    Enable actual Landsat comparison QA for translated products; requires apply_translation=True and appropriate data/dependencies.\nlandsat_product : str | Path | None, default=None\n    Optional existing actual Landsat product for independent comparison; None permits the documented search path.\nlandsat_search_days : int, default=16\n    Nonnegative acquisition-date search radius in days for actual Landsat comparison.\ncomparison_neon_product : str | Path | None, default=None\n    Optional independent NEON product for common-support comparison QA.\nraise_on_incomplete : bool, default=True\n    Raise DronePipelineIncompleteError when flights fail or are scientifically blocked; its results attribute retains structured status.\nbrightness_calibration : dict or path, optional\n    Reviewed per-flight gain/offset JSON bound to source SHA-256 and wavelengths. Composes source decoding once; original source bytes are unchanged.\ncamera_geometry : dict, optional\n    Explicit camera CSV, same-grid surface, assignment policy, height datum and provenance. Nearest-camera scenarios require acknowledgement and remain labelled as assumptions.\nprocessing_mask : dict, optional\n    Same-grid categorical exclusion mask with explicit keep value/codes and provenance; applies to fitting and application without changing source pixels.\ntranslation_brightness_system_pair : str, optional\n    Explicit draft NIWO percent table applied after OLI translation; defaults off.\ntranslation_target_sensors : sequence of str, optional\n    Explicit complete target subset from the reviewed translation registry.\ntranslation_naming_style : str, default='legacy'\n    Existing legacy or opt-in MicaSense delivery naming helper.\ntranslation_output_scale_factor : float, default=1.0\n    Positive storage multiplier for translated fractional reflectance; physical units remain explicit in headers.\nsolar_qa_timezone : str | None, default=None\n    Optional timezone override for solar-geometry QA; None follows the existing metadata/timezone resolution.\n\nReturns\n-------\ndict[str, Any]\n    Per-flight processed/reused/failed/blocked outcomes and QA/output paths; incomplete runs normally raise with this payload attached.\n\nRaises\n------\nDroneCorrectionUnavailableError\n    If scientifically required correction inputs cannot be validated.\nDronePipelineIncompleteError\n    If any requested flight is incomplete and raise_on_incomplete is True; inspect the attached results.\nValueError\n    If the supplied options, dimensions, support or provenance violate the input contract.\n\nNotes\n-----\n``extraction_mode=\"full\"`` writes a full-pixel Parquet table from the\ncorrected drone ENVI product. ``\"polygon\"`` uses ``polygon_path`` and the\nexisting polygon extraction path. The default preserves historical\nbehavior: polygon mode when polygons are supplied, otherwise QA-only.\nPer-flight extraction products remain separate by default;\n``merge_extractions=True`` opts into legacy campaign-wide pixel-table\nmaterialization. Bulk analysis does not require that merge.\nTranslation is opt-in and consumes a versioned packaged registry by default,\nor an explicitly supplied reviewed bulk artifact. The predetermined\nproduction weighting is site-balanced. It creates separate Landsat-like\nproducts; corrected native MicaSense is never overwritten.\nBy default an incomplete run raises :class:`DronePipelineIncompleteError`\nwith the structured result available as ``exc.results``.\n\nSee Also\n--------\nspectralbridge.pipelines.pipeline.process_one_flightline : Related source-derived API contract.\n\nExamples\n--------\nRequires an existing supported source tree with usable spectral/spatial/solar metadata. Choose a separate output directory.\n\n>>> from spectralbridge import run_drone_pipeline\n>>> result = run_drone_pipeline(input_h5_dir=source_dir, output_dir=output_dir)  # doctest: +SKIP",
           "examples": [
             "examples/release_candidate_smoke.py",
             "examples/run_drone_pipeline.py"
@@ -41104,16 +42413,22 @@
               "default": "1.0",
               "kind": "positional-or-keyword",
               "name": "translation_output_scale_factor"
+            },
+            {
+              "annotation": "str | None",
+              "default": "None",
+              "kind": "positional-or-keyword",
+              "name": "translation_brightness_system_pair"
             }
           ],
           "path": "spectralbridge.pipelines.drone.run_drone_pipeline",
-          "signature": "run_drone_pipeline(input_h5_dir: str | Path, polygon_path: str | Path | None=None, output_dir: str | Path='.', apply_topo: bool=True, apply_brdf: bool=True, use_ndvi_brdf_bins: bool=False, apply_brightness_adjustment: bool=False, overwrite: bool=False, tiff_wavelengths_nm: Sequence[float] | np.ndarray | None=None, tiff_fwhm_nm: Sequence[float] | np.ndarray | None=None, tiff_solar_zenith_deg: float | None=None, tiff_solar_azimuth_deg: float | None=None, tiff_sensor_zenith_deg: float | None=None, tiff_sensor_azimuth_deg: float | None=None, drone_manifest_path: str | Path | None=None, drone_manifest_timezone: str | None='UTC', require_solar_geometry: bool=True, extraction_mode: str | None=None, parquet_chunk_size: int=2048, merge_extractions: bool=False, apply_translation: bool=False, translation_coefficients: str | Path | None=None, translation_weighting: str | None=None, translation_strict: bool=False, landsat_qa: bool=False, landsat_product: str | Path | None=None, landsat_search_days: int=16, comparison_neon_product: str | Path | None=None, raise_on_incomplete: bool=True, solar_qa_timezone: str | None=None, radiometry: dict[str, Any] | None=None, brightness_calibration: dict[str, Any] | str | Path | None=None, camera_geometry: dict[str, Any] | None=None, processing_mask: dict[str, Any] | None=None, translation_target_sensors: Sequence[str] | None=None, translation_naming_style: str='legacy', translation_output_scale_factor: float=1.0) -> dict[str, Any]",
+          "signature": "run_drone_pipeline(input_h5_dir: str | Path, polygon_path: str | Path | None=None, output_dir: str | Path='.', apply_topo: bool=True, apply_brdf: bool=True, use_ndvi_brdf_bins: bool=False, apply_brightness_adjustment: bool=False, overwrite: bool=False, tiff_wavelengths_nm: Sequence[float] | np.ndarray | None=None, tiff_fwhm_nm: Sequence[float] | np.ndarray | None=None, tiff_solar_zenith_deg: float | None=None, tiff_solar_azimuth_deg: float | None=None, tiff_sensor_zenith_deg: float | None=None, tiff_sensor_azimuth_deg: float | None=None, drone_manifest_path: str | Path | None=None, drone_manifest_timezone: str | None='UTC', require_solar_geometry: bool=True, extraction_mode: str | None=None, parquet_chunk_size: int=2048, merge_extractions: bool=False, apply_translation: bool=False, translation_coefficients: str | Path | None=None, translation_weighting: str | None=None, translation_strict: bool=False, landsat_qa: bool=False, landsat_product: str | Path | None=None, landsat_search_days: int=16, comparison_neon_product: str | Path | None=None, raise_on_incomplete: bool=True, solar_qa_timezone: str | None=None, radiometry: dict[str, Any] | None=None, brightness_calibration: dict[str, Any] | str | Path | None=None, camera_geometry: dict[str, Any] | None=None, processing_mask: dict[str, Any] | None=None, translation_target_sensors: Sequence[str] | None=None, translation_naming_style: str='legacy', translation_output_scale_factor: float=1.0, translation_brightness_system_pair: str | None=None) -> dict[str, Any]",
           "summary": "Run the drone pipeline from local HDF5 or reflectance TIFF sources.",
           "summary_basis": "source docstring"
         }
       ],
       "path": "src/spectralbridge/pipelines/drone.py",
-      "sha256": "164959f517021877cfde9aa31fb5a07f43f26e05378b907492bd12cd7578c392"
+      "sha256": "5923baa1bf1950498c8d5baf1a9df9d53322a2cbcbc39a0c36f953d72ca152ac"
     },
     {
       "area": "pipelines",

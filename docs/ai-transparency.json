@@ -1,11 +1,11 @@
 {
   "ai_systems": {
     "Cursor Agent": 40,
-    "OpenAI Codex": 409
+    "OpenAI Codex": 437
   },
   "branches": {
     "$(git branch --show-current 2>/dev/null || echo unknown)": 1,
-    "main": 437,
+    "main": 465,
     "unknown": 7,
     "work": 4
   },
@@ -20,7 +20,7 @@
       "Git / GitHub": 46,
       "Lean / Lake": 1,
       "MkDocs": 15,
-      "Notebooks / Jupyter": 65,
+      "Notebooks / Jupyter": 66,
       "Python": 48,
       "Ruff": 18,
       "pytest": 33
@@ -36,11 +36,11 @@
       "Visual inspection": 53
     },
     "workflow_mentions": {
-      "Audit / investigation": 102,
-      "Documentation / reporting": 110,
-      "Implementation / refactoring": 110,
+      "Audit / investigation": 104,
+      "Documentation / reporting": 113,
+      "Implementation / refactoring": 112,
       "Reproducibility / provenance": 67,
-      "Scientific analysis / figures": 181
+      "Scientific analysis / figures": 183
     }
   },
   "method": {
@@ -177,23 +177,23 @@
     "GPT-5": 36,
     "GPT-5 family (exact deployment identifier not exposed)": 7,
     "GPT-6": 26,
-    "Not recorded": 380
+    "Not recorded": 408
   },
   "primary_intents": {
-    "Audit or investigation": 42,
-    "Execution or verification": 77,
-    "Implementation or modification": 206,
-    "Other or mixed": 124
+    "Audit or investigation": 46,
+    "Execution or verification": 85,
+    "Implementation or modification": 214,
+    "Other or mixed": 132
   },
   "primary_topics": {
-    "Data and metadata handling": 45,
+    "Data and metadata handling": 48,
     "Documentation and website": 27,
-    "Drone and UAS workflow": 26,
-    "Other": 75,
+    "Drone and UAS workflow": 33,
+    "Other": 83,
     "Publication, packaging, release, and governance": 34,
     "QA and visualization": 75,
-    "Scientific pipeline and corrections": 107,
-    "Testing and CI": 60
+    "Scientific pipeline and corrections": 111,
+    "Testing and CI": 66
   },
   "prompts_by_month": {
     "2026-03": 9,
@@ -203,24 +203,25 @@
     "2026-08": 87,
     "2026-09": 49,
     "2026-10": 86,
-    "2026-11": 102
+    "2026-11": 115,
+    "2026-12": 15
   },
   "schema_version": 2,
   "source": {
-    "data_through": "2026-11-30",
+    "data_through": "2026-12-04",
     "path": "PROMPT_LOG.md",
-    "sha256": "212dba35d8b2a6dd72e7aa54d346aa9e95979d6b3cc21641c49141b0633819e1"
+    "sha256": "5c83cbab3afdec6a3b56a99e668220267719cae83268b0b679b3ee98c9982106"
   },
   "summary": {
     "entries_with_recorded_model": 69,
     "first_prompt_date": "2026-03-21",
-    "last_prompt_date": "2026-11-30",
+    "last_prompt_date": "2026-12-04",
     "maximum_prompt_words": 9193,
-    "mean_prompt_words": 431.8,
-    "median_prompt_words": 32.0,
+    "mean_prompt_words": 408.1,
+    "median_prompt_words": 31.0,
     "minimum_prompt_words": 1,
-    "model_metadata_coverage_pct": 15.4,
-    "prompt_count": 449,
-    "total_prompt_words": 193868
+    "model_metadata_coverage_pct": 14.5,
+    "prompt_count": 477,
+    "total_prompt_words": 194645
   }
 }

@@ -1,0 +1,25 @@
+{
+  "source_manifest_sha256": "90d5b9088b713441afc84f68dec0d91d83450e9d767565ee3c2df8c9dba59534",
+  "derived_manifest_sha256": "cfb08b0b2d690cebe366a6d4766d1ef0d356cedbdaf3e36176ba972e355fefc8",
+  "manifest_id": "AOP_RUBY",
+  "previous_row": {
+    "Plot": "AOP-RUBY",
+    "Field Team": "Tyler",
+    "Region": "S. Rockies",
+    "Field Season": "2023",
+    "Metashape done": "x",
+    "Exported pointcloud": "y",
+    "Moved to CyVerse (ExportPackage)": "y",
+    "Discrepancies": "",
+    "Nayani_notesOn how to proceed with discrepancies ": "",
+    "Day of data collection": "2023-08-16",
+    "Mean Time of data collection (24 hr clock)": "18:53:18",
+    "Processed and ready for spectra extraction": "",
+    "Spectra extraction done": ""
+  },
+  "override": {
+    "datetime_utc": "2023-08-15T18:53:05.500000+00:00",
+    "provenance": "Reused matched-photo midpoint from provenance/drone-correction-stability/2026-11-05/site_inputs.json; exact camera-export SHA binding. Original phototag date/time under the recorded explicit UTC interpretation; no independent clock certification claimed.",
+    "camera_sha256": "40964dcc5167b033babfa5e24b38b6be60ddf79dd19944c07ed68b4760ef1f15"
+  }
+}

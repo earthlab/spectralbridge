@@ -15,6 +15,51 @@ physical-unit and geometry requirements are satisfied. Start with
     Those three-site products retain experimental/unverified-radiometry status;
     their upload and model QA do not change normal production eligibility.
 
+## Start here: reuse the established settings
+
+For the CyVerse 2023/2024 campaign, start with the
+[VM production notebook](https://github.com/earthlab/spectralbridge/blob/main/examples/drone_cyverse_production.ipynb)
+or the [four-flight identity test](https://github.com/earthlab/spectralbridge/blob/main/examples/drone_cyverse_identity_test.ipynb).
+The earlier investigations already implemented the following solutions. You do
+not need to repeat the calibration research to configure a known source.
+
+| Setting | Established behavior | What a new flight needs |
+| --- | --- | --- |
+| Acquisition clock | Field-manifest times use **UTC**; `drone_manifest_timezone="UTC"` is already the producer default | Reuse UTC for this manifest; configure another zone only for a different documented time convention |
+| Reflectance decoding | Typed encodings convert calibrated DN, fixed-range historical values, fractions and reflectance ×10,000 at one affine boundary | Associate the actual source with the matching declaration, embedded metadata, checksum sidecar or known fingerprint |
+| Camera geometry | `camera_geometry` already supports a reviewed camera-index raster or an explicitly acknowledged nearest-camera scenario | Associate the CSV and aligned surface; reuse the applicable assignment policy and record its height interpretation |
+| Source geometry | The working-copy bridge repairs supported spatial/solar metadata; original files stay unchanged | Retain the source grid, manifest association and ancillary alignment checks |
+| Brightness correction | Per-band gain/offset composes **after** source decoding | Use measured coefficients when available; identity stand-ins belong to the isolated software-test scope |
+
+“Encoding verified” means the stored-number conversion is established. It does
+**not** mean independent field accuracy has been demonstrated. Recovered
+Ruby/Goldhill calibrated products have verified encodings; older experimental
+Gordon/Goldhill/Ruby correction runs retain their original experimental status.
+Do not treat an old research report's unverified label as evidence that the
+implemented encoding conversion is still missing.
+
+An unmarked legacy H5 can be numerically correct but lack its source declaration.
+In that case the fix is to **attach the established configuration**, not invent a
+new calibration or infer units from the filename. See the
+[encoding table and sidecar example](#drone-radiometric-calibration-and-scaling)
+below. The fixed-range historical encoding is different from an earlier per-band
+min/max stretch: choose the representation actually used for that file.
+
+A nearest-camera scenario does not require recovering the exact contributors to
+every blended mosaic pixel. Its UNKNOWN-contributors label records that limitation
+without prohibiting the implemented scenario. Likewise, `height_datum_provenance`
+records the camera/surface height interpretation or explicitly stated scenario;
+a successful CSV read alone does not establish it. Do not copy Goldhill's
+source-specific CRS override to unrelated flights.
+
+The intake helper accepts existing per-flight execution JSON through `contracts=`
+(or CLI `--contracts`). It uses the same source resolver and wavelength checks as
+the producer and applies supplied camera CRS overrides. `needs_configuration`
+means an association/policy has not been supplied; `blocked` identifies an actual
+failed input check. `intake_ready` is an intake result, not a completed pipeline
+or a claim of independent physical accuracy. UTC is never reported missing just
+because a contract omits the optional timezone field.
+
 ## Scientific branches
 
 ```text
@@ -659,9 +704,7 @@ and no pixel-scale bulk cache is introduced.
 The notebook stages original camera files from explicitly associated original-year
 collections, separately from 10cm/10k raster derivatives. It checks the original
 H5 SHA-256 and exact retained TIFF/H5 values; the execution calibration records
-that unchanged-value source derivation. Provider files are preserved. Actual
-camera contributors, vertical/pose conventions, clock/timezone, Goldhill CRS
-interpretation and all-year coverage still require per-flight evidence. The
+that unchanged-value source derivation. Provider files are preserved. Use the established UTC manifest convention and the supplied camera-assignment/height interpretation. Actual mosaic contributors and independent pose/height certification remain distinct limitations of the chosen geometry scenario. Goldhill CRS overrides are source-specific; camera coverage is recorded in the dated location catalog. The
 existing approved correction/model gates remain in force; frozen experimental
 adapters and the three-site10% mask are not silently promoted to production.
 
@@ -672,3 +715,190 @@ then is `completion/campaign_complete.json` uploaded and itself read back. Chang
 payloads receive different destinations, so an old completion marker cannot
 certify partially replaced data. Pilot scope, caution statuses and failed flights
 remain explicit; byte verification does not establish scientific accuracy.
+
+### Data Store locations verified 2026-11-30
+
+Live authenticated listings confirmed all 43 configured year-package locations:
+17 from 2023 and 26 from 2024. Raster/H5/terrain inputs are under
+`output/summer-{year}-10cm-10k/<ExportPackage>/`; each camera CSV is under
+`output/summer-{year}/<same ExportPackage>/`, beneath
+`i:/iplant/home/shared/earthlab/macrosystems/field-data/`.
+The existing notebook roots are correct. Its template now records exact camera
+filenames and per-package file paths from the dated catalog
+`provenance/drone-datastore-locations/2026-11-30/notebook_paths.json`.
+
+CW1's folder is dated August 8 while its camera filename says August 16; review
+association and timing before use. The located `aligned_dem.tif` is not thereby
+validated as a physical-height surface. The notebook still selects the repository
+Niwot AOP polygon layer; separate UAS polygon candidates are available in the
+Data Store's `analysis_ready_polygons` collection and need deliberate selection
+for campaign-wide polygon extraction. The additional Table Mountain collection
+under `output/other-10cm-10k` is outside the default 2023/2024 mapping. Detailed
+listings, scope notes and reproduction commands are saved beside the catalog.
+
+## Four-flight identity-brightness integration test
+
+Use [the CyVerse identity-test notebook](https://github.com/earthlab/spectralbridge/blob/main/examples/drone_cyverse_identity_test.ipynb)
+for the user-selected four available region/year combinations: SPR1 (Southern
+Rockies 2023), Kremmling 2 (Southern Rockies 2024), MTST 13 (Northern Rockies
+2024), and Sisters Ranger 14 (Cascades 2024). The configured manifest has no
+Northern Rockies or Cascades flights in 2023.
+
+The notebook stages immutable sources on persistent VM storage, audits exact
+TIFF/H5 retained values and ancillary grids, and writes per-flight identity
+brightness JSONs: gain 1 and offset 0 at every actual source wavelength. Their
+`REVIEWED` status describes the deliberate identity operation; their explicit
+`SOFTWARE_INTEGRATION_TEST_ONLY` purpose states that they are not measured
+calibration. The purpose survives native radiometry metadata.
+
+Run those records only with `run_vm_campaign(..., scope='integration_test')`.
+They cannot count as the required production pilot or be uploaded as a verified
+campaign. Source-unit, geometry, correction and translation QA guards still
+apply. An identity operation cannot establish an unknown input reflectance scale.
+
+The November 30 four-flight real-data test **completed locally using actual
+CyVerse input bytes**: both topographic and BRDF corrections, OLI/OLI-2
+translations, native and translated full-flight Parquets, and all required QA
+artifacts. There were zero blocked or failed stages. The same notebook is wired
+for the VM; a Linux VM execution is a separate deployment check.
+
+The notebook now loads the source-hash-bound four-flight settings automatically,
+binds per-flight identity JSONs, and selects the audited fractional translation
+registry. No manual execution JSON or guessed universal scale is needed for
+these exact inputs. Original vendor mosaics were retrieved to measure the
+historical per-band normalization: SPR1 and the first two MTST bands require
+nonzero decoding offsets. The source-lineage evidence preserves residuals,
+including historical SPR1 boundary discrepancies; no upstream pixels were repaired.
+
+Camera geometry uses the explicitly recorded nearest-position, same-package
+DEM/camera-height scenario with zero added vertical offset. Scientific QA retains
+`caution` because exact mosaic contributors are unknown. The QA renderer also
+reports extreme-delta warnings; software completion does not erase them or
+establish independent calibration accuracy. These are isolated identity tests,
+not production calibration products, and none were uploaded. Full extraction
+avoids applying the old Niwot-only polygon file to other regions.
+
+All translated finite pixels and their NoData masks were checked independently
+against native decoding and registry arithmetic; source hashes and restart reuse
+were checked. The retained source H5 metadata say862nm for the last band;
+no undocumented wavelength change is introduced. Existing wavelength matching
+and its tolerance are recorded in the translation provenance.
+See the [execution report and reproducible settings](https://github.com/earthlab/spectralbridge/tree/main/provenance/drone-identity-integration/2026-11-30).
+These four exact-source settings are not automatically applied to the other39
+campaign packages.
+
+## Source alpha is not a dark-pixel mask
+
+The November30 MRS2 investigation found a separate source-validity defect in a
+legacy `10cm-10k` export. Its original vendor TIFF explicitly declared an alpha
+channel; the derivative retained the scaled channel but lost its alpha role.
+Finite transparent white background then entered correction fitting. Exact
+TIFF/H5 equality confirmed that both copies contained the same values; it did
+not establish a valid measurement footprint.
+
+Independent controls kept the same angles, kernels, estimator and QA thresholds.
+For475nm, the legacy source produced1,034,898unresolved topographic-plus-BRDF
+predictions. Keeping only the original fully opaque footprint produced zero;
+regenerating from the original with alpha handled before interpolation also
+produced zero. The bright road remained in both controls. These are measured
+MRS2 observations, not universal package constants. Dark-pixel masks11–80% did
+not cure the contaminated source.
+
+Use `prepare_alpha_aware_vendor_reference()` in `scripts/drone_cloud_workflow.py`
+when explicitly preparing a new product from an authoritative original with a
+**declared** alpha channel. It masks transparent input before bilinear
+interpolation, writes a fresh source on the requested grid, preserves a typed
+unit decoder and internal footprint mask, and records source hashes/recipe.
+`link_reference_terrain()` strictly checks the unchanged aligned terrain grids.
+No legacy pixels, original files, reflectance thresholds or QA gates are changed.
+An unclassified eleventh channel is never guessed to be alpha. Opaque bright
+features (including roads), valid darkness and zero reflectance are preserved.
+
+The VM runner supports the explicit per-flight `vendor_original` source recipe:
+remote original path, selected spectral band identities, source radiometry,
+storage multiplier and FWHMs. `source_sha256` then identifies the original vendor
+mosaic; the legacy raster supplies only the requested destination grid. Other
+flights need their own source association and footprint review, not an MRS2 name
+exception. The source recipe and normal restart signatures separate these new
+products from the preserved legacy runs.
+
+For a single calibration delivery without a brightness correction, use
+`scope='calibration_baseline'` with `brightness_mode='none'` and
+`brightness_json=None`. The producer receives `brightness_calibration=None`;
+it does not generate or compose identity gains/offsets. Required source-unit
+decoding, topo/BRDF, translation and QA remain enabled. This baseline cannot
+satisfy the ordinary production pilot gate. The source settings/recipe and the
+MRS2 report are under
+[the dated calibration evidence](https://github.com/earthlab/spectralbridge/tree/main/provenance/drone-calibration-translation/2026-11-30/mrs2-no-brightness).
+
+All ten MRS2 BRDF bands pass after the alpha-aware source preparation, without a
+dark-pixel mask or brightness correction. This establishes computational support;
+weak scene-wide angular relationships and assumed camera contributors still do
+not demonstrate independent physical BRDF accuracy or remove road/vegetation
+heterogeneity. The original mask trials and their failures remain recorded.
+
+### MRS2 matched null deliveries and normalized 10K target storage
+
+The current VM production notebook explicitly selects translated target storage
+`OUTPUT_SCALE_FACTOR = 10000.0`: stored = fractional reflectance ×10000,
+with decoder 0.0001 and zero offset in the ENVI header. This is storage encoding,
+not brightness calibration. Native corrected MicaSense products retain their
+source-specific affine decoder; do not apply the target decoder to them.
+USGS Landsat Collection 2 native DN instead uses scale 0.0000275 and offset −0.2;
+normalize those observations to fractional reflectance before comparing.
+Historical 1K deliveries remain valid with their own declared 0.001 decoder.
+
+MRS2 `unmasked_null` and `masked10_null` refer to no brightness calibration;
+the latter applies the existing fixed relative-visible threshold of 10% of
+pre-correction positive-mean p95. It does not remove the darkest 10% of pixels.
+Both use original declared alpha before interpolation and identical geometry,
+translation coefficients and target units. The earlier invalid legacy-source
+mask trials remain recorded separately.
+
+The full-flight Parquet reflectance columns remain physical fractions (their
+`spectralbridge.reflectance_units` metadata is `physical_reflectance_v1`).
+The 10K multiplier applies to translated ENVI raster storage, not those tables.
+
+## NIWO masked MicaSense-to-HLS brightness values
+
+Added **2026-12-03**: the supplied, unchanged
+`micasense_to_hls_niwo_20230814_masked.json` is packaged under
+`src/spectralbridge/data/brightness/`. The provider describes these as **draft**
+median percent adjustments from 23 ROIs (115 ROI-band pairs), comparing the
+2023-08-14 shade-masked MicaSense-to-OLI product with
+`HLS_L30_NIWO_08202023`. The filename's acquisition date is not its addition date.
+On **2026-12-03**, the user clarified that NIWO is the calibration site and
+these values are intended as the **general brightness correction across drone
+analyses**, including other sites and dates, for this five-band MicaSense-to-OLI
+relationship. NIWO in the filename records calibration provenance; it is not a
+site restriction. This intended application scope does not by itself establish
+independent cross-site validation. The supplied draft JSON is preserved unchanged.
+
+Opt in through the existing drone translation workflow:
+
+```python
+result = spectralbridge.run_drone_pipeline(
+    input_h5_dir="data/drone", output_dir="output/drone-niwo-brightness",
+    apply_translation=True,
+    translation_target_sensors=["Landsat_8_OLI"],
+    translation_brightness_system_pair="micasense_to_hls_niwo_20230814_masked",
+    # Supply the usual reviewed translation coefficients/weighting and input metadata.
+)
+```
+
+The five entries follow the five-band OLI target order: coastal, blue, green,
+red, NIR (OLI B1–B5), with gains **4.04203%, 0.627942%, 7.314622%,
+11.266579%, 0.290718%**. The consumer checks target wavelengths and band
+identities. It applies `translated_value *= (1 + percent / 100)` after the
+affine translation and before optional storage scaling. Positive values brighten;
+no inverse-ratio formula is substituted. NoData is preserved, and native
+MicaSense products remain unchanged. This option does not create a shade mask:
+record the processing-mask provenance for each flight. The campaign runner
+requires an explicit mask for this masked-product correction.
+It is separate from the pre-correction `brightness_calibration` input and the
+legacy `apply_brightness_adjustment` flag.
+
+The default remains off. Translation header metadata and its JSON sidecar retain
+the complete supplied configuration, draft status, application stage and SHA-256;
+the restart signature includes them so a changed selection cannot reuse an
+unadjusted product. Use a separate output directory to retain both comparisons.

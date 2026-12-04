@@ -66,3 +66,21 @@ def test_crs_discrepancy_never_auto_relabels(tmp_path):
 def test_invalid_camera_contract_is_actionable(tmp_path, kwargs, reason):
     with pytest.raises(ValueError, match=reason):
         read_metashape_camera_locations(table(tmp_path / "camera.csv", **kwargs))
+
+
+def test_position_scenario_preserves_duplicate_labels_by_original_rows(tmp_path):
+    path = table(tmp_path / 'camera.csv', duplicate=True)
+    lines = path.read_text().splitlines()
+    last = lines[-1].split(',')
+    last[1] = '450001'
+    lines[-1] = ','.join(last)
+    path.write_text('\n'.join(lines) + '\n')
+    original = path.read_bytes()
+    with pytest.raises(ValueError, match='unique'):
+        read_metashape_camera_locations(path)
+    photos, metadata = read_metashape_camera_locations(path, allow_duplicate_photo_ids=True)
+    assert len(photos) == 2 and photos.PhotoID.nunique() == 1
+    assert metadata['duplicate_photo_id_rows'] == 2
+    assert metadata['distinct_positions'] == 2
+    assert metadata['row_identity'] == 'original_csv_row_order'
+    assert path.read_bytes() == original

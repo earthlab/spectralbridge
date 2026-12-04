@@ -1,0 +1,67 @@
+{
+  "bands": [
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 444.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 475.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 531.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 560.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 650.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 668.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 705.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 717.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 740.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 862.0
+    }
+  ],
+  "calibration_id": "IDENTITY_STAND_IN_SOFTWARE_TEST_ONLY",
+  "equation": "calibrated_reflectance = gain * decoded_reflectance + offset",
+  "flight_id": "sistersRanger_14_20240625",
+  "provenance": "User-requested software test: gain=1, offset=0; no measured brightness calibration or empirical accuracy claim.",
+  "purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+  "schema_version": 1,
+  "source_derivation": {
+    "original_source_sha256": "88e4205ab64817a70c2323bbf237557e206e0bfef52346cf6d2704a2d841ab5b",
+    "provider_declaration_sha256": "21c4215436afd599624d7e0eb988e412d7eefccd72b6d1cfe9cd7e3f947d2e63",
+    "recipe_sha256": "a0dedfcc400fd51517aab490762b97e5e22a31158ac1bc891caee89aee621f74"
+  },
+  "source_sha256": "63090623eb680ca8f5fccbaf4b3fd1a1f57facf7415f43af10973c1a2d1d2da6",
+  "status": "REVIEWED"
+}

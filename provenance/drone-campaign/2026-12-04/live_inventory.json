@@ -1,0 +1,4059 @@
+{
+  "date": "2026-12-04",
+  "status": "inventory_evidence",
+  "packages": [
+    {
+      "package": "AOP-GOLDHILL-08-14-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:10",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "68264201",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:10",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "20280470",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:10",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "538348400",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:10",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "283330800",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:10",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1167",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:10",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "29746693",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:10",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "19837981",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:10",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "315281983",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:10",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "30092435",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-GOLDHILL-08-14-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-GOLDHILL-08-14-23-ExportPackage/AOP-GOLDHILL-08-14-23_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:22",
+          "Name": "AOP-GOLDHILL-08-14-23_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "307376470",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/AOP-GOLDHILL-08-14-23-ExportPackage/AOP-GOLDHILL-8-14-2023-camera-locations.csv"
+    },
+    {
+      "package": "AOP-GORDON-08-14-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:09",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "14934722",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:09",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "4343679",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:09",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "467832104",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:09",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "246216960",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:09",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1165",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:09",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "26170864",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:09",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "17249669",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:09",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "280067936",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:09",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "26772465",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-GORDON-08-14-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-GORDON-08-14-23-ExportPackage/AOP-GORDON-8-14-23-M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:22",
+          "Name": "AOP-GORDON-8-14-23-M300_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "293933052",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/AOP-GORDON-08-14-23-ExportPackage/AOP-GORDON-8-14-2023-camera-locations.csv"
+    },
+    {
+      "package": "AOP-MRS1-08-14-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS1-08-14-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:12",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "324710120",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:12",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "170889600",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:12",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1164",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:12",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "17613382",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:12",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "12661720",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:12",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "194573572",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:12",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "17840167",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-MRS1-08-14-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-MRS1-08-14-23-ExportPackage/AOP-MRS1-8-14-23-M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.17:21",
+          "Name": "AOP-MRS1-8-14-23-M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "191770788",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/AOP-MRS1-08-14-23-ExportPackage/AOP-MRS1-8-14-2023-camera-locations.csv"
+    },
+    {
+      "package": "AOP-MRS2-08-14-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:09",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "324965480",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "171024000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1134",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "17719051",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "12682452",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "191641894",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "17663287",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-MRS2-08-14-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-MRS2-08-14-23-ExportPackage/AOP-MRS2-8-14-23-M300_ORTHO_georef.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:23",
+          "Name": "AOP-MRS2-8-14-23-M300_ORTHO_georef.tif",
+          "Owner": "tylermcintosh",
+          "Size": "155294194",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/AOP-MRS2-08-14-23-ExportPackage/AOP-MRS2-8-14-2023-camera-locations.csv"
+    },
+    {
+      "package": "AOP-Ruby-08-14-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "10029621",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "2979117",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "154193480",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "81144000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1131",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "8719913",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "6338350",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "95071398",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:08",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "8847359",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-Ruby-08-14-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-Ruby-08-14-23-ExportPackage/AOP-RUBY-08-14-23-ORTHO_CLIPPED.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:23",
+          "Name": "AOP-RUBY-08-14-23-ORTHO_CLIPPED.tif",
+          "Owner": "tylermcintosh",
+          "Size": "94638732",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/AOP-Ruby-08-14-23-ExportPackage/AOP-RUBY-8-14-2023-camera-locations.csv"
+    },
+    {
+      "package": "CW1-08-08-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW1-08-08-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "217626120",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "114529600",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1144",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "12583280",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "8651246",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "106903514",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "12669990",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW1-08-08-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW1-08-08-23-ExportPackage/CW1-8-8-23-M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:24",
+          "Name": "CW1-8-8-23-M300_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "131705844",
+          "Type": "data-object"
+        },
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW1-08-08-23-ExportPackage/CW1-8-8-23-MINI2-ortho.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:24",
+          "Name": "CW1-8-8-23-MINI2-ortho.tif",
+          "Owner": "tylermcintosh",
+          "Size": "398109276",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/CW1-08-08-23-ExportPackage/CW1-8-16-23-camera-locations.csv"
+    },
+    {
+      "package": "CW2-08-16-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW2-08-16-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "2767008",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "775498",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "316110264",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "166363360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1158",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "17225662",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "13359433",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "181866518",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:07",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "17241542",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW2-08-16-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW2-08-16-23-ExportPackage/CW2-M300-08-16-23_ORTHO_georef.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:24",
+          "Name": "CW2-M300-08-16-23_ORTHO_georef.tif",
+          "Owner": "tylermcintosh",
+          "Size": "148775544",
+          "Type": "data-object"
+        },
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW2-08-16-23-ExportPackage/CW2-Mini2-08-16-23-ORTHO-noGCPS_georef.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:24",
+          "Name": "CW2-Mini2-08-16-23-ORTHO-noGCPS_georef.tif",
+          "Owner": "tylermcintosh",
+          "Size": "549561354",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/CW2-08-16-23-ExportPackage/CW2-8-16-23-camera-locations.csv"
+    },
+    {
+      "package": "CW3-08-16-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW3-08-16-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:06",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "149354",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:06",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "46027",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:06",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "337257720",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:06",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "177493600",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:06",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1158",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:06",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "18064667",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:06",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "13208773",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:06",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "193776411",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:06",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "18378805",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW3-08-16-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW3-08-16-23-ExportPackage/CW3-M300-08-16-23_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:25",
+          "Name": "CW3-M300-08-16-23_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "166494960",
+          "Type": "data-object"
+        },
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW3-08-16-23-ExportPackage/CW3-Mini2-08-16-23-ORTHO-noGCPS_georef_final.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:25",
+          "Name": "CW3-Mini2-08-16-23-ORTHO-noGCPS_georef_final.tif",
+          "Owner": "tylermcintosh",
+          "Size": "410099878",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/CW3-08-16-23-ExportPackage/CW3-8-16-23-camera-locations.csv"
+    },
+    {
+      "package": "GAH1-07-25-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH1-07-25-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "1165432",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "339788",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:06",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "324151064",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "170595360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1160",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "16973901",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "12787447",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "173867669",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "17314566",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/GAH1-07-25-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/GAH1-07-25-23-ExportPackage/GAH1-M300-7-25-23_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:25",
+          "Name": "GAH1-M300-7-25-23_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "225504280",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/GAH1-07-25-23-ExportPackage/GAH1-07-25-23-camera-locations.csv"
+    },
+    {
+      "package": "GAH2-07-25-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH2-07-25-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "454803",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "131515",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "62472120",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "32869600",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1141",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "3563429",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "2404961",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "37579154",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:05",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "3562904",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/GAH2-07-25-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/GAH2-07-25-23-ExportPackage/GAH2-M300-7-25-23_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:26",
+          "Name": "GAH2-M300-7-25-23_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "36614408",
+          "Type": "data-object"
+        },
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/GAH2-07-25-23-ExportPackage/GAH2-MINI2-7-25-23-ortho_georef.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:26",
+          "Name": "GAH2-MINI2-7-25-23-ortho_georef.tif",
+          "Owner": "tylermcintosh",
+          "Size": "1632319762",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/GAH2-07-25-23-ExportPackage/GAH2-07-25-23-camera-locations.csv"
+    },
+    {
+      "package": "JC1-07-11-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/JC1-07-11-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "2589708",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "763914",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "335977880",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "176820000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1125",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "17969151",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "12059663",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "193078416",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "18218652",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/JC1-07-11-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/JC1-07-11-23-ExportPackage/JC1-7-11-23-M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:26",
+          "Name": "JC1-7-11-23-M300_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "239393680",
+          "Type": "data-object"
+        },
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/JC1-07-11-23-ExportPackage/JC1-MINI2-ORTHO_georef.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:26",
+          "Name": "JC1-MINI2-ORTHO_georef.tif",
+          "Owner": "tylermcintosh",
+          "Size": "388040698",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/JC1-07-11-23-ExportPackage/JC1-07-11-23-camera-locations.csv"
+    },
+    {
+      "package": "OR3-08-16-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/OR3-08-16-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "2989599",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "865041",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "171933020",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "90480600",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1141",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "9478427",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "6536341",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "95053369",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:04",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "9673095",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/OR3-08-16-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/OR3-08-16-23-ExportPackage/OR3-8-16-23-M300-ORTHO-georef.tif",
+          "Description": "",
+          "Modify Time": "2025-10-16.16:04",
+          "Name": "OR3-8-16-23-M300-ORTHO-georef.tif",
+          "Owner": "tylermcintosh",
+          "Size": "94531390",
+          "Type": "data-object"
+        },
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/OR3-08-16-23-ExportPackage/OR3-8-16-23-MINI2-NOGCP-ortho_georef.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:27",
+          "Name": "OR3-8-16-23-MINI2-NOGCP-ortho_georef.tif",
+          "Owner": "tylermcintosh",
+          "Size": "254817722",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/OR3-08-16-23-ExportPackage/OR3-08-16-23-camera-locations.csv"
+    },
+    {
+      "package": "SH67W1-07-11-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W1-07-11-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "4522079",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "1291199",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "332458320",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "174967600",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1146",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "17765814",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "13111105",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "189459379",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "17892417",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67W1-07-11-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67W1-07-11-23-ExportPackage/SH67W1-7-11-23-M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:28",
+          "Name": "SH67W1-7-11-23-M300_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "185728144",
+          "Type": "data-object"
+        },
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67W1-07-11-23-ExportPackage/SH67W1-MINI2-ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:28",
+          "Name": "SH67W1-MINI2-ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "359782910",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/SH67W1-07-11-23-ExportPackage/SH67W1-07-11-23-camera-locations.csv"
+    },
+    {
+      "package": "SH67W2-07-11-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W2-07-11-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "1596085",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "456304",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "332751680",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "175122000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1130",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "17881044",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "13190835",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "191687096",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "17794979",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67W2-07-11-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67W2-07-11-23-ExportPackage/SH67W2-7-11-23-M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:29",
+          "Name": "SH67W2-7-11-23-M300_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "193752528",
+          "Type": "data-object"
+        },
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67W2-07-11-23-ExportPackage/SH67W2-Mini2-Ortho.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:29",
+          "Name": "SH67W2-Mini2-Ortho.tif",
+          "Owner": "tylermcintosh",
+          "Size": "381308550",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/SH67W2-07-11-23-ExportPackage/SH67W2-07-11-23-camera-locations.csv"
+    },
+    {
+      "package": "SH67_1-07-07-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67_1-07-07-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "2549616",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "742326",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "166250500",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "87489800",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1161",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "8956969",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "6913054",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "100051198",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:03",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "9173244",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67_1-07-07-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67_1-07-07-23-ExportPackage/SH67-1-M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:28",
+          "Name": "SH67-1-M300_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "111572914",
+          "Type": "data-object"
+        },
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67_1-07-07-23-ExportPackage/SH67-1-MINI-NOGCP-ORTHO_GEOREF.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:28",
+          "Name": "SH67-1-MINI-NOGCP-ORTHO_GEOREF.tif",
+          "Owner": "tylermcintosh",
+          "Size": "237915476",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/SH67_1-07-07-23-ExportPackage/SH67_1-07-07-23-camera-locations.csv"
+    },
+    {
+      "package": "SPR1-06-28-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "6105546",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "1774030",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "155313720",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "81733600",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1141",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "8655166",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "6609670",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "93745420",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:02",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "8929823",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SPR1-06-28-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SPR1-06-28-23-ExportPackage/SPR1-6-28-23-M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:29",
+          "Name": "SPR1-6-28-23-M300_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "100408328",
+          "Type": "data-object"
+        },
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SPR1-06-28-23-ExportPackage/SPR1-MINI-TERRAINFOLLOW-ORTHO_GeoRef.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:29",
+          "Name": "SPR1-MINI-TERRAINFOLLOW-ORTHO_GeoRef.tif",
+          "Owner": "tylermcintosh",
+          "Size": "215825774",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/SPR1-06-28-23-ExportPackage/SPR1-06-28-23-camera-locations.csv"
+    },
+    {
+      "package": "SPR2-06-28-23-ExportPackage",
+      "year": 2023,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR2-06-28-23-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "3656798",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "1063190",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "170785800",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "89876800",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1156",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "8706234",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "7048339",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:10",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "95437053",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.03:11",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "8972273",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SPR2-06-28-23-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SPR2-06-28-23-ExportPackage/SPR2-06-28-23-M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:30",
+          "Name": "SPR2-06-28-23-M300_ORTHO.tif",
+          "Owner": "tylermcintosh",
+          "Size": "114019680",
+          "Type": "data-object"
+        },
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SPR2-06-28-23-ExportPackage/SPR2-MINI-TERRAINFOLLOW-ORTHO_GEOREF.tif",
+          "Description": "",
+          "Modify Time": "2023-12-13.13:30",
+          "Name": "SPR2-MINI-TERRAINFOLLOW-ORTHO_GEOREF.tif",
+          "Owner": "tylermcintosh",
+          "Size": "248091330",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/SPR2-06-28-23-ExportPackage/SPR2-06-28-23-camera-locations.csv"
+    },
+    {
+      "package": "beartoothManual_1-07-29-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_1-07-29-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "207494",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "60871",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1343",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5428373",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3795514",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "56251109",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5411187",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_1-07-29-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1-08-01-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.18:10",
+          "Name": "beartoothManual_1-08-01-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "254626702",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1-07-29-24-camera-locations.csv"
+    },
+    {
+      "package": "beartoothManual_2-07-29-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_2-07-29-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "668907",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "194635",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1343",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5377827",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3710211",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "57171523",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5396000",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_2-07-29-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_2-07-29-24-ExportPackage/beartoothManual2-08-01-2024_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.18:17",
+          "Name": "beartoothManual2-08-01-2024_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "273594800",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/beartoothManual_2-07-29-24-ExportPackage/beartoothManual_2-07-29-24-camera-locations.csv"
+    },
+    {
+      "package": "beartoothManual_3-07-29-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_3-07-29-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "3816461",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "1141972",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1343",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5422243",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3796590",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "58756112",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:38",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5398481",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_3-07-29-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_3-07-29-24-ExportPackage/beartoothManual_3-08-01-24_M300_run2_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.18:39",
+          "Name": "beartoothManual_3-08-01-24_M300_run2_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "301559506",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/beartoothManual_3-07-29-24-ExportPackage/beartoothManual_3-07-29-24-camera-locations.csv"
+    },
+    {
+      "package": "beartoothManual_5-07-31-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_5-07-31-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "1243711",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "373340",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1343",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5339002",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3359450",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "58088933",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5462288",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_5-07-31-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_5-07-31-24-ExportPackage/beartoothManual_5_08-01-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.18:24",
+          "Name": "beartoothManual_5_08-01-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "262549686",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/beartoothManual_5-07-31-24-ExportPackage/beartoothManual_5-07-31-24-camera-locations.csv"
+    },
+    {
+      "package": "beartoothManual_6-07-29-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_6-07-29-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "661521",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "199135",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1343",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5304087",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3650460",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:39",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "56679166",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5383993",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_6-07-29-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_6-07-29-24-ExportPackage/beartoothManual_6-08-01-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-01-28.17:08",
+          "Name": "beartoothManual_6-08-01-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "251641556",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/beartoothManual_6-07-29-24-ExportPackage/beartoothManual_6_07_29_24-camera-locations.csv"
+    },
+    {
+      "package": "beartoothManual_7-07-29-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_7-07-29-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "1352226",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "394464",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1343",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5523881",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3681783",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "57546112",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5363580",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_7-07-29-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_7-07-29-24-ExportPackage/beartoothManual_7-08-01-24_M300_run2_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.18:55",
+          "Name": "beartoothManual_7-08-01-24_M300_run2_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "250491236",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/beartoothManual_7-07-29-24-ExportPackage/beartoothManual_7_07_29_24-camera-locations.csv"
+    },
+    {
+      "package": "hoodRiver_19-07-05-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_19-07-05-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "890388",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "269767",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92230680",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48532000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1319",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5417945",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3994752",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "56386040",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5394870",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/hoodRiver_19-07-05-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/hoodRiver_19-07-05-24-ExportPackage/hoodRiver_19-07-05-24_M210_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-01-28.17:59",
+          "Name": "hoodRiver_19-07-05-24_M210_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "306559009",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/hoodRiver_19-07-05-24-ExportPackage/hoodRiver_19-07-05-24-camera-locations.csv"
+    },
+    {
+      "package": "hoodRiver_4-07-05-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_4-07-05-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "1348762",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "373990",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92230680",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48532000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1318",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5488876",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3976097",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "57683572",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:32",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5406492",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/hoodRiver_4-07-05-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/hoodRiver_4-07-05-24-ExportPackage/hoodRiver_4-07-05-24-M210_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-01-28.17:51",
+          "Name": "hoodRiver_4-07-05-24-M210_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "227038163",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/hoodRiver_4-07-05-24-ExportPackage/hoodRiver_4-07-05-24-camera-locations.csv"
+    },
+    {
+      "package": "kremmling_10-06-05-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_10-06-05-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "114456",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "35183",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1335",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5413281",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3341971",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "55609349",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5433947",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/kremmling_10-06-05-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/kremmling_10-06-05-24-ExportPackage/kremmling_10-07-11-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.17:36",
+          "Name": "kremmling_10-07-11-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "336910730",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/kremmling_10-06-05-24-ExportPackage/kremmling_10-06-05-24-camera-locations.csv"
+    },
+    {
+      "package": "kremmling_2-06-05-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "1797307",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "539063",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1334",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5388249",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3952121",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "56800286",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5364266",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/kremmling_2-06-05-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/kremmling_2-06-05-24-ExportPackage/kremmling_2-06-05-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.17:51",
+          "Name": "kremmling_2-06-05-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "316809764",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/kremmling_2-06-05-24-ExportPackage/kremmling_2-06-05-24-camera-locations.csv"
+    },
+    {
+      "package": "kremmling_22-06-05-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_22-06-05-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "469686",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "148181",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1335",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5253512",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3717236",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "54871828",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:37",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5371684",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/kremmling_22-06-05-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/kremmling_22-06-05-24-ExportPackage/kremmling_22_2-07-11-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.17:58",
+          "Name": "kremmling_22_2-07-11-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "343172316",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/kremmling_22-06-05-24-ExportPackage/kremmling_22-06-05-24-camera-locations.csv"
+    },
+    {
+      "package": "mtst_13-07-16-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "3874280",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "1145133",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1331",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5319939",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "4018840",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:40",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "56982196",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5373839",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_13-07-16-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_13-07-16-24-ExportPackage/mtst_13-07-16-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.19:07",
+          "Name": "mtst_13-07-16-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "278400554",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/mtst_13-07-16-24-ExportPackage/mtst_13-07-16-24-camera-locations.csv"
+    },
+    {
+      "package": "mtst_15-07-16-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_15-07-16-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "826640",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "234199",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1331",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5465069",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3711539",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "56620105",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5446477",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_15-07-16-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_15-07-16-24-ExportPackage/mtst_15-07-16-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.19:24",
+          "Name": "mtst_15-07-16-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "253017814",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/mtst_15-07-16-24-ExportPackage/mtst_15-07-16-24-camera-locations.csv"
+    },
+    {
+      "package": "mtst_26-07-16-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_26-07-16-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "1403773",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "398467",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1331",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5492593",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3809655",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:41",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "57841710",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5359426",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_26-07-16-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_26-07-16-24-ExportPackage/mtst_26-07-16-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.19:54",
+          "Name": "mtst_26-07-16-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "199107976",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/mtst_26-07-16-24-ExportPackage/mtst_26-07-16-24-camera-locations.csv"
+    },
+    {
+      "package": "mtst_30-07-17-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_30-07-17-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "3464360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "947975",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1331",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5455715",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3590031",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "55507116",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5508724",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_30-07-17-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_30-07-17-24-ExportPackage/mtst_30-07-17-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.19:57",
+          "Name": "mtst_30-07-17-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "304144730",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/mtst_30-07-17-24-ExportPackage/mtst_30-07-17-24-camera-locations.csv"
+    },
+    {
+      "package": "mtst_31-07-17-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_31-07-17-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "519319",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "152310",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1331",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5208189",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3786000",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:42",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "54466158",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5406305",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_31-07-17-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_31-07-17-24-ExportPackage/mtst_31-07-17-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.20:02",
+          "Name": "mtst_31-07-17-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "258852762",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/mtst_31-07-17-24-ExportPackage/mtst_31-07-17-24-camera-locations.csv"
+    },
+    {
+      "package": "mtst_35-07-17-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_35-07-17-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "8542136",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "2469070",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1331",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5397822",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3534722",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "56455974",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5472567",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_35-07-17-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_35-07-17-24-ExportPackage/mtst_35-07-17-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.20:06",
+          "Name": "mtst_35-07-17-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "284607704",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/mtst_35-07-17-24-ExportPackage/mtst_35-07-17-24-camera-locations.csv"
+    },
+    {
+      "package": "mtst_5-07-17-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_5-07-17-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "3013457",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "876865",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92482164",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48664360",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1330",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5404444",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3881158",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:43",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "55462986",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5454546",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_5-07-17-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_5-07-17-24-ExportPackage/mtst_5-07-17-24_M300_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.18:59",
+          "Name": "mtst_5-07-17-24_M300_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "236054146",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/mtst_5-07-17-24-ExportPackage/mtst_5-07-17-24-camera-locations.csv"
+    },
+    {
+      "package": "sistersRanger_14-06-25-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "1814673",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "558042",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92230680",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48532000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1323",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5361735",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3959972",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "55397447",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5393738",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_14-06-25-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14-06-25-24-M210_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-01-28.17:26",
+          "Name": "sistersRanger_14-06-25-24-M210_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "340434783",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14-06-25-24-camera-locations.csv"
+    },
+    {
+      "package": "sistersRanger_19-07-03-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_19-07-03-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "951751",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "270172",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92230680",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48532000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1323",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5389624",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3499054",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "56433104",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:33",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5444206",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_19-07-03-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_19-07-03-24-ExportPackage/sistersRanger_19-07-03-24-M210_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-01-28.17:49",
+          "Name": "sistersRanger_19-07-03-24-M210_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "279873124",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/sistersRanger_19-07-03-24-ExportPackage/sistersRanger_19-07-03-24-camera-locations.csv"
+    },
+    {
+      "package": "sistersRanger_2-06-28-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_2-06-28-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "1005438",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "299183",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92230680",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48532000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1322",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5438985",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3485860",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "57776883",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5399923",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_2-06-28-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_2-06-28-24-ExportPackage/sistersRanger_2-06-28-24_M210_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-01-28.17:38",
+          "Name": "sistersRanger_2-06-28-24_M210_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "294065921",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/sistersRanger_2-06-28-24-ExportPackage/sistersRanger_2-06-28-24-camera-locations.csv"
+    },
+    {
+      "package": "sistersRanger_36-06-25-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_36-06-25-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "601335",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "183325",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92230680",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48532000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1323",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5294916",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3602355",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "54856335",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:34",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5439423",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_36-06-25-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_36-06-25-24-ExportPackage/sistersRanger_36-06-25-24_M210_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-01-28.17:20",
+          "Name": "sistersRanger_36-06-25-24_M210_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "325333750",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/sistersRanger_36-06-25-24-ExportPackage/sistersRanger_36-06-25-24-camera-locations.csv"
+    },
+    {
+      "package": "sistersRanger_37-07-03-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_37-07-03-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "2049998",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "597852",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92230680",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48532000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1323",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5308947",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3499188",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "56825383",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5455322",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_37-07-03-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_37-07-03-24-ExportPackage/sistersRanger_37-07-03-24-M210_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-01-28.17:41",
+          "Name": "sistersRanger_37-07-03-24-M210_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "252840727",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/sistersRanger_37-07-03-24-ExportPackage/sistersRanger_37-07-03-24-camera-locations.csv"
+    },
+    {
+      "package": "sistersRanger_6-06-25-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:45",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "3475705",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:45",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "973874",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:45",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92230680",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:45",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48532000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:45",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1322",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:45",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5365978",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:45",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3538147",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "57419752",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:45",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5353096",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_6-06-25-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6-06-25-24-M210_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-21.10:00",
+          "Name": "sistersRanger_6-06-25-24-M210_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "315109184",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6-06-25-24-camera-locations.csv"
+    },
+    {
+      "package": "sistersRanger_8-06-28-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_8-06-28-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "3156037",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "933913",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:36",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92230680",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48532000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1322",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-10-16.16:49",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5395368",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3536922",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "58187213",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:35",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5438594",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_8-06-28-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_8-06-28-24-ExportPackage/sistersRanger_8-06-28-24_M210_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-01-28.17:31",
+          "Name": "sistersRanger_8-06-28-24_M210_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "387502241",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/sistersRanger_8-06-28-24-ExportPackage/sistersRanger_8-06-28-24-camera-locations.csv"
+    },
+    {
+      "package": "sistersRanger_9-06-28-24-ExportPackage",
+      "year": 2024,
+      "raster_package": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_9-06-28-24-ExportPackage",
+      "blockers": [],
+      "rasters": {
+        "NEON_D13_NIWO_reflectance_per_pixel.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel.csv",
+          "Owner": "pavancub24",
+          "Size": "1426471",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_reflectance_per_pixel_half.csv": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "NEON_D13_NIWO_reflectance_per_pixel_half.csv",
+          "Owner": "pavancub24",
+          "Size": "417949",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic.h5": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "Owner": "pavancub24",
+          "Size": "92230680",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped",
+          "Owner": "pavancub24",
+          "Size": "48532000",
+          "Type": "data-object"
+        },
+        "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "NEON_D13_NIWO_test_aligned_orthomosaic__reflectance_corrected_flipped.hdr",
+          "Owner": "pavancub24",
+          "Size": "1322",
+          "Type": "data-object"
+        },
+        "aligned_aspect.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "aligned_aspect.tif",
+          "Owner": "pavancub24",
+          "Size": "5443434",
+          "Type": "data-object"
+        },
+        "aligned_dem.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "aligned_dem.tif",
+          "Owner": "pavancub24",
+          "Size": "3549471",
+          "Type": "data-object"
+        },
+        "aligned_orthomosaic.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "aligned_orthomosaic.tif",
+          "Owner": "pavancub24",
+          "Size": "57237002",
+          "Type": "data-object"
+        },
+        "aligned_slope.tif": {
+          "Description": "",
+          "Modify Time": "2025-04-04.02:44",
+          "Name": "aligned_slope.tif",
+          "Owner": "pavancub24",
+          "Size": "5420826",
+          "Type": "data-object"
+        }
+      },
+      "original_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_9-06-28-24-ExportPackage",
+      "original_mosaics": [
+        {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_9-06-28-24-ExportPackage/sistersRanger_9-06-28-24-M210_ORTHO.tif",
+          "Description": "",
+          "Modify Time": "2025-02-13.20:14",
+          "Name": "sistersRanger_9-06-28-24-M210_ORTHO.tif",
+          "Owner": "pavancub24",
+          "Size": "240516873",
+          "Type": "data-object"
+        }
+      ],
+      "camera_path": "/private/tmp/spectralbridge-drone-campaign-20261204/cameras/sistersRanger_9-06-28-24-ExportPackage/sistersRanger_9-06-28-24-camera-locations.csv"
+    }
+  ],
+  "limitations": [
+    "Remote names/sizes and downloaded camera CSVs; no implied radiometry/geometry approval"
+  ]
+}

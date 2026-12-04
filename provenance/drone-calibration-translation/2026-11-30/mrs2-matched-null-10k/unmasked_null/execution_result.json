@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "scope": "calibration_baseline",
+  "signature": "6c39c417db7308ec63b9597e23d0ceebbf8e1e2d1024da2dbb892233f8673e0a",
+  "run_root": "/private/tmp/spectralbridge-mrs2-pair-20261130/execution/mrs2_micasense_landsat_unmasked_null_10k_20261130_v1/6c39c417db7308ec",
+  "flight_products": "/private/tmp/spectralbridge-mrs2-pair-20261130/execution/mrs2_micasense_landsat_unmasked_null_10k_20261130_v1/6c39c417db7308ec/flight_products",
+  "flights": {
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage": {
+      "status": "complete",
+      "flight_dir": "/private/tmp/spectralbridge-mrs2-pair-20261130/execution/mrs2_micasense_landsat_unmasked_null_10k_20261130_v1/6c39c417db7308ec/flight_products/2023_AOP-MRS2-08-14-23-ExportPackage/AOP_MRS2_20230814"
+    }
+  },
+  "targets": [
+    "Landsat_8_OLI",
+    "Landsat_9_OLI-2"
+  ],
+  "output_scale_factor": 10000.0
+}

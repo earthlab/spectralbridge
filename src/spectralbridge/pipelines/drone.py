@@ -3697,6 +3697,7 @@ def run_drone_pipeline(
     translation_target_sensors: Sequence[str] | None = None,
     translation_naming_style: str = "legacy",
     translation_output_scale_factor: float = 1.0,
+    translation_brightness_system_pair: str | None = None,
 ) -> dict[str, Any]:
     """Run the drone pipeline from local HDF5 or reflectance TIFF sources.
 
@@ -3768,6 +3769,8 @@ def run_drone_pipeline(
         Explicit camera CSV, same-grid surface, assignment policy, height datum and provenance. Nearest-camera scenarios require acknowledgement and remain labelled as assumptions.
     processing_mask : dict, optional
         Same-grid categorical exclusion mask with explicit keep value/codes and provenance; applies to fitting and application without changing source pixels.
+    translation_brightness_system_pair : str, optional
+        Explicit draft NIWO percent table applied after OLI translation; defaults off.
     translation_target_sensors : sequence of str, optional
         Explicit complete target subset from the reviewed translation registry.
     translation_naming_style : str, default='legacy'
@@ -3828,6 +3831,8 @@ def run_drone_pipeline(
         raise ValueError("parquet_chunk_size must be at least 1")
     if landsat_search_days < 0:
         raise ValueError("landsat_search_days must be non-negative")
+    if translation_brightness_system_pair is not None and not apply_translation:
+        raise ValueError("Translation brightness requires apply_translation=True")
     if apply_translation:
         if translation_coefficients is None:
             translation_coefficients = packaged_drone_translation_coefficients_path()
@@ -3875,7 +3880,7 @@ def run_drone_pipeline(
             "scientific_qa_status": "pending",
             "spectral_branch": "affine_cross_sensor_translation",
             "brightness_offset": 0.0,
-            "brightness_adjustment_requested": bool(apply_brightness_adjustment or brightness_calibration is not None),
+            "brightness_adjustment_requested": bool(apply_brightness_adjustment or brightness_calibration is not None or translation_brightness_system_pair is not None),
             "brightness_adjustment_applied": False,
             "cloud_mask_applied": False,
             "ndvi_brdf_bins_enabled": bool(use_ndvi_brdf_bins),
@@ -3898,6 +3903,7 @@ def run_drone_pipeline(
             "translation_target_sensors": list(translation_target_sensors) if translation_target_sensors is not None else None,
             "translation_naming_style": translation_naming_style,
             "translation_output_scale_factor": float(translation_output_scale_factor),
+            "translation_brightness_system_pair": translation_brightness_system_pair,
             "landsat_qa_requested": bool(landsat_qa),
             "landsat_product": (
                 str(landsat_product) if landsat_product is not None else None
@@ -3949,6 +3955,7 @@ def run_drone_pipeline(
             "extraction_mode": actual_extraction_mode,
             "merge_extractions": bool(merge_extractions),
             "translation_requested": bool(apply_translation),
+            "translation_brightness_system_pair": translation_brightness_system_pair,
             "translation_weighting": translation_weighting,
             "translation_strict": bool(translation_strict),
             "translation_target_sensors": list(translation_target_sensors) if translation_target_sensors is not None else None,
@@ -4106,7 +4113,7 @@ def run_drone_pipeline(
                 "topo_ready": False,
                 "brdf_ready": False,
                 "correction_failed": False,
-                "brightness_requested": bool(apply_brightness_adjustment or brightness_calibration is not None),
+                "brightness_requested": bool(apply_brightness_adjustment or brightness_calibration is not None or translation_brightness_system_pair is not None),
                 "brightness_applied": False,
                 "cloud_applied": False,
                 "translation_requested": bool(apply_translation),
@@ -4424,10 +4431,13 @@ def run_drone_pipeline(
                         corrected_hdr,
                         output_stem=translated_stem,
                         plan=plan,
+                        **({"brightness_system_pair": translation_brightness_system_pair} if translation_brightness_system_pair is not None else {}),
                         overwrite=dependent_overwrite,
                         **({"output_scale_factor": translation_output_scale_factor} if translation_output_scale_factor != 1.0 else {}),
                         **({"translation_metadata": {"campaign_inputs": campaign_audit}} if campaign_audit is not None else {}),
                     )
+                    if translation_result.get("brightness_adjustment") is not None:
+                        file_audit["flags"]["brightness_applied"] = True
                     translation_runs.append((plan, translation_result))
                     results["translation_outputs"].append(
                         translation_result["output_img"]

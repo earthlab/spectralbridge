@@ -1,0 +1,584 @@
+{
+  "blocked": [
+    {
+      "error": "BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+      "input": "/private/tmp/spectralbridge-random-two-20261130/execution/prepared_sources/2023/AOP-Ruby-08-14-23-ExportPackage/verified_reflectance.tif"
+    }
+  ],
+  "failed": [],
+  "matched_source_outputs": [],
+  "merged": null,
+  "merged_csv": null,
+  "outputs": [],
+  "platform": "drone",
+  "processed": [],
+  "qa_summary": {
+    "attempted_total": 1,
+    "average_successful_flight_seconds": null,
+    "blocked_scientific_count": 1,
+    "brightness_adjustment_applied": true,
+    "brightness_adjustment_requested": true,
+    "brightness_offset": 0.0,
+    "cloud_mask_applied": false,
+    "comparison_neon_product": null,
+    "configuration": {
+      "apply_brdf": true,
+      "apply_topo": true,
+      "brdf_validation_policy": "source-footprint-resolved-predictions-v1",
+      "brightness_calibration": {
+        "bands": [
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 444.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 475.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 531.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 560.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 650.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 668.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 705.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 717.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 740.0
+          },
+          {
+            "gain": 1.0,
+            "offset": 0.0,
+            "wavelength_nm": 862.0
+          }
+        ],
+        "calibration_id": "IDENTITY_STAND_IN_SOFTWARE_TEST_ONLY",
+        "equation": "calibrated_reflectance = gain * decoded_reflectance + offset",
+        "flight_id": "AOP_Ruby_20230814",
+        "provenance": "User-requested software test: gain=1, offset=0; no measured brightness calibration or empirical accuracy claim.",
+        "purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+        "schema_version": 1,
+        "source_derivation": {
+          "original_source_sha256": "769c6a9599bc242e7ed8f0fae5e69d324fbbc0f02adb18386c19703f5f9d6cb2",
+          "provider_declaration_sha256": "6a1a61222249a84211c36d1da8f20762bb3793277c723c46634c4c56f0e62acf",
+          "recipe_sha256": "da455c938021c15bbd39cd795f2e8515b4d33aed1d63a8f54de7d2e253bd837d"
+        },
+        "source_sha256": "fc6ae150587b6b5122dd898727b8ded436380070544596e8b9003b7cfd9cb2eb",
+        "status": "REVIEWED"
+      },
+      "campaign_inputs": {
+        "camera_geometry": {
+          "assignment_policy": "nearest_camera_scenario",
+          "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+          "camera_locations": "/private/tmp/spectralbridge-random-two-20261130/execution/staged_sources/2023_AOP-Ruby-08-14-23-ExportPackage/camera/AOP-RUBY-8-14-2023-camera-locations.csv",
+          "camera_locations_identity": {
+            "modified_time_ns": 1796060560250958231,
+            "size_bytes": 997120
+          },
+          "camera_sha256": "40964dcc5167b033babfa5e24b38b6be60ddf79dd19944c07ed68b4760ef1f15",
+          "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+          "max_view_zenith_deg": 85,
+          "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test.",
+          "surface": "/private/tmp/spectralbridge-random-two-20261130/execution/staged_sources/2023_AOP-Ruby-08-14-23-ExportPackage/auxiliary/surface/aligned_dem.tif",
+          "surface_identity": {
+            "modified_time_ns": 1796060529750167618,
+            "size_bytes": 6338350
+          }
+        }
+      },
+      "extraction_mode": "full",
+      "landsat_qa": false,
+      "landsat_search_days": 16,
+      "merge_extractions": false,
+      "require_solar_geometry": true,
+      "translation_naming_style": "micasense",
+      "translation_output_scale_factor": 1000.0,
+      "translation_requested": true,
+      "translation_strict": false,
+      "translation_target_sensors": [
+        "Landsat_8_OLI",
+        "Landsat_9_OLI-2"
+      ],
+      "translation_weighting": "site_balanced",
+      "use_ndvi_brdf_bins": false
+    },
+    "created_utc": "2026-11-30T17:44:52.411573+00:00",
+    "discovered_total": 1,
+    "drone_manifest_path": "/private/tmp/spectralbridge-random-two-20261130/execution/reviewed_manifests/AOP-Ruby-08-14-23-ExportPackage.csv",
+    "drone_manifest_timezone": "UTC",
+    "execution_status": "completed",
+    "extraction_mode": "full",
+    "failed_other_count": 0,
+    "files": [
+      {
+        "acquisition_datetime_source": "drone_manifest",
+        "acquisition_datetime_used": "2023-08-15T18:53:05.500000",
+        "acquisition_timezone": "UTC",
+        "base_name": "AOP_Ruby_20230814",
+        "brdf_status": "UNSUPPORTED",
+        "brightness_calibration_applied": true,
+        "campaign_inputs": {
+          "actual_mosaic_contributors": "UNKNOWN",
+          "camera_metadata": {
+            "actual_contributors": "UNVERIFIED",
+            "adopted_crs": "EPSG:26913",
+            "crs_overridden": false,
+            "crs_override_provenance": null,
+            "declared_crs": "EPSG:26913",
+            "distinct_positions": 507,
+            "maximum_rotation_orthogonality_error": 1.5541240516725452e-09,
+            "orientation_convention": "UNVERIFIED",
+            "path": "/private/tmp/spectralbridge-random-two-20261130/execution/staged_sources/2023_AOP-Ruby-08-14-23-ExportPackage/camera/AOP-RUBY-8-14-2023-camera-locations.csv",
+            "photo_rows": 5070,
+            "rotation_determinant_range": [
+              0.9999999985587804,
+              1.0000000013982802
+            ],
+            "source_sha256": "40964dcc5167b033babfa5e24b38b6be60ddf79dd19944c07ed68b4760ef1f15",
+            "timestamps": "NOT_PRESENT_IN_THIS_CONTRACT",
+            "vertical_datum": "UNVERIFIED"
+          },
+          "inputs": {
+            "camera_geometry": {
+              "assignment_policy": "nearest_camera_scenario",
+              "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+              "camera_locations": "/private/tmp/spectralbridge-random-two-20261130/execution/staged_sources/2023_AOP-Ruby-08-14-23-ExportPackage/camera/AOP-RUBY-8-14-2023-camera-locations.csv",
+              "camera_locations_identity": {
+                "modified_time_ns": 1796060560250958231,
+                "size_bytes": 997120
+              },
+              "camera_sha256": "40964dcc5167b033babfa5e24b38b6be60ddf79dd19944c07ed68b4760ef1f15",
+              "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+              "max_view_zenith_deg": 85,
+              "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test.",
+              "surface": "/private/tmp/spectralbridge-random-two-20261130/execution/staged_sources/2023_AOP-Ruby-08-14-23-ExportPackage/auxiliary/surface/aligned_dem.tif",
+              "surface_identity": {
+                "modified_time_ns": 1796060529750167618,
+                "size_bytes": 6338350
+              }
+            }
+          },
+          "interpretation": "Declared operational geometry; not independent reflectance validation",
+          "keep_mask_path": "/AOP-Ruby-08-14-23-ExportPackage/Reflectance/Metadata/Campaign_Keep_Mask",
+          "retained_pixels": 2006743,
+          "schema_version": 1,
+          "total_pixels": 2028600
+        },
+        "corrected_raster": "AOP_Ruby_20230814__corrected.img",
+        "corrected_raster_path": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/AOP_Ruby_20230814/AOP_Ruby_20230814__corrected.img",
+        "correction_failure_reason": "BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+        "correction_status_source": "live_run",
+        "drone_manifest_path": "/private/tmp/spectralbridge-random-two-20261130/execution/reviewed_manifests/AOP-Ruby-08-14-23-ExportPackage.csv",
+        "elapsed_seconds": 5.139,
+        "error": "BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+        "execution_status": "completed",
+        "extraction_mode": "full",
+        "flags": {
+          "brdf_applied": false,
+          "brdf_fallback_due_to_nodata": false,
+          "brdf_ready": true,
+          "brdf_requested": true,
+          "brightness_applied": true,
+          "brightness_requested": true,
+          "camera_geometry_applied": true,
+          "cloud_applied": false,
+          "correction_failed": true,
+          "ndvi_brdf_bins_enabled": false,
+          "processing_mask_applied": false,
+          "reused_existing_corrected": false,
+          "topo_applied": true,
+          "topo_fallback_due_to_nodata": false,
+          "topo_ready": true,
+          "topo_requested": true,
+          "translation_applied": false,
+          "translation_requested": true
+        },
+        "flight_dir": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/AOP_Ruby_20230814",
+        "flight_stem": "AOP_Ruby_20230814",
+        "full_extraction_csv_error": null,
+        "full_extraction_csv_filename": null,
+        "full_extraction_csv_path": null,
+        "full_extraction_filename": "AOP_Ruby_20230814__full.parquet",
+        "full_extraction_path": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/AOP_Ruby_20230814/AOP_Ruby_20230814__full.parquet",
+        "input_h5_filename": null,
+        "input_h5_path": null,
+        "input_source_filename": "verified_reflectance.tif",
+        "input_source_path": "/private/tmp/spectralbridge-random-two-20261130/execution/prepared_sources/2023/AOP-Ruby-08-14-23-ExportPackage/verified_reflectance.tif",
+        "input_source_type": "tiff",
+        "manifest_flight_datetime": "2023-08-15T18:53:05.500000+00:00",
+        "matched_source_products": [],
+        "merged_csv_error": null,
+        "merged_csv_filename": null,
+        "merged_csv_path": null,
+        "merged_filename": null,
+        "metadata": {
+          "bands": 10,
+          "lines": 1035,
+          "nodata": null,
+          "samples": 1960,
+          "wavelength_units": "nanometers"
+        },
+        "nodata_patch_applied": false,
+        "overlay_debug_filename": null,
+        "overlay_debug_path": null,
+        "platform": "drone",
+        "polygon_csv_error": null,
+        "polygon_csv_filename": null,
+        "polygon_csv_path": null,
+        "polygon_extraction_attempted": false,
+        "polygon_extraction_ran": false,
+        "polygon_extraction_skipped_reason": null,
+        "polygon_filename": null,
+        "polygon_index_filename": null,
+        "polygon_index_path": null,
+        "polygon_path": null,
+        "prepared_h5_filename": "AOP_Ruby_20230814__working.h5",
+        "prepared_h5_path": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/AOP_Ruby_20230814/AOP_Ruby_20230814__working.h5",
+        "publication_figure_paths": [],
+        "qa_json_filename": "AOP_Ruby_20230814__qa.json",
+        "qa_json_path": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/AOP_Ruby_20230814/AOP_Ruby_20230814__qa.json",
+        "qa_plot_filename": "AOP_Ruby_20230814__qa.png",
+        "qa_plot_path": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/AOP_Ruby_20230814/AOP_Ruby_20230814__qa.png",
+        "qa_preview": {
+          "merged_preview": {
+            "columns_previewed": [],
+            "filter_applied": null,
+            "path": null,
+            "rows_previewed": 0,
+            "rows_total": 0
+          },
+          "nodata": {
+            "corrected_nodata_pct": 1.7823622202504192,
+            "nodata_value": null,
+            "raw_nodata_pct": 1.2190180419994086
+          },
+          "polygon": {
+            "path": null,
+            "warning": null
+          }
+        },
+        "qa_warnings": [
+          "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+        ],
+        "radiometry": {
+          "convention": "physical = scale * stored + offset",
+          "encoding": {
+            "brightness_calibration_id": "IDENTITY_STAND_IN_SOFTWARE_TEST_ONLY",
+            "brightness_calibration_sha256": "0a124709c3c0071416b9e66a8f4ec523bb14aff02d5fafbaaba826362df1ee7b",
+            "brightness_equation": "calibrated_reflectance = gain * decoded_reflectance + offset",
+            "brightness_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+            "brightness_source_sha256": "fc6ae150587b6b5122dd898727b8ded436380070544596e8b9003b7cfd9cb2eb",
+            "brightness_wavelengths_nm": [
+              444.0,
+              475.0,
+              531.0,
+              560.0,
+              650.0,
+              668.0,
+              705.0,
+              717.0,
+              740.0,
+              862.0
+            ],
+            "calibration_operations": "Already performed upstream; affine decoding only",
+            "encoding_verification_status": "VERIFIED_ENCODING",
+            "independent_physical_accuracy": "UNVERIFIED",
+            "input_encoding": "explicit_calibrated_affine",
+            "kind": "scaled_physical_reflectance",
+            "nodata": "NaN",
+            "normalization_evidence_sha256": "51c61bf4279039b8ba97be41ad49fca4a499e98edb003fdec413bde61fce464f",
+            "physical_calibration_status": "VERIFIED",
+            "processing_state": "calibrated_reflectance",
+            "quality_mask": {
+              "convention": "true means valid",
+              "provenance": "TIFF per-band GDAL masks and declared alpha; finite source samples",
+              "status": "DOCUMENTED"
+            },
+            "saturation": {
+              "status": "NOT_PROVIDED"
+            },
+            "scale_direction": "multiplier",
+            "source_alpha_band_indices": [],
+            "source_dtype": "float32",
+            "source_encoding_contract": {
+              "input_encoding": "explicit_calibrated_affine",
+              "offset": [
+                0.0001220703125,
+                9.1552734375e-05,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.009063720703125
+              ],
+              "processing_state": "calibrated_reflectance",
+              "provenance": "Explicit software-test source declaration: reuse established calibrated Metashape DN/32768 convention after this exact source original-band min/max inverse. Source lineage SHA256 51c61bf4279039b8ba97be41ad49fca4a499e98edb003fdec413bde61fce464f. Independent field accuracy is unverified; historical residuals retained.; brightness IDENTITY_STAND_IN_SOFTWARE_TEST_ONLY: User-requested software test: gain=1, offset=0; no measured brightness calibration or empirical accuracy claim.",
+              "scale": [
+                0.0001999847412109375,
+                0.00019998779296875,
+                0.0001999969482421875,
+                0.0001999969482421875,
+                0.0001999969482421875,
+                0.0001999969482421875,
+                0.0001999969482421875,
+                0.0001999969482421875,
+                0.0001999969482421875,
+                0.000199090576171875
+              ],
+              "schema_version": 1,
+              "verification_status": "VERIFIED_ENCODING",
+              "wavelengths_nm": [
+                444.0,
+                475.0,
+                531.0,
+                560.0,
+                650.0,
+                668.0,
+                705.0,
+                717.0,
+                740.0,
+                862.0
+              ]
+            },
+            "source_interpretation_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+            "source_spectral_band_indices": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "source_units": "fractional physical reflectance",
+            "source_units_attribute": "not supplied",
+            "source_valid_mask_path": "/AOP-Ruby-08-14-23-ExportPackage/Reflectance/Metadata/Source_Valid_Mask",
+            "stored_units": "scaled physical reflectance",
+            "valid_numerical_range": null
+          },
+          "offset": [
+            0.0001220703125,
+            9.1552734375e-05,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.009063720703125
+          ],
+          "provenance": "Explicit software-test source declaration: reuse established calibrated Metashape DN/32768 convention after this exact source original-band min/max inverse. Source lineage SHA256 51c61bf4279039b8ba97be41ad49fca4a499e98edb003fdec413bde61fce464f. Independent field accuracy is unverified; historical residuals retained.; brightness IDENTITY_STAND_IN_SOFTWARE_TEST_ONLY: User-requested software test: gain=1, offset=0; no measured brightness calibration or empirical accuracy claim.",
+          "scale": [
+            0.0001999847412109375,
+            0.00019998779296875,
+            0.0001999969482421875,
+            0.0001999969482421875,
+            0.0001999969482421875,
+            0.0001999969482421875,
+            0.0001999969482421875,
+            0.0001999969482421875,
+            0.0001999969482421875,
+            0.000199090576171875
+          ],
+          "status": "VALID"
+        },
+        "resolved_band_map": {
+          "blue": {
+            "index": 0,
+            "wavelength": 444.0
+          },
+          "green": {
+            "index": 3,
+            "wavelength": 560.0
+          },
+          "nir": {
+            "index": 9,
+            "wavelength": 862.0
+          },
+          "red": {
+            "index": 4,
+            "wavelength": 650.0
+          }
+        },
+        "scientific_qa_status": "blocked",
+        "solar_azimuth_max": 172.35696411132812,
+        "solar_azimuth_mean": 172.35431948971234,
+        "solar_azimuth_min": 172.35166931152344,
+        "solar_geometry_consistency": {
+          "acquisition_datetime": "2023-08-15T18:53:05.500000+00:00",
+          "acquisition_datetime_used": "2023-08-15T18:53:05.500000",
+          "candidate_positions": {
+            "timezone-aware": {
+              "azimuth_deg": 172.3543243408203,
+              "azimuth_difference_deg": -4.85110797399102e-06,
+              "datetime_utc": "2023-08-15T18:53:05.500000+00:00",
+              "zenith_deg": 26.002227783203125,
+              "zenith_difference_deg": -1.0933133722801358e-06
+            }
+          },
+          "datetime_timezone_interpretation": "timezone-aware",
+          "expected_solar_azimuth_deg": 172.3543243408203,
+          "expected_solar_zenith_deg": 26.002227783203125,
+          "h5_path": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/AOP_Ruby_20230814/AOP_Ruby_20230814__working.h5",
+          "scene_center_latitude": 40.03754741952006,
+          "scene_center_longitude": -105.51782239806568,
+          "solar_azimuth_difference_deg": -4.85110797399102e-06,
+          "solar_azimuth_max": 172.35696411132812,
+          "solar_azimuth_mean": 172.35431948971234,
+          "solar_azimuth_min": 172.35166931152344,
+          "solar_geometry_consistency_reason": "Provisional scene-center comparison: maximum angular residual 0.00 degrees (review bands 5/20 degrees; correction geometry unchanged)",
+          "solar_geometry_consistency_status": "PASS",
+          "solar_geometry_source": "manifest_computed",
+          "solar_zenith_difference_deg": -1.0933133722801358e-06,
+          "solar_zenith_max": 26.00279998779297,
+          "solar_zenith_mean": 26.002226689889753,
+          "solar_zenith_min": 26.00165367126465,
+          "source_solar_azimuth": {
+            "attributes": {},
+            "dtype": "float32",
+            "path": "/AOP-Ruby-08-14-23-ExportPackage/Reflectance/Metadata/Solar_Azimuth_Angle",
+            "shape": [
+              1035,
+              1960
+            ]
+          },
+          "source_solar_zenith": {
+            "attributes": {},
+            "dtype": "float32",
+            "path": "/AOP-Ruby-08-14-23-ExportPackage/Reflectance/Metadata/Solar_Zenith_Angle",
+            "shape": [
+              1035,
+              1960
+            ]
+          },
+          "supplied_solar_azimuth_circular_mean_deg": 172.35431948971234
+        },
+        "solar_geometry_source": "manifest_computed",
+        "solar_zenith_max": 26.00279998779297,
+        "solar_zenith_mean": 26.002226689889753,
+        "solar_zenith_min": 26.00165367126465,
+        "source_package": "AOP-Ruby-08-14-23-ExportPackage",
+        "source_package_path": "/private/tmp/spectralbridge-random-two-20261130/execution/prepared_sources/2023/AOP-Ruby-08-14-23-ExportPackage",
+        "status": "blocked_scientific",
+        "translated_library_paths": [],
+        "translation_naming_style": "micasense",
+        "translation_products": [],
+        "translation_qa_paths": [],
+        "working_h5_filename": "AOP_Ruby_20230814__working.h5",
+        "working_h5_path": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/AOP_Ruby_20230814/AOP_Ruby_20230814__working.h5",
+        "working_raster": "AOP_Ruby_20230814__envi.img",
+        "working_raster_path": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/AOP_Ruby_20230814/AOP_Ruby_20230814__envi.img"
+      }
+    ],
+    "input_source_path": "/private/tmp/spectralbridge-random-two-20261130/execution/prepared_sources/2023/AOP-Ruby-08-14-23-ExportPackage/verified_reflectance.tif",
+    "input_source_path_exists": true,
+    "input_source_path_resolved": "/private/tmp/spectralbridge-random-two-20261130/execution/prepared_sources/2023/AOP-Ruby-08-14-23-ExportPackage/verified_reflectance.tif",
+    "input_source_path_type": "file",
+    "landsat_product": null,
+    "landsat_qa_requested": false,
+    "landsat_search_days": 16,
+    "merge_extractions": false,
+    "merged_path": null,
+    "ndvi_brdf_bins_enabled": false,
+    "parquet_chunk_size": 2048,
+    "platform": "drone",
+    "polygon_path": null,
+    "qa_report_stage": "complete",
+    "qa_summary_figure": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/qa/summary/drone_qa_summary.png",
+    "qa_summary_pdf": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/qa_summary.pdf",
+    "qa_summary_pdf_filename": "qa_summary.pdf",
+    "require_solar_geometry": true,
+    "run_id": "d3c71e72122f5f488f01c6434d7852485dc1c3265f576f9c733dac3b089c2ad8",
+    "run_root": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage",
+    "schema_version": 2,
+    "scientific_qa_status": "blocked",
+    "skipped_no_polygon_overlap_count": 0,
+    "source_fingerprints": [
+      {
+        "modified_time_ns": 1796060692095631746,
+        "path": "/private/tmp/spectralbridge-random-two-20261130/execution/prepared_sources/2023/AOP-Ruby-08-14-23-ExportPackage/verified_reflectance.tif",
+        "size_bytes": 92895770
+      },
+      {
+        "modified_time_ns": 1796060690854053996,
+        "path": "/private/tmp/spectralbridge-random-two-20261130/execution/reviewed_manifests/AOP-Ruby-08-14-23-ExportPackage.csv",
+        "size_bytes": 6509
+      },
+      {
+        "modified_time_ns": 1795128418212018832,
+        "path": "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/provenance/drone-calibration-translation/2026-11-19/aop-translation-audit/aop_derived_micasense_to_landsat_fractional_reflectance_registry.json",
+        "size_bytes": 38854
+      }
+    ],
+    "spectral_branch": "affine_cross_sensor_translation",
+    "spectralbridge_version": "2.3.0rc1",
+    "status": "incomplete",
+    "status_counts": {
+      "blocked_scientific": 1,
+      "failed_other": 0,
+      "success_extracted": 0,
+      "success_qa_only_no_polygon_overlap": 0,
+      "success_qa_only_no_polygons": 0
+    },
+    "success_count": 0,
+    "success_extracted_count": 0,
+    "success_qa_only_no_polygon_overlap_count": 0,
+    "success_qa_only_no_polygons_count": 0,
+    "supported_input_extensions": [
+      ".h5",
+      ".tif",
+      ".tiff"
+    ],
+    "total_wall_time_seconds": 7.771,
+    "translated_merged_path": null,
+    "translation_coefficient_path": "provenance/drone-calibration-translation/2026-11-19/aop-translation-audit/aop_derived_micasense_to_landsat_fractional_reflectance_registry.json",
+    "translation_naming_style": "micasense",
+    "translation_output_scale_factor": 1000.0,
+    "translation_requested": true,
+    "translation_strict": false,
+    "translation_target_sensors": [
+      "Landsat_8_OLI",
+      "Landsat_9_OLI-2"
+    ],
+    "translation_weighting": "site_balanced"
+  },
+  "qa_summary_path": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/drone_qa_summary.json",
+  "qa_summary_pdf": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products/2023_AOP-Ruby-08-14-23-ExportPackage/qa_summary.pdf",
+  "status": "incomplete",
+  "translated_libraries": [],
+  "translated_merged": null,
+  "translation_outputs": []
+}

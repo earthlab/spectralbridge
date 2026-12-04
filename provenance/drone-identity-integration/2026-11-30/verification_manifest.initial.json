@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "observation_date": "2026-11-30",
+  "scope": "integration_test",
+  "end_to_end_completed": false,
+  "files": {
+    "README.md": "e04ac22fdf0f063d5206779cc09741edebda4bf0c6405e045a76cdefc381fd85",
+    "SPR1-06-28-23-ExportPackage/identity_brightness.json": "8869bf5469250c5b289265c1d1d831cb25cf47b86ce5e4740f0c0f4ea2014525",
+    "SPR1-06-28-23-ExportPackage/intake_result.json": "7b090c9ca892c63260b1f042435a798547c7a61dfa2845d1a70e15744e57f90c",
+    "SPR1-06-28-23-ExportPackage/prepared/source_recipe.json": "e9d8d8a067873de8ca76a6acb8b0874def04a48f1e458102685c867914a95f7e",
+    "cohort_intake.json": "dad40a2dff04eac002ece2829972bf7cf58df022787957edc4f194b78c1dab5b",
+    "kremmling_2-06-05-24-ExportPackage/identity_brightness.json": "e9ecf1c70fb556a9af3551e47cadb6a623ec88fa228f6dc39f8cb78250cdb450",
+    "kremmling_2-06-05-24-ExportPackage/intake_result.json": "57b631a04a2312979911915cde8fe991781114a6df06e0eabf518364914de2bf",
+    "kremmling_2-06-05-24-ExportPackage/prepared/source_recipe.json": "30b874068d782a472dcd78b3a32c6dacc1a84f8fc451a40d774be1a8c0342440",
+    "mtst_13-07-16-24-ExportPackage/identity_brightness.json": "92c4f3224938c87111a5a95bb76bdcf2a2176c5ebbcfb796fc64e399667683a8",
+    "mtst_13-07-16-24-ExportPackage/intake_result.json": "cefae9fcdcdc4b7730a5567d6bf15c2d2240c7544fb71612d9bf826c322f520a",
+    "mtst_13-07-16-24-ExportPackage/prepared/source_recipe.json": "4afd96e12f69b1f6dfa6b15f116927d6eff9c0038777338467c45f019b245e99",
+    "sistersRanger_14-06-25-24-ExportPackage/identity_brightness.json": "16357fcc1e9c0b2b98f3f8ebc8441c693c8e33da77966aef229e52a8d6e55b1a",
+    "sistersRanger_14-06-25-24-ExportPackage/intake_result.json": "67e4e060d9d477cb0f4d43b6130776208c47f7b5c7c61b3f3284e0b17e8c6347",
+    "sistersRanger_14-06-25-24-ExportPackage/prepared/source_recipe.json": "952a98eefac6f61de41d37ae11ecbf5a9d32909284bb92dedb48761f85549bbe"
+  },
+  "implementation": {
+    "scripts/drone_integration_cohort.py": "c54bb825da11f64f4d1453318781cb1d593936403ac8633a147c5bfae9dcb344",
+    "scripts/drone_vm_campaign.py": "2cd2d7fd847790b3097ba280040a9584c143340cf80368060937e795c3c93ac3",
+    "src/spectralbridge/drone_campaign_inputs.py": "f905e19b1e3ba923506e386af99bd70159080ae50e757f095c1d027d3084d1e3",
+    "examples/drone_cyverse_identity_test.ipynb": "079ba2a870c7b2ee8a50a0c461b1202099d30d1457be2fd5055426839ab3ab66"
+  }
+}

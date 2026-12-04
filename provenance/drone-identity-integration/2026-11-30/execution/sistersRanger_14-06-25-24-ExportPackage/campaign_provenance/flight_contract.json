@@ -1,0 +1,50 @@
+{
+  "auxiliary_sources": {
+    "surface": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/aligned_dem.tif"
+  },
+  "brightness_json": "/private/tmp/spectralbridge-four-flight-execution-20261130/contracts/sistersRanger_14-06-25-24-ExportPackage/identity_brightness.json",
+  "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_14-06-25-24-ExportPackage",
+  "camera_filename": "sistersRanger_14-06-25-24-camera-locations.csv",
+  "camera_geometry": {
+    "assignment_policy": "nearest_camera_scenario",
+    "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+    "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+    "max_view_zenith_deg": 85,
+    "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+  },
+  "pipeline": {
+    "apply_brdf": true,
+    "apply_topo": true,
+    "drone_manifest_timezone": "UTC",
+    "extraction_mode": "full",
+    "parquet_chunk_size": 2048
+  },
+  "source_radiometry": {
+    "convention": "physical = scale * stored + offset",
+    "encoding": {
+      "independent_physical_accuracy": "UNVERIFIED",
+      "kind": "scaled_physical_reflectance",
+      "normalization_evidence_sha256": "353e7672fa367be4523aa49b495a8b0ca5df2cf50c985a089b3626ee0133a3af",
+      "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+      "scale_direction": "multiplier",
+      "source_interpretation_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY"
+    },
+    "offset": 0.0,
+    "provenance": "Reuse the established calibrated Metashape orthomosaic convention rho=DN/32768 from the prior drone source-encoding decisions. Invert this flight original-band min/max normalization using the measured, source-SHA-bound original extrema, not a universal /10000 decoder. Numerical evidence: provenance/drone-identity-integration/2026-11-30/source-lineage/sistersRanger_14-06-25-24-ExportPackage/numeric_encoding.json. Explicit integration-test source interpretation; independent field accuracy remains UNVERIFIED; historical border residuals are retained.",
+    "scale": 0.0001999969482421875,
+    "status": "VALID"
+  },
+  "source_sha256": "88e4205ab64817a70c2323bbf237557e206e0bfef52346cf6d2704a2d841ab5b",
+  "wavelengths_nm": [
+    444,
+    475,
+    531,
+    560,
+    650,
+    668,
+    705,
+    717,
+    740,
+    862
+  ]
+}

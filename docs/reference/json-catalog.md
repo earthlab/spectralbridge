@@ -85,3 +85,14 @@ similar.
 6. Keep the old and new values traceable in version control.
 
 Changing scientific JSON is a scientific-method change, not a formatting task.
+
+Added 2026-12-03: `src/spectralbridge/data/brightness/micasense_to_hls_niwo_20230814_masked.json`
+is the provider's draft 23-ROI/115-pair NIWO masked MicaSense-to-HLS percent table.
+The drone translation consumer applies its five OLI B1–B5 gains only on explicit
+selection. Full configuration/hash are retained in output provenance; see
+[drone usage and limitations](../vignettes/drone-processing.md#niwo-masked-micasense-to-hls-brightness-values).
+
+Applicability clarified by the user on 2026-12-03: NIWO identifies the calibration
+site; this is the general brightness table across drone analyses using the
+five-band MicaSense-to-OLI relationship, rather than a NIWO-only selection.
+Original supplied values and draft metadata remain unchanged.

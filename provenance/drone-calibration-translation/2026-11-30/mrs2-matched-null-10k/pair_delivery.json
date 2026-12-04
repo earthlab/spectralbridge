@@ -1,0 +1,24 @@
+{
+  "unmasked_null": {
+    "receipt": {
+      "destination": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/spectralbridge_processed/mrs2_micasense_landsat_unmasked_null_10k_20261130_v1_calibration_baseline_cd50fcfef81d108e",
+      "completion_receipt": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/spectralbridge_processed/mrs2_micasense_landsat_unmasked_null_10k_20261130_v1_calibration_baseline_cd50fcfef81d108e/completion/campaign_complete.json",
+      "verified_objects": 39,
+      "signature": "6c39c417db7308ec63b9597e23d0ceebbf8e1e2d1024da2dbb892233f8673e0a"
+    },
+    "target_storage_factor": 10000,
+    "brightness_mode": "none",
+    "mask_threshold_fraction": null
+  },
+  "masked10_null": {
+    "receipt": {
+      "destination": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/spectralbridge_processed/mrs2_micasense_landsat_masked10_null_10k_20261130_v1_calibration_baseline_cd9db12d3440baa1",
+      "completion_receipt": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/spectralbridge_processed/mrs2_micasense_landsat_masked10_null_10k_20261130_v1_calibration_baseline_cd9db12d3440baa1/completion/campaign_complete.json",
+      "verified_objects": 41,
+      "signature": "c24007a36c1e56bd9e1ccb9ccbabb378d3e590d133ffaef1f8a26373aa3b858e"
+    },
+    "target_storage_factor": 10000,
+    "brightness_mode": "none",
+    "mask_threshold_fraction": 0.1
+  }
+}

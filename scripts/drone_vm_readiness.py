@@ -30,7 +30,7 @@ def camera_entry(backend, collection, *, explicit_name=None):
     return matches[0]
 
 
-def stage_camera(backend, entry, destination, *, crs_override=None, crs_override_provenance=None):
+def stage_camera(backend, entry, destination, *, crs_override=None, crs_override_provenance=None, allow_duplicate_photo_ids=False):
     """Download only the small camera table, verify/reuse bytes, and retain its CRS evidence."""
     from drone_cloud_workflow import sha256, write_json
 
@@ -50,13 +50,15 @@ def stage_camera(backend, entry, destination, *, crs_override=None, crs_override
                 raise ValueError("Incomplete camera transfer")
             # Validate before replacing a previously valid local copy.
             read_metashape_camera_locations(temporary, crs_override=crs_override,
-                                            crs_override_provenance=crs_override_provenance)
+                                            crs_override_provenance=crs_override_provenance,
+                                            allow_duplicate_photo_ids=allow_duplicate_photo_ids)
             temporary.replace(target)
             write_json(receipt, {"remote": entry.to_dict(), "sha256": sha256(target)})
         finally:
             temporary.unlink(missing_ok=True)
     _, metadata = read_metashape_camera_locations(
-        target, crs_override=crs_override, crs_override_provenance=crs_override_provenance)
+        target, crs_override=crs_override, crs_override_provenance=crs_override_provenance,
+                                            allow_duplicate_photo_ids=allow_duplicate_photo_ids)
     return metadata
 
 
@@ -81,21 +83,29 @@ def readiness_report(inventory, *, cameras, calibrations, translation_coefficien
     for package in inventory.eligible_packages:
         key = package.remote_package_path
         reasons = []
+        contract = flight_contracts.get(key, {}) if flight_contracts is not None else {}
+        post = contract.get('brightness_mode') == 'post_translation'
         if flight_contracts is not None:
-            contract = flight_contracts.get(key, {})
-            for field in ['camera_geometry', 'camera_collection', 'brightness_json', 'pipeline', 'source_sha256']:
+            for field in ['camera_geometry', 'camera_collection', 'pipeline', 'source_sha256', 'source_radiometry']:
                 if not contract.get(field):
                     reasons.append(f"Missing VM execution contract: {field}")
         if key not in cameras:
             reasons.append("Camera table missing or invalid")
-        if key not in calibrations:
+        if post:
+            try:
+                from drone_vm_campaign import _post_translation_brightness
+                _post_translation_brightness(contract, ('Landsat_8_OLI',))
+            except (ValueError, OSError) as exc:
+                reasons.append(f'Post-translation brightness: {exc}')
+        elif key not in calibrations:
             reasons.append("Reviewed source-bound brightness calibration missing")
-        waves = wavelengths_by_flight.get(key)
+        waves = wavelengths_by_flight.get(key, contract.get('wavelengths_nm'))
         if waves is None:
             reasons.append("Authoritative flight wavelengths not supplied")
         else:
             try:
-                load_drone_translation_plans(translation_coefficients, source_wavelengths_nm=waves)
+                load_drone_translation_plans(translation_coefficients, source_wavelengths_nm=waves,
+                                             **({"target_sensors": ("Landsat_8_OLI",)} if post else {}))
             except (ValueError, FileNotFoundError, KeyError) as exc:
                 reasons.append(f"Translation registry: {exc}")
         flights.append({"package": package.package_name, "remote_package_path": key,

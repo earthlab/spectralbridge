@@ -251,10 +251,11 @@ def _tabular_metadata(
                 f"but found {len(spectral_columns)}",
             )
     from spectralbridge.radiometry import require_physical_table
-    try:
-        require_physical_table(path)
-    except ValueError as exc:
-        raise ProductValidationError("unvalidated_radiometry_or_brdf", str(exc)) from exc
+    if spectral_columns or descriptor.product_role != "auxiliary_tabular":
+        try:
+            require_physical_table(path)
+        except ValueError as exc:
+            raise ProductValidationError("unvalidated_radiometry_or_brdf", str(exc)) from exc
     schema_sha256 = hashlib.sha256(
         canonical_json(fields).encode("utf-8")
     ).hexdigest()

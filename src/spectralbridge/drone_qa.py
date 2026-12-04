@@ -72,6 +72,11 @@ def render_drone_translation_qa(
     nodata = float(corrected_header.get("data ignore value", -9999.0))
     from .radiometry import Radiometry
     target_radiometry = Radiometry.from_header(translated_header)
+    source_radiometry = Radiometry.from_header(corrected_header)
+    physical_comparison = source_radiometry.status == target_radiometry.status == "VALID"
+    comparison_units = "fractional_reflectance" if physical_comparison else "stored_values_unverified"
+    brightness = translation_result.get("brightness_adjustment")
+    brightness_percent = (brightness or {}).get("configuration", {}).get("bands", {})
 
     band_records: list[dict[str, Any]] = []
     samples: list[tuple[np.ndarray, np.ndarray]] = []
@@ -86,6 +91,11 @@ def render_drone_translation_qa(
         source_sample, target_sample = _bounded_pair_sample(
             source_values, target_values, valid
         )
+        if physical_comparison:
+            source_sample = source_radiometry.to_physical(
+                source_sample, band_index=band.native_source_band_index - 1
+            )
+            target_sample = target_radiometry.to_physical(target_sample, band_index=output_index)
         samples.append((source_sample, target_sample))
         difference = target_sample - source_sample
         denominator = np.abs(source_sample) > 1e-8
@@ -95,7 +105,11 @@ def render_drone_translation_qa(
             else np.array([], dtype=np.float32)
         )
         physical_scale_known = target_radiometry.status == "VALID"
-        physical_target = target_radiometry.to_physical(target_sample) if physical_scale_known else np.full_like(target_sample,np.nan)
+        physical_target = (
+            target_sample if physical_comparison else
+            target_radiometry.to_physical(target_sample, band_index=output_index)
+            if physical_scale_known else np.full_like(target_sample, np.nan)
+        )
         band_records.append(
             {
                 "source_band_index": band.native_source_band_index,
@@ -104,6 +118,8 @@ def render_drone_translation_qa(
                 "target_spectral_identity": band.target_spectral_identity,
                 "source_wavelength_nm": band.native_source_wavelength_nm,
                 "target_wavelength_nm": band.target_wavelength_nm,
+                "comparison_units": comparison_units,
+                "brightness_adjustment_percent": brightness_percent.get(str(band.target_band_index)),
                 "slope": band.slope,
                 "intercept": band.intercept,
                 "r2_bulk": band.r2,
@@ -160,8 +176,8 @@ def render_drone_translation_qa(
         ax.set_title(
             f"{band.native_source_wavelength_nm:g} → {band.target_wavelength_nm:g} nm"
         )
-        ax.set_xlabel("Corrected native MicaSense")
-        ax.set_ylabel("Landsat-like translated")
+        ax.set_xlabel("Corrected native MicaSense (fraction)" if physical_comparison else "Corrected native MicaSense (stored)")
+        ax.set_ylabel("Landsat-like translated (fraction)" if physical_comparison else "Landsat-like translated (stored)")
         ax.grid(alpha=0.2)
     for index in range(len(plan.bands), (rows - 1) * columns):
         axes_array[index // columns, index % columns].axis("off")
@@ -176,7 +192,10 @@ def render_drone_translation_qa(
                 f"Weighting: {plan.analysis_level}",
                 f"Bulk run: {plan.analysis_run_id}",
                 f"Coefficient SHA-256: {plan.coefficient_sha256[:16]}…",
-                "Equation: target = slope × source + intercept",
+                ("Equation: target = (slope × source + intercept) × brightness gain"
+                 if brightness else "Equation: target = slope × source + intercept"),
+                "Comparison units: " + comparison_units,
+                *( ["Draft NIWO brightness: explicit masked-scene selection"] if brightness else []),
                 "Product semantics: Landsat-like translated (not actual Landsat)",
             ]
         ),
@@ -215,6 +234,7 @@ def render_drone_translation_qa(
         "product_semantics": "landsat_like_translated",
         "corrected_micasense_product": str(corrected_img),
         "translated_product": str(translated_img),
+        "comparison_units": comparison_units,
         "translation_provenance": translation_result,
         "coefficient_set_version": plan.coefficient_set_version,
         "bands": band_records,

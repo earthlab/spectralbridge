@@ -1,0 +1,18 @@
+{
+  "flight_products": "/private/tmp/spectralbridge-mrs2-baseline-20261130/execution/mrs2_no_brightness_20261130/1e405c0e83905019/flight_products",
+  "flights": {
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage": {
+      "error": "RuntimeError: Flight has failed or scientifically blocked stages",
+      "status": "blocked_or_failed"
+    }
+  },
+  "output_scale_factor": 1000.0,
+  "run_root": "/private/tmp/spectralbridge-mrs2-baseline-20261130/execution/mrs2_no_brightness_20261130/1e405c0e83905019",
+  "scope": "calibration_baseline",
+  "signature": "1e405c0e839050195ef2b191758154a9081fd7785fc560bdb581888482b4f519",
+  "status": "incomplete",
+  "targets": [
+    "Landsat_8_OLI",
+    "Landsat_9_OLI-2"
+  ]
+}

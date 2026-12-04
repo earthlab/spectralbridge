@@ -1,0 +1,22 @@
+{
+  "system_pair": "micasense_to_hls_niwo_20230814_masked",
+  "description": "Draft brightness coefficients to BRIGHTEN shade-masked MicaSense\u2192OLI drone products toward HLS_L30_NIWO_08202023. Same apply rule as landsat_to_micasense.json: value *= (1 + coeff/100). SIGN: positive = brighten the drone. Coeffs = (-1) * median 100*(drone-HLS)/HLS over 23 ROIs (drone was darker than HLS).",
+  "unit": "percent",
+  "coefficient_stat": "median",
+  "apply_to": "micasense_drone_oli_product",
+  "apply_rule": "value *= (1 + coeff_percent / 100)",
+  "sign_convention": {
+    "positive": "brighten the product the coeffs are applied to",
+    "negative": "darken the product the coeffs are applied to",
+    "this_file": "all bands positive \u2014 brighten drone toward HLS"
+  },
+  "n_rois": 23,
+  "n_roi_band_pairs": 115,
+  "bands": {
+    "1": 4.04203,
+    "2": 0.627942,
+    "3": 7.314622,
+    "4": 11.266579,
+    "5": 0.290718
+  }
+}

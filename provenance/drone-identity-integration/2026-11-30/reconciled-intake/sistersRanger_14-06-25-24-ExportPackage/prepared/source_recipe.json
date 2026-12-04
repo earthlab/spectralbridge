@@ -1,0 +1,74 @@
+{
+  "recipe": "explicit-ten-band-source-grid-v1",
+  "selected_bands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "omitted_bands_unclassified": [],
+  "view": {},
+  "cautions": [
+    "Retain ten TIFF bands only after exact H5 equality; other channels are unclassified.",
+    "Bundled acquisition times are used; package/manifest date disagreements require review.",
+    "Terrain masks are preserved. Review scientific QA before promoting results."
+  ],
+  "view_policy": "external_camera_geometry_required",
+  "validity_policy": "source GDAL masks, declared alpha and finite retained values; raw values unchanged",
+  "ancillary_grid_validation": {
+    "aligned_slope.tif": {
+      "maximum_corner_displacement_map_units": 0.0,
+      "source_transform_gdal": [
+        -2018365.25,
+        0.10000000000004222,
+        0.0,
+        2619415.0,
+        0.0,
+        -0.1
+      ],
+      "reference_transform_gdal": [
+        -2018365.25,
+        0.10000000000004222,
+        0.0,
+        2619415.0,
+        0.0,
+        -0.1
+      ],
+      "policy": "eight_float64_coordinate_ulps; no resampling or value changes"
+    },
+    "aligned_aspect.tif": {
+      "maximum_corner_displacement_map_units": 0.0,
+      "source_transform_gdal": [
+        -2018365.25,
+        0.10000000000004222,
+        0.0,
+        2619415.0,
+        0.0,
+        -0.1
+      ],
+      "reference_transform_gdal": [
+        -2018365.25,
+        0.10000000000004222,
+        0.0,
+        2619415.0,
+        0.0,
+        -0.1
+      ],
+      "policy": "eight_float64_coordinate_ulps; no resampling or value changes"
+    }
+  },
+  "sources": {
+    "NEON_D13_NIWO_test_aligned_orthomosaic.h5": "88e4205ab64817a70c2323bbf237557e206e0bfef52346cf6d2704a2d841ab5b",
+    "aligned_orthomosaic.tif": "73e00933fe46ee97c9e6a91dee773ca5ea630c86128eb018395b25952bcf6e90",
+    "aligned_dem.tif": "463ce24d877c8819c4933d22df0948daddab717d7d89e526472f554ea2f1c7e3",
+    "aligned_slope.tif": "6e32c6ad5b7b7234df47bf74797374640cf8031c40b33e9eb200b2651374506f",
+    "aligned_aspect.tif": "23387bcdd900fefcb722986b87e2c787de9d5b20391eb2e649f3d2a7bbd7c600"
+  },
+  "reference_sha256": "63090623eb680ca8f5fccbaf4b3fd1a1f57facf7415f43af10973c1a2d1d2da6"
+}

@@ -1,0 +1,62 @@
+{
+  "bands": [
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 444.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 475.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 531.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 560.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 650.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 668.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 705.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 717.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 740.0
+    },
+    {
+      "gain": 1.0,
+      "offset": 0.0,
+      "wavelength_nm": 862.0
+    }
+  ],
+  "calibration_id": "IDENTITY_STAND_IN_SOFTWARE_TEST_ONLY",
+  "equation": "calibrated_reflectance = gain * decoded_reflectance + offset",
+  "flight_id": "SPR1_20230628",
+  "provenance": "User-requested software test: gain=1, offset=0; no measured brightness calibration or empirical accuracy claim.",
+  "purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+  "schema_version": 1,
+  "source_sha256": "05d2111f3a34ef33f22c8955f0f889ed3841a009cd404a0ce73ff7883e6c15b2",
+  "status": "REVIEWED"
+}

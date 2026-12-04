@@ -1,0 +1,23 @@
+{
+  "configuration": {
+    "algorithm_version": 1
+  },
+  "created_utc": "2026-11-30T17:32:56.051355+00:00",
+  "inputs": [
+    {
+      "modified_time_ns": 1796059685958485783,
+      "path": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-SPR1-06-28-23-ExportPackage/243e873315068e23/flight_products/2023_SPR1-06-28-23-ExportPackage/SPR1_20230628/SPR1_20230628__corrected.img",
+      "size_bytes": 81733600
+    },
+    {
+      "modified_time_ns": 1796059685959830145,
+      "path": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-SPR1-06-28-23-ExportPackage/243e873315068e23/flight_products/2023_SPR1-06-28-23-ExportPackage/SPR1_20230628/SPR1_20230628__corrected.hdr",
+      "size_bytes": 7505
+    }
+  ],
+  "outputs": [],
+  "schema_version": 1,
+  "stage": "spatial_dependencies",
+  "stage_signature_sha256": "a8522866776a71fd32fe6606c955d42f85412a1af20ca0c63e8c9a9634bd18b1",
+  "status": "complete"
+}

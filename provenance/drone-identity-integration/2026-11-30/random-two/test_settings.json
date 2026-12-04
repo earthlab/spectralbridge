@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+  "flights": {
+    "sistersRanger_6-06-25-24-ExportPackage": {
+      "source_identities": {
+        "aspect": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage/aligned_aspect.tif",
+          "bytes": 5365978,
+          "sha256": "21c5dfd72eaa8a76068930c4635acada4f81a629a499c73c332a74387e4722ba"
+        },
+        "dem_candidate": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage/aligned_dem.tif",
+          "bytes": 3538147,
+          "sha256": "8331db1700cdec82c98f64b01674d80f42659f07438c8fb18aadac14f5045904"
+        },
+        "orthomosaic": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage/aligned_orthomosaic.tif",
+          "bytes": 57419752,
+          "sha256": "7d37c44d3d6c4a2fc52e01eb5c85b48cf46d4da7efdbcd87aadf0b6bed10a1b4"
+        },
+        "slope": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage/aligned_slope.tif",
+          "bytes": 5353096,
+          "sha256": "72590f104dc009981c262ce338d4b50606772ffcd886a28934fc50de50133c47"
+        },
+        "source_h5": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "bytes": 92230680,
+          "sha256": "8b9a34f71d3ff4fbfe2f07dc7f2669e669484841add9787b5b09db433bcb4633"
+        },
+        "camera": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6-06-25-24-camera-locations.csv",
+          "bytes": 157258,
+          "sha256": "634324703e058545f24cdac0d8f41e75319d74ce25d29f2bc50adec0337b2a59"
+        }
+      },
+      "wavelengths_nm": [
+        444,
+        475,
+        531,
+        560,
+        650,
+        668,
+        705,
+        717,
+        740,
+        862
+      ],
+      "source_radiometry": {
+        "scale": 0.0001999969482421875,
+        "offset": 0.0,
+        "status": "VALID",
+        "provenance": "Explicit software-test source declaration: reuse established calibrated Metashape DN/32768 convention after this exact source original-band min/max inverse. Source lineage SHA256 f77d843ebc2887c8a3c098c02890a162798ca29bbf9fef8ed3c72bc4dc38efe2. Independent field accuracy is unverified; historical residuals retained.",
+        "convention": "physical = scale * stored + offset",
+        "encoding": {
+          "kind": "scaled_physical_reflectance",
+          "scale_direction": "multiplier",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+          "independent_physical_accuracy": "UNVERIFIED",
+          "source_interpretation_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+          "normalization_evidence_sha256": "f77d843ebc2887c8a3c098c02890a162798ca29bbf9fef8ed3c72bc4dc38efe2"
+        }
+      },
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "max_view_zenith_deg": 85,
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+        "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+      }
+    },
+    "AOP-Ruby-08-14-23-ExportPackage": {
+      "source_identities": {
+        "aspect": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage/aligned_aspect.tif",
+          "bytes": 8719913,
+          "sha256": "83c1e7696adbbcc24afd9024d1a382807f97b066f37f238f74637e24c694fbed"
+        },
+        "dem_candidate": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage/aligned_dem.tif",
+          "bytes": 6338350,
+          "sha256": "c8dd3412812f3ac8b7b0b49595e2063a4baa5df5e421e0c33ee821697e090f66"
+        },
+        "orthomosaic": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage/aligned_orthomosaic.tif",
+          "bytes": 95071398,
+          "sha256": "c8ce548934f6df84089a520e846379ef5d4cf624e06c46201ba103e2ea996d5b"
+        },
+        "slope": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage/aligned_slope.tif",
+          "bytes": 8847359,
+          "sha256": "b6b9273a49625b53370598596fff980b15c3d47968abcd206660685a6603b82f"
+        },
+        "source_h5": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage/NEON_D13_NIWO_test_aligned_orthomosaic.h5",
+          "bytes": 154193480,
+          "sha256": "769c6a9599bc242e7ed8f0fae5e69d324fbbc0f02adb18386c19703f5f9d6cb2"
+        },
+        "camera": {
+          "remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-Ruby-08-14-23-ExportPackage/AOP-RUBY-8-14-2023-camera-locations.csv",
+          "bytes": 997120,
+          "sha256": "40964dcc5167b033babfa5e24b38b6be60ddf79dd19944c07ed68b4760ef1f15"
+        }
+      },
+      "wavelengths_nm": [
+        444,
+        475,
+        531,
+        560,
+        650,
+        668,
+        705,
+        717,
+        740,
+        862
+      ],
+      "source_radiometry": {
+        "scale": [
+          0.0001999847412109375,
+          0.00019998779296875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.0001999969482421875,
+          0.000199090576171875
+        ],
+        "offset": [
+          0.0001220703125,
+          9.1552734375e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.009063720703125
+        ],
+        "status": "VALID",
+        "provenance": "Explicit software-test source declaration: reuse established calibrated Metashape DN/32768 convention after this exact source original-band min/max inverse. Source lineage SHA256 51c61bf4279039b8ba97be41ad49fca4a499e98edb003fdec413bde61fce464f. Independent field accuracy is unverified; historical residuals retained.",
+        "convention": "physical = scale * stored + offset",
+        "encoding": {
+          "kind": "scaled_physical_reflectance",
+          "scale_direction": "multiplier",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD",
+          "independent_physical_accuracy": "UNVERIFIED",
+          "source_interpretation_purpose": "SOFTWARE_INTEGRATION_TEST_ONLY",
+          "normalization_evidence_sha256": "51c61bf4279039b8ba97be41ad49fca4a499e98edb003fdec413bde61fce464f"
+        }
+      },
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "max_view_zenith_deg": 85,
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "assumption_acknowledgement": "Nearest XY camera-position scenario for software integration testing; original blended-mosaic contributors are UNKNOWN. No claim of exact camera assignment or empirical BRDF validation.",
+        "provenance": "Existing src/spectralbridge/drone_campaign_inputs.py nearest_camera_scenario, with the corresponding original-year camera CSV and exact-grid same-package DEM; selected explicitly for this isolated four-flight test."
+      },
+      "acquisition_override": {
+        "datetime_utc": "2023-08-15T18:53:05.500000+00:00",
+        "provenance": "Reused matched-photo midpoint from provenance/drone-correction-stability/2026-11-05/site_inputs.json; exact camera-export SHA binding. Original phototag date/time under the recorded explicit UTC interpretation; no independent clock certification claimed.",
+        "camera_sha256": "40964dcc5167b033babfa5e24b38b6be60ddf79dd19944c07ed68b4760ef1f15"
+      }
+    }
+  }
+}

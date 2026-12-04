@@ -1,0 +1,79 @@
+{
+  "scope": "integration_test",
+  "status": "complete",
+  "expected_flights": 4,
+  "flights": {
+    "SPR1-06-28-23-ExportPackage": {
+      "status": "complete",
+      "scope": "integration_test",
+      "signature": "243e873315068e23fcf0041c8a506868e32c85d46825781b083a9888bc7b90f8",
+      "run_root": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-SPR1-06-28-23-ExportPackage/243e873315068e23",
+      "flight_products": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-SPR1-06-28-23-ExportPackage/243e873315068e23/flight_products",
+      "flights": {
+        "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage": {
+          "status": "complete",
+          "flight_dir": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-SPR1-06-28-23-ExportPackage/243e873315068e23/flight_products/2023_SPR1-06-28-23-ExportPackage/SPR1_20230628"
+        }
+      },
+      "targets": [
+        "Landsat_8_OLI",
+        "Landsat_9_OLI-2"
+      ],
+      "output_scale_factor": 1000.0
+    },
+    "kremmling_2-06-05-24-ExportPackage": {
+      "status": "complete",
+      "scope": "integration_test",
+      "signature": "51f1fb45207c2f8af86402286f64081549376890fce4fe6da6f73b5c56b49295",
+      "run_root": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-kremmling_2-06-05-24-ExportPackage/51f1fb45207c2f8a",
+      "flight_products": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-kremmling_2-06-05-24-ExportPackage/51f1fb45207c2f8a/flight_products",
+      "flights": {
+        "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage": {
+          "status": "complete",
+          "flight_dir": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-kremmling_2-06-05-24-ExportPackage/51f1fb45207c2f8a/flight_products/2024_kremmling_2-06-05-24-ExportPackage/kremmling_2_20240605"
+        }
+      },
+      "targets": [
+        "Landsat_8_OLI",
+        "Landsat_9_OLI-2"
+      ],
+      "output_scale_factor": 1000.0
+    },
+    "mtst_13-07-16-24-ExportPackage": {
+      "status": "complete",
+      "scope": "integration_test",
+      "signature": "d3242fa3b1f69d0c34a7ec79d66de0b6e0e96f8ae6145f359ae52036ea1c5a76",
+      "run_root": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-mtst_13-07-16-24-ExportPackage/d3242fa3b1f69d0c",
+      "flight_products": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-mtst_13-07-16-24-ExportPackage/d3242fa3b1f69d0c/flight_products",
+      "flights": {
+        "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage": {
+          "status": "complete",
+          "flight_dir": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-mtst_13-07-16-24-ExportPackage/d3242fa3b1f69d0c/flight_products/2024_mtst_13-07-16-24-ExportPackage/mtst_13_20240716"
+        }
+      },
+      "targets": [
+        "Landsat_8_OLI",
+        "Landsat_9_OLI-2"
+      ],
+      "output_scale_factor": 1000.0
+    },
+    "sistersRanger_14-06-25-24-ExportPackage": {
+      "status": "complete",
+      "scope": "integration_test",
+      "signature": "5dc33250e85d00df06a273e88087a1a1573fea68aa96e14b5a1837aef919e3fb",
+      "run_root": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-sistersRanger_14-06-25-24-ExportPackage/5dc33250e85d00df",
+      "flight_products": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-sistersRanger_14-06-25-24-ExportPackage/5dc33250e85d00df/flight_products",
+      "flights": {
+        "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage": {
+          "status": "complete",
+          "flight_dir": "/private/tmp/spectralbridge-four-flight-execution-20261130/identity-test-sistersRanger_14-06-25-24-ExportPackage/5dc33250e85d00df/flight_products/2024_sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14_20240625"
+        }
+      },
+      "targets": [
+        "Landsat_8_OLI",
+        "Landsat_9_OLI-2"
+      ],
+      "output_scale_factor": 1000.0
+    }
+  }
+}

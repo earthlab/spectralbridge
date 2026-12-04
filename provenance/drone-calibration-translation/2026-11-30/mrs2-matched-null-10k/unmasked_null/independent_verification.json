@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "scope": "calibration_baseline",
+  "brightness_expected": false,
+  "flights": {
+    "AOP-MRS2-08-14-23-ExportPackage": {
+      "translations": {
+        "Landsat_8_OLI": {
+          "finite_band_values_checked": 19503890,
+          "maximum_absolute_storage_residual": 0.0009367128704980132
+        },
+        "Landsat_9_OLI-2": {
+          "finite_band_values_checked": 19503890,
+          "maximum_absolute_storage_residual": 0.0009673888098404859
+        }
+      },
+      "parquet": {
+        "AOP_MRS2_20230814__full.parquet": {
+          "rows": 3900778,
+          "bytes": 339125869,
+          "sha256": "e6c6da13089794b2525ae073b2a4257d2e27ee154c202c9807fb1644c59bc852"
+        },
+        "AOP_MRS2_20230814_micasense_translated_to_oli2_envi.parquet": {
+          "rows": 3900778,
+          "bytes": 91672848,
+          "sha256": "ab2bf336720259cc371626b6b85ef1dbd98b5b07b685dc0dedd451f85509f73a"
+        },
+        "AOP_MRS2_20230814_micasense_translated_to_oli_envi.parquet": {
+          "rows": 3900778,
+          "bytes": 91674296,
+          "sha256": "2932707c6af646cd7814079d348465bde81ab81c6f78943985d56fbd851c8ca4"
+        }
+      },
+      "core_images": {
+        "/private/tmp/spectralbridge-mrs2-pair-20261130/execution/mrs2_micasense_landsat_unmasked_null_10k_20261130_v1/6c39c417db7308ec/flight_products/2023_AOP-MRS2-08-14-23-ExportPackage/AOP_MRS2_20230814/AOP_MRS2_20230814__corrected.img": {
+          "sha256": "bd9111f6a009f519d45e37552063f58c21c0319f97807bc6467269cacb7d04de",
+          "modified_time_ns": 1796075530925058573
+        },
+        "/private/tmp/spectralbridge-mrs2-pair-20261130/execution/mrs2_micasense_landsat_unmasked_null_10k_20261130_v1/6c39c417db7308ec/flight_products/2023_AOP-MRS2-08-14-23-ExportPackage/AOP_MRS2_20230814/AOP_MRS2_20230814_micasense_translated_to_oli_envi.img": {
+          "sha256": "6d700639b84d972575ed917a47b2bd7dae22835eed6c6c80f8bfe4e2daf61a91",
+          "modified_time_ns": 1796075531143094411
+        },
+        "/private/tmp/spectralbridge-mrs2-pair-20261130/execution/mrs2_micasense_landsat_unmasked_null_10k_20261130_v1/6c39c417db7308ec/flight_products/2023_AOP-MRS2-08-14-23-ExportPackage/AOP_MRS2_20230814/AOP_MRS2_20230814_micasense_translated_to_oli2_envi.img": {
+          "sha256": "c8a499750a973df67e18e6541b371285f3677479ff0c9efc1699ec52f542dd93",
+          "modified_time_ns": 1796075531369869148
+        }
+      },
+      "scientific_qa_status": "caution",
+      "qa_warnings": [
+        "Camera positions use a declared assignment scenario; actual mosaic contributors are unknown."
+      ],
+      "source_unchanged": true
+    }
+  }
+}

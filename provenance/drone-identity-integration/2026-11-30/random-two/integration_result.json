@@ -1,0 +1,47 @@
+{
+  "scope": "integration_test",
+  "status": "incomplete",
+  "expected_flights": 2,
+  "selected_packages": [
+    "sistersRanger_6-06-25-24-ExportPackage",
+    "AOP-Ruby-08-14-23-ExportPackage"
+  ],
+  "flights": {
+    "sistersRanger_6-06-25-24-ExportPackage": {
+      "status": "complete",
+      "scope": "integration_test",
+      "signature": "1609f93930d810704af9732928958b7facdc7b22c0613beb6e738e5fb2d6aebd",
+      "run_root": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-sistersRanger_6-06-25-24-ExportPackage/1609f93930d81070",
+      "flight_products": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-sistersRanger_6-06-25-24-ExportPackage/1609f93930d81070/flight_products",
+      "flights": {
+        "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage": {
+          "status": "complete",
+          "flight_dir": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-sistersRanger_6-06-25-24-ExportPackage/1609f93930d81070/flight_products/2024_sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6_20240625"
+        }
+      },
+      "targets": [
+        "Landsat_8_OLI",
+        "Landsat_9_OLI-2"
+      ],
+      "output_scale_factor": 1000.0
+    },
+    "AOP-Ruby-08-14-23-ExportPackage": {
+      "status": "incomplete",
+      "scope": "integration_test",
+      "signature": "032f9f5dd73f3f6add2965b03c4eae403e99c693432c5521c3b8bfcf877fcce8",
+      "run_root": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a",
+      "flight_products": "/private/tmp/spectralbridge-random-two-20261130/execution/identity-test-AOP-Ruby-08-14-23-ExportPackage/032f9f5dd73f3f6a/flight_products",
+      "flights": {
+        "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage": {
+          "status": "blocked_or_failed",
+          "error": "RuntimeError: Flight has failed or scientifically blocked stages"
+        }
+      },
+      "targets": [
+        "Landsat_8_OLI",
+        "Landsat_9_OLI-2"
+      ],
+      "output_scale_factor": 1000.0
+    }
+  }
+}

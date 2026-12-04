@@ -1,0 +1,1361 @@
+{
+  "flights": {
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage": {
+      "acquisition_override": {
+        "camera_sha256": "3cc4505e80353b50bb04b530e369e168d258724047f2903a7262c5ca9d4ce53d",
+        "datetime_utc": "2023-08-15T19:53:12.500000+00:00",
+        "provenance": "Reuse exact camera-SHA matched photo midpoint/explicit UTC scenario in provenance/drone-correction-stability/2026-11-05/site_inputs.json. Original source date labels preserved; independent clock certification not claimed."
+      },
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-GOLDHILL-08-14-23-ExportPackage",
+      "camera_filename": "AOP-GOLDHILL-8-14-2023-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "crs_override": "EPSG:26913",
+        "crs_override_provenance": "Processing report project and DEM EPSG:26913 (report pages18/19); independently documented in provenance/goldhill-viewing-geometry/2026-11-04/flight_and_crs.json; current XY/raster overlap. Source says5070 and remains unchanged.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "expected_camera_sha256": "3cc4505e80353b50bb04b530e369e168d258724047f2903a7262c5ca9d4ce53d",
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-GOLDHILL-08-14-23-ExportPackage/AOP-GOLDHILL-08-14-23_ORTHO.tif",
+      "package_name": "AOP-GOLDHILL-08-14-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GOLDHILL-08-14-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage": {
+      "acquisition_override": {
+        "camera_sha256": "f1401bbf800abe8945b74f134cfcf45f8b0f26ffb6e35ec19b8d87afb19f8bb8",
+        "datetime_utc": "2023-08-15T20:58:39.500000+00:00",
+        "provenance": "Reuse exact camera-SHA matched photo midpoint/explicit UTC scenario in provenance/drone-correction-stability/2026-11-05/site_inputs.json. Original source date labels preserved; independent clock certification not claimed."
+      },
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-GORDON-08-14-23-ExportPackage",
+      "camera_filename": "AOP-GORDON-8-14-2023-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "expected_camera_sha256": "f1401bbf800abe8945b74f134cfcf45f8b0f26ffb6e35ec19b8d87afb19f8bb8",
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-GORDON-08-14-23-ExportPackage/AOP-GORDON-8-14-23-M300_ORTHO.tif",
+      "package_name": "AOP-GORDON-08-14-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-GORDON-08-14-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS1-08-14-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-MRS1-08-14-23-ExportPackage",
+      "camera_filename": "AOP-MRS1-8-14-2023-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-MRS1-08-14-23-ExportPackage/AOP-MRS1-8-14-23-M300_ORTHO.tif",
+      "package_name": "AOP-MRS1-08-14-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS1-08-14-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-MRS2-08-14-23-ExportPackage",
+      "camera_filename": "AOP-MRS2-8-14-2023-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-MRS2-08-14-23-ExportPackage/AOP-MRS2-8-14-23-M300_ORTHO_georef.tif",
+      "package_name": "AOP-MRS2-08-14-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-MRS2-08-14-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage": {
+      "acquisition_override": {
+        "camera_sha256": "40964dcc5167b033babfa5e24b38b6be60ddf79dd19944c07ed68b4760ef1f15",
+        "datetime_utc": "2023-08-15T18:53:05.500000+00:00",
+        "provenance": "Reuse exact camera-SHA matched photo midpoint/explicit UTC scenario in provenance/drone-correction-stability/2026-11-05/site_inputs.json. Original source date labels preserved; independent clock certification not claimed."
+      },
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/AOP-Ruby-08-14-23-ExportPackage",
+      "camera_filename": "AOP-RUBY-8-14-2023-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "expected_camera_sha256": "40964dcc5167b033babfa5e24b38b6be60ddf79dd19944c07ed68b4760ef1f15",
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/AOP-Ruby-08-14-23-ExportPackage/AOP-RUBY-08-14-23-ORTHO_CLIPPED.tif",
+      "package_name": "AOP-Ruby-08-14-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/AOP-Ruby-08-14-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW1-08-08-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/CW1-08-08-23-ExportPackage",
+      "camera_filename": "CW1-8-16-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW1-08-08-23-ExportPackage/CW1-8-8-23-M300_ORTHO.tif",
+      "package_name": "CW1-08-08-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW1-08-08-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW2-08-16-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/CW2-08-16-23-ExportPackage",
+      "camera_filename": "CW2-8-16-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW2-08-16-23-ExportPackage/CW2-M300-08-16-23_ORTHO_georef.tif",
+      "package_name": "CW2-08-16-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW2-08-16-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW3-08-16-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/CW3-08-16-23-ExportPackage",
+      "camera_filename": "CW3-8-16-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/CW3-08-16-23-ExportPackage/CW3-M300-08-16-23_ORTHO.tif",
+      "package_name": "CW3-08-16-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/CW3-08-16-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH1-07-25-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/GAH1-07-25-23-ExportPackage",
+      "camera_filename": "GAH1-07-25-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/GAH1-07-25-23-ExportPackage/GAH1-M300-7-25-23_ORTHO.tif",
+      "package_name": "GAH1-07-25-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH1-07-25-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH2-07-25-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/GAH2-07-25-23-ExportPackage",
+      "camera_filename": "GAH2-07-25-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/GAH2-07-25-23-ExportPackage/GAH2-M300-7-25-23_ORTHO.tif",
+      "package_name": "GAH2-07-25-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/GAH2-07-25-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/JC1-07-11-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/JC1-07-11-23-ExportPackage",
+      "camera_filename": "JC1-07-11-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/JC1-07-11-23-ExportPackage/JC1-7-11-23-M300_ORTHO.tif",
+      "package_name": "JC1-07-11-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/JC1-07-11-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/OR3-08-16-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/OR3-08-16-23-ExportPackage",
+      "camera_filename": "OR3-08-16-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/OR3-08-16-23-ExportPackage/OR3-8-16-23-M300-ORTHO-georef.tif",
+      "package_name": "OR3-08-16-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/OR3-08-16-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W1-07-11-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SH67W1-07-11-23-ExportPackage",
+      "camera_filename": "SH67W1-07-11-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67W1-07-11-23-ExportPackage/SH67W1-7-11-23-M300_ORTHO.tif",
+      "package_name": "SH67W1-07-11-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W1-07-11-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W2-07-11-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SH67W2-07-11-23-ExportPackage",
+      "camera_filename": "SH67W2-07-11-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67W2-07-11-23-ExportPackage/SH67W2-7-11-23-M300_ORTHO.tif",
+      "package_name": "SH67W2-07-11-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67W2-07-11-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67_1-07-07-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SH67_1-07-07-23-ExportPackage",
+      "camera_filename": "SH67_1-07-07-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SH67_1-07-07-23-ExportPackage/SH67-1-M300_ORTHO.tif",
+      "package_name": "SH67_1-07-07-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SH67_1-07-07-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SPR1-06-28-23-ExportPackage",
+      "camera_filename": "SPR1-06-28-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SPR1-06-28-23-ExportPackage/SPR1-6-28-23-M300_ORTHO.tif",
+      "package_name": "SPR1-06-28-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR1-06-28-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR2-06-28-23-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023/SPR2-06-28-23-ExportPackage",
+      "camera_filename": "SPR2-06-28-23-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/SPR2-06-28-23-ExportPackage/SPR2-06-28-23-M300_ORTHO.tif",
+      "package_name": "SPR2-06-28-23-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2023-10cm-10k/SPR2-06-28-23-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2023
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_1-07-29-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_1-07-29-24-ExportPackage",
+      "camera_filename": "beartoothManual_1-07-29-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_1-07-29-24-ExportPackage/beartoothManual_1-08-01-24_M300_ORTHO.tif",
+      "package_name": "beartoothManual_1-07-29-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_1-07-29-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_2-07-29-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_2-07-29-24-ExportPackage",
+      "camera_filename": "beartoothManual_2-07-29-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_2-07-29-24-ExportPackage/beartoothManual2-08-01-2024_M300_ORTHO.tif",
+      "package_name": "beartoothManual_2-07-29-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_2-07-29-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_3-07-29-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_3-07-29-24-ExportPackage",
+      "camera_filename": "beartoothManual_3-07-29-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_3-07-29-24-ExportPackage/beartoothManual_3-08-01-24_M300_run2_ORTHO.tif",
+      "package_name": "beartoothManual_3-07-29-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_3-07-29-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_5-07-31-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_5-07-31-24-ExportPackage",
+      "camera_filename": "beartoothManual_5-07-31-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_5-07-31-24-ExportPackage/beartoothManual_5_08-01-24_M300_ORTHO.tif",
+      "package_name": "beartoothManual_5-07-31-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_5-07-31-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_6-07-29-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_6-07-29-24-ExportPackage",
+      "camera_filename": "beartoothManual_6_07_29_24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_6-07-29-24-ExportPackage/beartoothManual_6-08-01-24_M300_ORTHO.tif",
+      "package_name": "beartoothManual_6-07-29-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_6-07-29-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_7-07-29-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/beartoothManual_7-07-29-24-ExportPackage",
+      "camera_filename": "beartoothManual_7_07_29_24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/beartoothManual_7-07-29-24-ExportPackage/beartoothManual_7-08-01-24_M300_run2_ORTHO.tif",
+      "package_name": "beartoothManual_7-07-29-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/beartoothManual_7-07-29-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_19-07-05-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/hoodRiver_19-07-05-24-ExportPackage",
+      "camera_filename": "hoodRiver_19-07-05-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/hoodRiver_19-07-05-24-ExportPackage/hoodRiver_19-07-05-24_M210_ORTHO.tif",
+      "package_name": "hoodRiver_19-07-05-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_19-07-05-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_4-07-05-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/hoodRiver_4-07-05-24-ExportPackage",
+      "camera_filename": "hoodRiver_4-07-05-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/hoodRiver_4-07-05-24-ExportPackage/hoodRiver_4-07-05-24-M210_ORTHO.tif",
+      "package_name": "hoodRiver_4-07-05-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/hoodRiver_4-07-05-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_10-06-05-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_10-06-05-24-ExportPackage",
+      "camera_filename": "kremmling_10-06-05-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/kremmling_10-06-05-24-ExportPackage/kremmling_10-07-11-24_M300_ORTHO.tif",
+      "package_name": "kremmling_10-06-05-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_10-06-05-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_2-06-05-24-ExportPackage",
+      "camera_filename": "kremmling_2-06-05-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/kremmling_2-06-05-24-ExportPackage/kremmling_2-06-05-24_M300_ORTHO.tif",
+      "package_name": "kremmling_2-06-05-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_2-06-05-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_22-06-05-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/kremmling_22-06-05-24-ExportPackage",
+      "camera_filename": "kremmling_22-06-05-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/kremmling_22-06-05-24-ExportPackage/kremmling_22_2-07-11-24_M300_ORTHO.tif",
+      "package_name": "kremmling_22-06-05-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/kremmling_22-06-05-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_13-07-16-24-ExportPackage",
+      "camera_filename": "mtst_13-07-16-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_13-07-16-24-ExportPackage/mtst_13-07-16-24_M300_ORTHO.tif",
+      "package_name": "mtst_13-07-16-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_13-07-16-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_15-07-16-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_15-07-16-24-ExportPackage",
+      "camera_filename": "mtst_15-07-16-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_15-07-16-24-ExportPackage/mtst_15-07-16-24_M300_ORTHO.tif",
+      "package_name": "mtst_15-07-16-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_15-07-16-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_26-07-16-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_26-07-16-24-ExportPackage",
+      "camera_filename": "mtst_26-07-16-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_26-07-16-24-ExportPackage/mtst_26-07-16-24_M300_ORTHO.tif",
+      "package_name": "mtst_26-07-16-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_26-07-16-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_30-07-17-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_30-07-17-24-ExportPackage",
+      "camera_filename": "mtst_30-07-17-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_30-07-17-24-ExportPackage/mtst_30-07-17-24_M300_ORTHO.tif",
+      "package_name": "mtst_30-07-17-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_30-07-17-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_31-07-17-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_31-07-17-24-ExportPackage",
+      "camera_filename": "mtst_31-07-17-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_31-07-17-24-ExportPackage/mtst_31-07-17-24_M300_ORTHO.tif",
+      "package_name": "mtst_31-07-17-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_31-07-17-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_35-07-17-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_35-07-17-24-ExportPackage",
+      "camera_filename": "mtst_35-07-17-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_35-07-17-24-ExportPackage/mtst_35-07-17-24_M300_ORTHO.tif",
+      "package_name": "mtst_35-07-17-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_35-07-17-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_5-07-17-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/mtst_5-07-17-24-ExportPackage",
+      "camera_filename": "mtst_5-07-17-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/mtst_5-07-17-24-ExportPackage/mtst_5-07-17-24_M300_ORTHO.tif",
+      "package_name": "mtst_5-07-17-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/mtst_5-07-17-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_14-06-25-24-ExportPackage",
+      "camera_filename": "sistersRanger_14-06-25-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_14-06-25-24-ExportPackage/sistersRanger_14-06-25-24-M210_ORTHO.tif",
+      "package_name": "sistersRanger_14-06-25-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_14-06-25-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_19-07-03-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_19-07-03-24-ExportPackage",
+      "camera_filename": "sistersRanger_19-07-03-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_19-07-03-24-ExportPackage/sistersRanger_19-07-03-24-M210_ORTHO.tif",
+      "package_name": "sistersRanger_19-07-03-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_19-07-03-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_2-06-28-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_2-06-28-24-ExportPackage",
+      "camera_filename": "sistersRanger_2-06-28-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_2-06-28-24-ExportPackage/sistersRanger_2-06-28-24_M210_ORTHO.tif",
+      "package_name": "sistersRanger_2-06-28-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_2-06-28-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_36-06-25-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_36-06-25-24-ExportPackage",
+      "camera_filename": "sistersRanger_36-06-25-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_36-06-25-24-ExportPackage/sistersRanger_36-06-25-24_M210_ORTHO.tif",
+      "package_name": "sistersRanger_36-06-25-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_36-06-25-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_37-07-03-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_37-07-03-24-ExportPackage",
+      "camera_filename": "sistersRanger_37-07-03-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_37-07-03-24-ExportPackage/sistersRanger_37-07-03-24-M210_ORTHO.tif",
+      "package_name": "sistersRanger_37-07-03-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_37-07-03-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_6-06-25-24-ExportPackage",
+      "camera_filename": "sistersRanger_6-06-25-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_6-06-25-24-ExportPackage/sistersRanger_6-06-25-24-M210_ORTHO.tif",
+      "package_name": "sistersRanger_6-06-25-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_6-06-25-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_8-06-28-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_8-06-28-24-ExportPackage",
+      "camera_filename": "sistersRanger_8-06-28-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_8-06-28-24-ExportPackage/sistersRanger_8-06-28-24_M210_ORTHO.tif",
+      "package_name": "sistersRanger_8-06-28-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_8-06-28-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    },
+    "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_9-06-28-24-ExportPackage": {
+      "blockers": [],
+      "brightness_mode": "post_translation",
+      "camera_collection": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024/sistersRanger_9-06-28-24-ExportPackage",
+      "camera_filename": "sistersRanger_9-06-28-24-camera-locations.csv",
+      "camera_geometry": {
+        "assignment_policy": "nearest_camera_scenario",
+        "assumption_acknowledgement": "Explicit standardized nearest-XY-camera scenario, using each flight original camera positions and CRS. Actual blended-mosaic contributors are UNKNOWN; no exact contributor or empirical BRDF validation claim.",
+        "height_datum_provenance": "Operational same-package camera-Z and aligned_dem heights with zero added vertical offset, following the established camera-position scenario; independent vertical datum certification is not claimed.",
+        "max_view_zenith_deg": 85,
+        "provenance": "Standardized nearest-position scenario paired separately with each original-year camera CSV and its own CRS, and each exact-grid same-package DEM. No shared CRS, pilot wavelengths or known mosaic contributors assumed."
+      },
+      "mask_threshold_fraction": 0.1,
+      "original_radiometry": {
+        "encoding": {
+          "independent_physical_accuracy": "UNVERIFIED",
+          "kind": "scaled_physical_reflectance",
+          "physical_calibration_status": "DECLARED_BY_AFFINE_RECORD"
+        },
+        "offset": 0,
+        "provenance": "Configured established calibrated Metashape UInt16 DN/32768 convention for original sources without explicit embedded radiometry; each actual source hash/CRS and spectral metadata is bound separately. Embedded VALID source radiometry takes precedence. Independent physical accuracy remains unverified.",
+        "scale": 3.0517578125e-05,
+        "status": "VALID"
+      },
+      "original_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/uas-packages/summer-2024/sistersRanger_9-06-28-24-ExportPackage/sistersRanger_9-06-28-24-M210_ORTHO.tif",
+      "package_name": "sistersRanger_9-06-28-24-ExportPackage",
+      "surface_remote": "i:/iplant/home/shared/earthlab/macrosystems/field-data/output/summer-2024-10cm-10k/sistersRanger_9-06-28-24-ExportPackage/aligned_dem.tif",
+      "translation_brightness_provenance": "User clarification 2026-12-03: NIWO is the calibration site; the supplied brightness values are intended generally across drone analyses. Draft provider metadata retained.",
+      "translation_brightness_system_pair": "micasense_to_hls_niwo_20230814_masked",
+      "year": 2024
+    }
+  },
+  "manifest": "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/data/drone_field_manifest.csv",
+  "schema_version": 1,
+  "semantics": "Standard processing policies; every flight binds its own source hash, CRS, wavelengths, camera and terrain metadata",
+  "translation_registry": "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/provenance/drone-calibration-translation/2026-11-19/aop-translation-audit/aop_derived_micasense_to_landsat_fractional_reflectance_registry.json"
+}
