@@ -1,0 +1,3567 @@
+{
+  "source_cohort": "7e506408727faa7ce0fb7a4e690c607b2102b85d7c9a096657e98e981f5e4d2c",
+  "attempted_flights": 43,
+  "included_flights": 38,
+  "excluded_flights": 5,
+  "existing_qa_pdfs": 43,
+  "included_scientific_statuses": {
+    "caution": 38
+  },
+  "records": [
+    {
+      "index": 1,
+      "flight_id": "AOP_GOLDHILL_20230814",
+      "package": "AOP-GOLDHILL-08-14-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          457624.5,
+          4432606.75,
+          457940.9999999999,
+          4432830.55
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          2238,
+          3165
+        ],
+        "transform": [
+          0.09999999999996322,
+          0.0,
+          457624.5,
+          0.0,
+          -0.09999999999991677,
+          4432830.55,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.9431824204946997
+      },
+      "source_display_limits_physical": [
+        [
+          0.0035838197637349366,
+          0.006032220758497716,
+          0.004659677054733038
+        ],
+        [
+          0.21957291543483712,
+          0.17195696175098413,
+          0.11546226590871811
+        ]
+      ],
+      "polygon_count": 158,
+      "retained_pixels": 6181929,
+      "total_grid_pixels": 7083270,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/AOP_GOLDHILL_20230814.png",
+      "thumbnail": "flight_images/AOP_GOLDHILL_20230814_thumb.png",
+      "existing_qa_pdf": "existing_qa/AOP_GOLDHILL_20230814_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "61a4cd22c82f94277a3b762fdc60299b74846cd141203b40a3eb1428ade5ac0c"
+    },
+    {
+      "index": 2,
+      "flight_id": "AOP_GORDON_20230814",
+      "package": "AOP-GORDON-08-14-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          457268.25,
+          4428826.0,
+          457563.04999999993,
+          4429034.8
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          2088,
+          2948
+        ],
+        "transform": [
+          0.0999999999999763,
+          0.0,
+          457268.25,
+          0.0,
+          -0.0999999999999108,
+          4429034.8,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.9576829805996473
+      },
+      "source_display_limits_physical": [
+        [
+          0.002716677812859416,
+          0.005143769457936287,
+          0.00403573164716363
+        ],
+        [
+          0.17536550700664516,
+          0.14035644471645353,
+          0.10138368964195225
+        ]
+      ],
+      "polygon_count": 58,
+      "retained_pixels": 4964448,
+      "total_grid_pixels": 6155424,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/AOP_GORDON_20230814.png",
+      "thumbnail": "flight_images/AOP_GORDON_20230814_thumb.png",
+      "existing_qa_pdf": "existing_qa/AOP_GORDON_20230814_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "91f09a6d82697cf204e02483ba3593c796c6f8efda3b8a2461f962ffa474a6f7"
+    },
+    {
+      "index": 3,
+      "flight_id": "AOP_MRS1_20230814",
+      "package": "AOP-MRS1-08-14-23-ExportPackage",
+      "included": true,
+      "status": "success_qa_only_no_polygon_overlap",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          453838.75,
+          4431674.25,
+          454006.74999999994,
+          4431928.55
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          2543,
+          1680
+        ],
+        "transform": [
+          0.09999999999996535,
+          0.0,
+          453838.75,
+          0.0,
+          -0.09999999999992676,
+          4431928.55,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.9494730623818526
+      },
+      "source_display_limits_physical": [
+        [
+          0.002067439462989569,
+          0.003790639443323016,
+          0.0033177554979920386
+        ],
+        [
+          0.16763687968254085,
+          0.14665556013584136,
+          0.10348524510860442
+        ]
+      ],
+      "polygon_count": 0,
+      "retained_pixels": 3292061,
+      "total_grid_pixels": 4272240,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/AOP_MRS1_20230814.png",
+      "thumbnail": "flight_images/AOP_MRS1_20230814_thumb.png",
+      "existing_qa_pdf": "existing_qa/AOP_MRS1_20230814_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "35e716688e0a1f92bc6da7524bc43f39fdcb0fbe9f1d85758fa950381f71982b"
+    },
+    {
+      "index": 4,
+      "flight_id": "AOP_MRS2_20230814",
+      "package": "AOP-MRS2-08-14-23-ExportPackage",
+      "included": true,
+      "status": "success_qa_only_no_polygon_overlap",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          453838.75,
+          4431674.25,
+          454006.75,
+          4431928.75
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          2545,
+          1680
+        ],
+        "transform": [
+          0.1,
+          0.0,
+          453838.75,
+          0.0,
+          -0.1,
+          4431928.75,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.9333996212121212
+      },
+      "source_display_limits_physical": [
+        [
+          0.0022829246940091253,
+          0.00410640886053443,
+          0.0035459337942302226
+        ],
+        [
+          0.1718597951531403,
+          0.14227860271930684,
+          0.10345352977514251
+        ]
+      ],
+      "polygon_count": 0,
+      "retained_pixels": 3102251,
+      "total_grid_pixels": 4275600,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/AOP_MRS2_20230814.png",
+      "thumbnail": "flight_images/AOP_MRS2_20230814_thumb.png",
+      "existing_qa_pdf": "existing_qa/AOP_MRS2_20230814_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "a0ca7483332b62ac1fbbc4fc883d34138ad27cea29b2856c916739904a029c85"
+    },
+    {
+      "index": 5,
+      "flight_id": "AOP_Ruby_20230814",
+      "package": "AOP-Ruby-08-14-23-ExportPackage",
+      "included": false,
+      "status": "blocked_scientific",
+      "scientific_qa_status": "blocked",
+      "brdf_status": "UNSUPPORTED",
+      "flags": {
+        "brdf_applied": false,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": false,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": true,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": false,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          455725.0,
+          4432001.25,
+          455921.0,
+          4432104.75
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          1035,
+          1960
+        ],
+        "transform": [
+          0.1,
+          0.0,
+          455725.0,
+          0.0,
+          -0.1,
+          4432104.75,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.9829946682464455
+      },
+      "source_display_limits_physical": [
+        [
+          0.0027761616464704276,
+          0.004945767540484667,
+          0.003923592381179333
+        ],
+        [
+          0.21457016944885252,
+          0.1704602891206738,
+          0.1182420817017555
+        ]
+      ],
+      "polygon_count": 0,
+      "retained_pixels": 1622759,
+      "total_grid_pixels": 2028600,
+      "error": "BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+      "native_preview_available": true,
+      "oli_preview_available": false,
+      "image": "flight_images/AOP_Ruby_20230814.png",
+      "thumbnail": "flight_images/AOP_Ruby_20230814_thumb.png",
+      "existing_qa_pdf": "existing_qa/AOP_Ruby_20230814_existing_qa.pdf",
+      "existing_qa_pages": 2,
+      "original_qa_sha256": "badc843bff2ddf2a6eac0fd340609e15067b0896ee17543a0c41e6fb4ee34329"
+    },
+    {
+      "index": 6,
+      "flight_id": "CW1_20230808",
+      "package": "CW1-08-08-23-ExportPackage",
+      "included": true,
+      "status": "success_qa_only_no_polygon_overlap",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          466637.25,
+          4444668.25,
+          466789.55,
+          4444856.25
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          1880,
+          1523
+        ],
+        "transform": [
+          0.09999999999999236,
+          0.0,
+          466637.25,
+          0.0,
+          -0.1,
+          4444856.25,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.7939506172839507
+      },
+      "source_display_limits_physical": [
+        [
+          0.025892090909183027,
+          0.044093569442629814,
+          0.020094088912010193
+        ],
+        [
+          0.09939356818795203,
+          0.11777122929692264,
+          0.061437805220484726
+        ]
+      ],
+      "polygon_count": 0,
+      "retained_pixels": 2265952,
+      "total_grid_pixels": 2863240,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/CW1_20230808.png",
+      "thumbnail": "flight_images/CW1_20230808_thumb.png",
+      "existing_qa_pdf": "existing_qa/CW1_20230808_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "57c54dc16e267c4dfd50aed4d9b125ccafca380de1e4136551b8a90ff10a0490"
+    },
+    {
+      "index": 7,
+      "flight_id": "CW2_20230816",
+      "package": "CW2-08-16-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          467053.25,
+          4444964.0,
+          467250.55,
+          4445174.8
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          2108,
+          1973
+        ],
+        "transform": [
+          0.0999999999999941,
+          0.0,
+          467053.25,
+          0.0,
+          -0.09999999999991165,
+          4445174.8,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.9353955273698265
+      },
+      "source_display_limits_physical": [
+        [
+          0.0075469503551721575,
+          0.009358896613121033,
+          0.006779276896268129
+        ],
+        [
+          0.1256814646720886,
+          0.09894400596618651,
+          0.07134403437376022
+        ]
+      ],
+      "polygon_count": 57,
+      "retained_pixels": 3751816,
+      "total_grid_pixels": 4159084,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/CW2_20230816.png",
+      "thumbnail": "flight_images/CW2_20230816_thumb.png",
+      "existing_qa_pdf": "existing_qa/CW2_20230816_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "f0822f3267cc68b66e445c090a5960475b918ac50ab1f5fec6bd958d3b358227"
+    },
+    {
+      "index": 8,
+      "flight_id": "CW3_20230816",
+      "package": "CW3-08-16-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          467520.5,
+          4444633.75,
+          467730.9999999999,
+          4444844.55
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          2108,
+          2105
+        ],
+        "transform": [
+          0.0999999999999447,
+          0.0,
+          467520.5,
+          0.0,
+          -0.09999999999991165,
+          4444844.55,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.9256602002503129
+      },
+      "source_display_limits_physical": [
+        [
+          0.0035668500838801267,
+          0.006405625874176622,
+          0.004398293364793062
+        ],
+        [
+          0.09598797142505647,
+          0.09260591447353364,
+          0.06308873653411866
+        ]
+      ],
+      "polygon_count": 26,
+      "retained_pixels": 3856490,
+      "total_grid_pixels": 4437340,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/CW3_20230816.png",
+      "thumbnail": "flight_images/CW3_20230816_thumb.png",
+      "existing_qa_pdf": "existing_qa/CW3_20230816_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "31401e1590e318dd2cef0d292161031169af8cdc2e37ee82b9074df6b388f15c"
+    },
+    {
+      "index": 9,
+      "flight_id": "GAH1_20230725",
+      "package": "GAH1-07-25-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          468369.75,
+          4441568.75,
+          468572.54999999993,
+          4441779.05
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          2103,
+          2028
+        ],
+        "transform": [
+          0.09999999999996556,
+          0.0,
+          468369.75,
+          0.0,
+          -0.09999999999991142,
+          4441779.05,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.8994341763942931
+      },
+      "source_display_limits_physical": [
+        [
+          0.275512570142746,
+          0.39287014603614806,
+          0.2732369780540466
+        ],
+        [
+          1.2972985506057733,
+          1.2439001083374022,
+          1.130579352378845
+        ]
+      ],
+      "polygon_count": 102,
+      "retained_pixels": 3834308,
+      "total_grid_pixels": 4264884,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/GAH1_20230725.png",
+      "thumbnail": "flight_images/GAH1_20230725_thumb.png",
+      "existing_qa_pdf": "existing_qa/GAH1_20230725_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "5a161c394391a59c58ccd6ebefef4ab3cf02b5df11c2f6829d22d5b291211d95"
+    },
+    {
+      "index": 10,
+      "flight_id": "GAH2_20230725",
+      "package": "GAH2-07-25-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          468812.5,
+          4441809.0,
+          468903.3,
+          4441899.5
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          905,
+          908
+        ],
+        "transform": [
+          0.09999999999998718,
+          0.0,
+          468812.5,
+          0.0,
+          -0.1,
+          4441899.5,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.990443851944793
+      },
+      "source_display_limits_physical": [
+        [
+          0.03797503858804703,
+          0.050087201446294784,
+          0.029578056931495667
+        ],
+        [
+          0.2307193595170975,
+          0.19037784397602084,
+          0.13776428043842315
+        ]
+      ],
+      "polygon_count": 93,
+      "retained_pixels": 814419,
+      "total_grid_pixels": 821740,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/GAH2_20230725.png",
+      "thumbnail": "flight_images/GAH2_20230725_thumb.png",
+      "existing_qa_pdf": "existing_qa/GAH2_20230725_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "033e205bd56394af89598a50f20b8f219ec0d112f8c00988ffaf75bff6bb3249"
+    },
+    {
+      "index": 11,
+      "flight_id": "JC1_20230711",
+      "package": "JC1-07-11-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          494686.5,
+          4359319.0,
+          494897.0,
+          4359529.0
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          2100,
+          2105
+        ],
+        "transform": [
+          0.1,
+          0.0,
+          494686.5,
+          0.0,
+          -0.1,
+          4359529.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.9246898496240602
+      },
+      "source_display_limits_physical": [
+        [
+          0.022750089094042778,
+          0.04677737928926945,
+          0.05671586737036705
+        ],
+        [
+          1.0700659823417653,
+          1.029407761096954,
+          1.391735460758209
+        ]
+      ],
+      "polygon_count": 102,
+      "retained_pixels": 3347472,
+      "total_grid_pixels": 4420500,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/JC1_20230711.png",
+      "thumbnail": "flight_images/JC1_20230711_thumb.png",
+      "existing_qa_pdf": "existing_qa/JC1_20230711_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "747175d44c915a77a52bcc6f4f4b54895b8b909dfa36e1e352e57e81169d2c6c"
+    },
+    {
+      "index": 12,
+      "flight_id": "OR3_20230816",
+      "package": "OR3-08-16-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          464846.0,
+          4443071.25,
+          464996.5,
+          4443221.55
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          1503,
+          1505
+        ],
+        "transform": [
+          0.1,
+          0.0,
+          464846.0,
+          0.0,
+          -0.09999999999987608,
+          4443221.55,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.8895009386733417
+      },
+      "source_display_limits_physical": [
+        [
+          0.00657018119469285,
+          0.010131127834320068,
+          0.006047706678509713
+        ],
+        [
+          0.1993744689226153,
+          0.15979881167411814,
+          0.11905214875936519
+        ]
+      ],
+      "polygon_count": 37,
+      "retained_pixels": 1845838,
+      "total_grid_pixels": 2262015,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/OR3_20230816.png",
+      "thumbnail": "flight_images/OR3_20230816_thumb.png",
+      "existing_qa_pdf": "existing_qa/OR3_20230816_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "6a601142a18bb03d97c7af19b0d2ede8902f9d00214169fce3552d85cd9a2850"
+    },
+    {
+      "index": 13,
+      "flight_id": "SH67W1_20230711",
+      "package": "SH67W1-07-11-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          483477.75,
+          4350634.0,
+          483685.55,
+          4350844.5
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          2105,
+          2078
+        ],
+        "transform": [
+          0.0999999999999944,
+          0.0,
+          483477.75,
+          0.0,
+          -0.1,
+          4350844.5,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.9242863924050633
+      },
+      "source_display_limits_physical": [
+        [
+          0.008591246604919434,
+          0.010390789099037647,
+          0.009064530394971371
+        ],
+        [
+          0.20442118227481854,
+          0.1390301698446274,
+          0.11707811057567605
+        ]
+      ],
+      "polygon_count": 92,
+      "retained_pixels": 3775793,
+      "total_grid_pixels": 4374190,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/SH67W1_20230711.png",
+      "thumbnail": "flight_images/SH67W1_20230711_thumb.png",
+      "existing_qa_pdf": "existing_qa/SH67W1_20230711_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "afab00817dc1d46b364e0137a2e68141a21a072c5c262b8348529ead3a270fb4"
+    },
+    {
+      "index": 14,
+      "flight_id": "SH67W2_20230711",
+      "package": "SH67W2-07-11-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          483417.5,
+          4350453.0,
+          483624.5,
+          4350664.5
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          2115,
+          2070
+        ],
+        "transform": [
+          0.1,
+          0.0,
+          483417.5,
+          0.0,
+          -0.1,
+          4350664.5,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.932522349936143
+      },
+      "source_display_limits_physical": [
+        [
+          0.007150479247793555,
+          0.008199250604957343,
+          0.007948732897639275
+        ],
+        [
+          0.1570799669623375,
+          0.11638130456209184,
+          0.08392298445105553
+        ]
+      ],
+      "polygon_count": 71,
+      "retained_pixels": 3814095,
+      "total_grid_pixels": 4378050,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/SH67W2_20230711.png",
+      "thumbnail": "flight_images/SH67W2_20230711_thumb.png",
+      "existing_qa_pdf": "existing_qa/SH67W2_20230711_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "00d5fa969e17cb6dca04df27c35fed26d145b45bc6a1b56092cb9f7cd113fc26"
+    },
+    {
+      "index": 15,
+      "flight_id": "SH67_1_20230707",
+      "package": "SH67_1-07-07-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          488048.5,
+          4349974.25,
+          488194.9999999999,
+          4350123.55
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          1493,
+          1465
+        ],
+        "transform": [
+          0.09999999999992054,
+          0.0,
+          488048.5,
+          0.0,
+          -0.09999999999987524,
+          4350123.55,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.960109872611465
+      },
+      "source_display_limits_physical": [
+        [
+          0.006028798725455999,
+          0.009955207221210004,
+          0.006616303212940693
+        ],
+        [
+          0.15167936086654665,
+          0.11167632251977921,
+          0.08196782708168035
+        ]
+      ],
+      "polygon_count": 48,
+      "retained_pixels": 2007834,
+      "total_grid_pixels": 2187245,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/SH67_1_20230707.png",
+      "thumbnail": "flight_images/SH67_1_20230707_thumb.png",
+      "existing_qa_pdf": "existing_qa/SH67_1_20230707_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "8f170c4b9c691a313d39b7af53efdc9cd3c57b649b82df54197aa8820e3ac510"
+    },
+    {
+      "index": 16,
+      "flight_id": "SPR1_20230628",
+      "package": "SPR1-06-28-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          485551.0,
+          4361197.0,
+          485701.8,
+          4361332.5
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          1355,
+          1508
+        ],
+        "transform": [
+          0.09999999999999228,
+          0.0,
+          485551.0,
+          0.0,
+          -0.1,
+          4361332.5,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.9688369262865091
+      },
+      "source_display_limits_physical": [
+        [
+          0.006982423402369022,
+          0.010474541150033474,
+          0.0076872405409812924
+        ],
+        [
+          0.25981138825416566,
+          0.18832290410995492,
+          0.14070056080818177
+        ]
+      ],
+      "polygon_count": 144,
+      "retained_pixels": 1832051,
+      "total_grid_pixels": 2043340,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/SPR1_20230628.png",
+      "thumbnail": "flight_images/SPR1_20230628_thumb.png",
+      "existing_qa_pdf": "existing_qa/SPR1_20230628_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "e2810996f24cec2c396ece6c69dd5ee3f049664bbc9ecab43833d2cef701fbcf"
+    },
+    {
+      "index": 17,
+      "flight_id": "SPR2_20230628",
+      "package": "SPR2-06-28-23-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          485793.0,
+          4360431.0,
+          485941.9999999999,
+          4360581.8
+        ],
+        "crs": "EPSG:26913",
+        "shape": [
+          1508,
+          1490
+        ],
+        "transform": [
+          0.09999999999992187,
+          0.0,
+          485793.0,
+          0.0,
+          -0.09999999999987648,
+          4360581.8,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 0.899507911392405
+      },
+      "source_display_limits_physical": [
+        [
+          0.011028517037630081,
+          0.017778369337320327,
+          0.011045946963131428
+        ],
+        [
+          0.17156396567821502,
+          0.1178139892220497,
+          0.08591152161359786
+        ]
+      ],
+      "polygon_count": 92,
+      "retained_pixels": 1994412,
+      "total_grid_pixels": 2246920,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/SPR2_20230628.png",
+      "thumbnail": "flight_images/SPR2_20230628_thumb.png",
+      "existing_qa_pdf": "existing_qa/SPR2_20230628_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "e43c867612c993a1840855548c910d5a0db212c3680765eb5bca9696090aaebe"
+    },
+    {
+      "index": 18,
+      "flight_id": "beartoothManual_1_20240729",
+      "package": "beartoothManual_1-07-29-24-ExportPackage",
+      "included": false,
+      "status": "failed_other",
+      "scientific_qa_status": "not_evaluated",
+      "brdf_status": null,
+      "flags": {
+        "brdf_ready": false,
+        "brdf_requested": true,
+        "brightness_applied": false,
+        "brightness_requested": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "topo_ready": false,
+        "topo_requested": true,
+        "translation_applied": false,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1087171.25,
+          2523980.75,
+          -1087060.9500000002,
+          2524091.05
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1087171.25,
+          0.0,
+          -0.09999999999983113,
+          2524091.05,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.0007775164896156639,
+          0.0011609950824640692,
+          0.0009836879977956415
+        ],
+        [
+          0.010684907957911495,
+          0.01139644455164671,
+          0.014256766457110645
+        ]
+      ],
+      "polygon_count": 0,
+      "retained_pixels": null,
+      "total_grid_pixels": null,
+      "error": "Camera/processing mask leaves no eligible pixels",
+      "native_preview_available": false,
+      "oli_preview_available": false,
+      "image": "flight_images/beartoothManual_1_20240729.png",
+      "thumbnail": "flight_images/beartoothManual_1_20240729_thumb.png",
+      "existing_qa_pdf": "existing_qa/beartoothManual_1_20240729_existing_qa.pdf",
+      "existing_qa_pages": 1,
+      "original_qa_sha256": "de1551ac1019e34f11b4236e51d1aa68b3f417b22e5136e67e02bcbc3abe6477"
+    },
+    {
+      "index": 19,
+      "flight_id": "beartoothManual_2_20240729",
+      "package": "beartoothManual_2-07-29-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1087351.25,
+          2524040.75,
+          -1087240.9500000002,
+          2524151.05
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1087351.25,
+          0.0,
+          -0.09999999999983113,
+          2524151.05,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.0002444105705944821,
+          0.0004576386691769585,
+          0.00036922484112437813
+        ],
+        [
+          0.01159643784165383,
+          0.011097008734941488,
+          0.01379005061462522
+        ]
+      ],
+      "polygon_count": 53,
+      "retained_pixels": 1068344,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/beartoothManual_2_20240729.png",
+      "thumbnail": "flight_images/beartoothManual_2_20240729_thumb.png",
+      "existing_qa_pdf": "existing_qa/beartoothManual_2_20240729_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "966937ca437163f32605168f59719710b8754543959371354381560c083d0d6e"
+    },
+    {
+      "index": 20,
+      "flight_id": "beartoothManual_3_20240729",
+      "package": "beartoothManual_3-07-29-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1087081.25,
+          2523590.75,
+          -1086970.9500000002,
+          2523701.05
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1087081.25,
+          0.0,
+          -0.09999999999983113,
+          2523701.05,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          4.35478100553155e-05,
+          0.00015848779992666095,
+          0.00011130658982438036
+        ],
+        [
+          0.0038246084051206755,
+          0.004880089731886984,
+          0.003825518237426877
+        ]
+      ],
+      "polygon_count": 58,
+      "retained_pixels": 818316,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/beartoothManual_3_20240729.png",
+      "thumbnail": "flight_images/beartoothManual_3_20240729_thumb.png",
+      "existing_qa_pdf": "existing_qa/beartoothManual_3_20240729_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "1808faf65251088715b93232f1de7e4601da8389a409d5a68d5406544b37e28f"
+    },
+    {
+      "index": 21,
+      "flight_id": "beartoothManual_5_20240731",
+      "package": "beartoothManual_5-07-31-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1064191.25,
+          2515040.75,
+          -1064080.9500000002,
+          2515151.05
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1064191.25,
+          0.0,
+          -0.09999999999983113,
+          2515151.05,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.0001952017910662107,
+          0.00042268818535376343,
+          0.00030288690817542374
+        ],
+        [
+          0.018492705337703235,
+          0.016193179786205297,
+          0.01900381430983545
+        ]
+      ],
+      "polygon_count": 48,
+      "retained_pixels": 884013,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/beartoothManual_5_20240731.png",
+      "thumbnail": "flight_images/beartoothManual_5_20240731_thumb.png",
+      "existing_qa_pdf": "existing_qa/beartoothManual_5_20240731_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "5a7d3a64e2a51dcc1a08a2c7781faff21a3e8519b39abd76feed618a2cd10f1f"
+    },
+    {
+      "index": 22,
+      "flight_id": "beartoothManual_6_20240729",
+      "package": "beartoothManual_6-07-29-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1063291.25,
+          2512940.75,
+          -1063180.9500000002,
+          2513051.05
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1063291.25,
+          0.0,
+          -0.09999999999983113,
+          2513051.05,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.00024326668994035573,
+          0.0005490754370111972,
+          0.0004339379450539127
+        ],
+        [
+          0.012829520143568529,
+          0.012502823714166882,
+          0.013742671590298423
+        ]
+      ],
+      "polygon_count": 40,
+      "retained_pixels": 1119107,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/beartoothManual_6_20240729.png",
+      "thumbnail": "flight_images/beartoothManual_6_20240729_thumb.png",
+      "existing_qa_pdf": "existing_qa/beartoothManual_6_20240729_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "b3106a3e8181aefc4b72f588310a53780bdafd2a6cb7e0ace640dbb3ec3bf584"
+    },
+    {
+      "index": 23,
+      "flight_id": "beartoothManual_7_20240729",
+      "package": "beartoothManual_7-07-29-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1063381.25,
+          2512700.75,
+          -1063270.9500000002,
+          2512811.05
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1063381.25,
+          0.0,
+          -0.09999999999983113,
+          2512811.05,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.00020044727076310665,
+          0.00045970972976647315,
+          0.00042535376851446924
+        ],
+        [
+          0.010961270704865463,
+          0.011301898658275609,
+          0.012611836623400473
+        ]
+      ],
+      "polygon_count": 51,
+      "retained_pixels": 1036430,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/beartoothManual_7_20240729.png",
+      "thumbnail": "flight_images/beartoothManual_7_20240729_thumb.png",
+      "existing_qa_pdf": "existing_qa/beartoothManual_7_20240729_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "a140f9a285dd23f7598b911c74231b749fb723e97b302ce346e1ba24bb84fb99"
+    },
+    {
+      "index": 24,
+      "flight_id": "hoodRiver_19_20240705",
+      "package": "hoodRiver_19-07-05-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1982455.25,
+          2760245.0,
+          -1982344.95,
+          2760355.0
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1100,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -1982455.25,
+          0.0,
+          -0.1,
+          2760355.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.01768742401152849,
+          0.019648106060922144,
+          0.01240671144798398
+        ],
+        [
+          0.25188724100589766,
+          0.20084237396717086,
+          0.19605289667844772
+        ]
+      ],
+      "polygon_count": 112,
+      "retained_pixels": 1179632,
+      "total_grid_pixels": 1213300,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/hoodRiver_19_20240705.png",
+      "thumbnail": "flight_images/hoodRiver_19_20240705_thumb.png",
+      "existing_qa_pdf": "existing_qa/hoodRiver_19_20240705_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "b2cd1c69065835238718b10b52f975589c0d1d6d9ce9e26f1bb24a16a6e2a612"
+    },
+    {
+      "index": 25,
+      "flight_id": "hoodRiver_4_20240705",
+      "package": "hoodRiver_4-07-05-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1981315.25,
+          2761565.0,
+          -1981204.95,
+          2761675.0
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1100,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -1981315.25,
+          0.0,
+          -0.1,
+          2761675.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.001641936213709414,
+          0.0028752287616953254,
+          0.0016400443436577917
+        ],
+        [
+          0.06126147121191028,
+          0.054768351763486864,
+          0.049590906351804735
+        ]
+      ],
+      "polygon_count": 80,
+      "retained_pixels": 1117358,
+      "total_grid_pixels": 1213300,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/hoodRiver_4_20240705.png",
+      "thumbnail": "flight_images/hoodRiver_4_20240705_thumb.png",
+      "existing_qa_pdf": "existing_qa/hoodRiver_4_20240705_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "547021e36531894c09a524d6f8152c9312dc786ee42b2f49a8f1bab7b0666ea6"
+    },
+    {
+      "index": 26,
+      "flight_id": "kremmling_10_20240605",
+      "package": "kremmling_10-06-05-24-ExportPackage",
+      "included": false,
+      "status": "failed_other",
+      "scientific_qa_status": "not_evaluated",
+      "brdf_status": null,
+      "flags": {
+        "brdf_ready": false,
+        "brdf_requested": true,
+        "brightness_applied": false,
+        "brightness_requested": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "topo_ready": false,
+        "topo_requested": true,
+        "translation_applied": false,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -866965.25,
+          1942564.75,
+          -866854.95,
+          1942675.05
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -866965.25,
+          0.0,
+          -0.10000000000004222,
+          1942675.05,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.031019440591335296,
+          0.02987819418311119,
+          0.021253689900040628
+        ],
+        [
+          0.14588896989822392,
+          0.1137161768972874,
+          0.08641784057021143
+        ]
+      ],
+      "polygon_count": 0,
+      "retained_pixels": null,
+      "total_grid_pixels": null,
+      "error": "Camera/processing mask leaves no eligible pixels",
+      "native_preview_available": false,
+      "oli_preview_available": false,
+      "image": "flight_images/kremmling_10_20240605.png",
+      "thumbnail": "flight_images/kremmling_10_20240605_thumb.png",
+      "existing_qa_pdf": "existing_qa/kremmling_10_20240605_existing_qa.pdf",
+      "existing_qa_pages": 1,
+      "original_qa_sha256": "42e9bb6fe247313627b3694beb8db445017b9ed51af9854698fc2a453f8a2ffd"
+    },
+    {
+      "index": 27,
+      "flight_id": "kremmling_2_20240605",
+      "package": "kremmling_2-06-05-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -889135.25,
+          1931794.75,
+          -889024.95,
+          1931905.05
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -889135.25,
+          0.0,
+          -0.10000000000004222,
+          1931905.05,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.004901810092851519,
+          0.0060150382481515404,
+          0.00429929731413722
+        ],
+        [
+          0.10992062658071523,
+          0.0926034253835678,
+          0.06530911967158319
+        ]
+      ],
+      "polygon_count": 95,
+      "retained_pixels": 1133830,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/kremmling_2_20240605.png",
+      "thumbnail": "flight_images/kremmling_2_20240605_thumb.png",
+      "existing_qa_pdf": "existing_qa/kremmling_2_20240605_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "7a922240d0913062c2645513c5c70de6ab3fcde7cd1c0fd48faf1f1a2424b001"
+    },
+    {
+      "index": 28,
+      "flight_id": "kremmling_22_20240605",
+      "package": "kremmling_22-06-05-24-ExportPackage",
+      "included": false,
+      "status": "blocked_scientific",
+      "scientific_qa_status": "blocked",
+      "brdf_status": "UNSUPPORTED",
+      "flags": {
+        "brdf_applied": false,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": false,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": true,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": false,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -866605.25,
+          1943584.75,
+          -866494.95,
+          1943695.05
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -866605.25,
+          0.0,
+          -0.10000000000004222,
+          1943695.05,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.013630879130214452,
+          0.017812824957072735,
+          0.009082457236945628
+        ],
+        [
+          0.16162771552801133,
+          0.14282023191452026,
+          0.11526091128587723
+        ]
+      ],
+      "polygon_count": 0,
+      "retained_pixels": 1188600,
+      "total_grid_pixels": 1216609,
+      "error": "BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+      "native_preview_available": true,
+      "oli_preview_available": false,
+      "image": "flight_images/kremmling_22_20240605.png",
+      "thumbnail": "flight_images/kremmling_22_20240605_thumb.png",
+      "existing_qa_pdf": "existing_qa/kremmling_22_20240605_existing_qa.pdf",
+      "existing_qa_pages": 2,
+      "original_qa_sha256": "f33de1fbc86789dc10332ad5627639b38cedc64dad4bf9628130feac6a6fc4d3"
+    },
+    {
+      "index": 29,
+      "flight_id": "mtst_13_20240716",
+      "package": "mtst_13-07-16-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1340655.5,
+          2774557.0,
+          -1340545.2000000002,
+          2774667.3
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1340655.5,
+          0.0,
+          -0.09999999999983113,
+          2774667.3,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.0028884833492338656,
+          0.00608360162936151,
+          0.004284568075090646
+        ],
+        [
+          0.03793970547616482,
+          0.034155593141913416,
+          0.02519328311085701
+        ]
+      ],
+      "polygon_count": 63,
+      "retained_pixels": 1207489,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/mtst_13_20240716.png",
+      "thumbnail": "flight_images/mtst_13_20240716_thumb.png",
+      "existing_qa_pdf": "existing_qa/mtst_13_20240716_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "c5221a2a17a09b5f83369ff9da801b14698719ddcad824e1a6f38088e2fdf869"
+    },
+    {
+      "index": 30,
+      "flight_id": "mtst_15_20240716",
+      "package": "mtst_15-07-16-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1341195.5,
+          2774287.0,
+          -1341085.2000000002,
+          2774397.3
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1341195.5,
+          0.0,
+          -0.09999999999983113,
+          2774397.3,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.0025958531349897385,
+          0.00525715721771121,
+          0.00388328758534044
+        ],
+        [
+          0.026628134064376367,
+          0.023370002657175065,
+          0.02099186319857836
+        ]
+      ],
+      "polygon_count": 55,
+      "retained_pixels": 1207496,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/mtst_15_20240716.png",
+      "thumbnail": "flight_images/mtst_15_20240716_thumb.png",
+      "existing_qa_pdf": "existing_qa/mtst_15_20240716_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "f8ea534713a2e49feeaa4851f13bfc468552929861acbb0c0f3e387bfdd3ff5d"
+    },
+    {
+      "index": 31,
+      "flight_id": "mtst_26_20240716",
+      "package": "mtst_26-07-16-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1342725.5,
+          2775067.0,
+          -1342615.2000000002,
+          2775177.3
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1342725.5,
+          0.0,
+          -0.09999999999983113,
+          2775177.3,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.0006799778586719185,
+          0.0017636073287576437,
+          0.0012272619316354395
+        ],
+        [
+          0.016706659980118277,
+          0.01699616987258196,
+          0.013161195889115334
+        ]
+      ],
+      "polygon_count": 112,
+      "retained_pixels": 1176956,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/mtst_26_20240716.png",
+      "thumbnail": "flight_images/mtst_26_20240716_thumb.png",
+      "existing_qa_pdf": "existing_qa/mtst_26_20240716_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "64cd536a1382167b5afb80aaedeb5098361f338d739777c35f9c073f46edd209"
+    },
+    {
+      "index": 32,
+      "flight_id": "mtst_30_20240717",
+      "package": "mtst_30-07-17-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1376805.5,
+          2737177.0,
+          -1376695.2000000002,
+          2737287.3
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1376805.5,
+          0.0,
+          -0.09999999999983113,
+          2737287.3,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.04803853280842304,
+          0.060874364003539086,
+          0.03422771647572517
+        ],
+        [
+          0.17111524045467386,
+          0.13826958030462266,
+          0.10448793560266498
+        ]
+      ],
+      "polygon_count": 106,
+      "retained_pixels": 1207452,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/mtst_30_20240717.png",
+      "thumbnail": "flight_images/mtst_30_20240717_thumb.png",
+      "existing_qa_pdf": "existing_qa/mtst_30_20240717_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "c8767e83ade6dbd6b9f918e96d16d5ef3f9ba33c2556e724d183351c84d674cb"
+    },
+    {
+      "index": 33,
+      "flight_id": "mtst_31_20240717",
+      "package": "mtst_31-07-17-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1376775.5,
+          2736727.0,
+          -1376665.2000000002,
+          2736837.3
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1376775.5,
+          0.0,
+          -0.09999999999983113,
+          2736837.3,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.024199999794363974,
+          0.025108704268932344,
+          0.021244163736701013
+        ],
+        [
+          0.045576784238219266,
+          0.04381860315799714,
+          0.03806087508797646
+        ]
+      ],
+      "polygon_count": 56,
+      "retained_pixels": 1207501,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/mtst_31_20240717.png",
+      "thumbnail": "flight_images/mtst_31_20240717_thumb.png",
+      "existing_qa_pdf": "existing_qa/mtst_31_20240717_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "752532bcf842918749f8f48270a91c2bdc884a48b2a6202e23fa940c2233a144"
+    },
+    {
+      "index": 34,
+      "flight_id": "mtst_35_20240717",
+      "package": "mtst_35-07-17-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1376955.5,
+          2768857.0,
+          -1376845.2000000002,
+          2768967.3
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1376955.5,
+          0.0,
+          -0.09999999999983113,
+          2768967.3,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.001483941706828773,
+          0.0028544757328927517,
+          0.0022046971367672085
+        ],
+        [
+          0.01946327235549689,
+          0.017354836463928224,
+          0.015980940051376822
+        ]
+      ],
+      "polygon_count": 109,
+      "retained_pixels": 1207187,
+      "total_grid_pixels": 1216609,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/mtst_35_20240717.png",
+      "thumbnail": "flight_images/mtst_35_20240717_thumb.png",
+      "existing_qa_pdf": "existing_qa/mtst_35_20240717_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "de2bfbd9ff4bd4c13faa3e238127b9d40e4b1d19ce0dcb12a7424bc8ee4bb9ae"
+    },
+    {
+      "index": 35,
+      "flight_id": "mtst_5_20240717",
+      "package": "mtst_5-07-17-24-ExportPackage",
+      "included": false,
+      "status": "blocked_scientific",
+      "scientific_qa_status": "blocked",
+      "brdf_status": "UNSUPPORTED",
+      "flags": {
+        "brdf_applied": false,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": false,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": true,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": false,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -1377195.5,
+          2736997.0,
+          -1377085.2000000002,
+          2737107.3
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1103,
+          1103
+        ],
+        "transform": [
+          0.09999999999983113,
+          0.0,
+          -1377195.5,
+          0.0,
+          -0.09999999999983113,
+          2737107.3,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.008842433374375104,
+          0.01285277796909213,
+          0.010152085907757282
+        ],
+        [
+          0.06185374893248083,
+          0.05812574893236161,
+          0.048539303988218326
+        ]
+      ],
+      "polygon_count": 0,
+      "retained_pixels": 1207464,
+      "total_grid_pixels": 1216609,
+      "error": "BRDF UNSUPPORTED: retained native/topographic-only products; approved downstream processing is blocked.",
+      "native_preview_available": true,
+      "oli_preview_available": false,
+      "image": "flight_images/mtst_5_20240717.png",
+      "thumbnail": "flight_images/mtst_5_20240717_thumb.png",
+      "existing_qa_pdf": "existing_qa/mtst_5_20240717_existing_qa.pdf",
+      "existing_qa_pages": 2,
+      "original_qa_sha256": "4b5747fe4955c4c5a24c27926e6657d44857535e1383d5894cc4c3415e96e8e0"
+    },
+    {
+      "index": 36,
+      "flight_id": "sistersRanger_14_20240625",
+      "package": "sistersRanger_14-06-25-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -2018365.25,
+          2619305.0,
+          -2018254.95,
+          2619415.0
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1100,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -2018365.25,
+          0.0,
+          -0.1,
+          2619415.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.005573416240513325,
+          0.0062395698763430115,
+          0.006117165815085173
+        ],
+        [
+          0.16210329949855806,
+          0.13082070738077164,
+          0.115623099654913
+        ]
+      ],
+      "polygon_count": 95,
+      "retained_pixels": 1064446,
+      "total_grid_pixels": 1213300,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/sistersRanger_14_20240625.png",
+      "thumbnail": "flight_images/sistersRanger_14_20240625_thumb.png",
+      "existing_qa_pdf": "existing_qa/sistersRanger_14_20240625_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "29c0a18cccc0a41cd1cf76b8b2df9314ee82d0dadb091de398df82cbf8c0bd87"
+    },
+    {
+      "index": 37,
+      "flight_id": "sistersRanger_19_20240703",
+      "package": "sistersRanger_19-07-03-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -2023045.25,
+          2650205.0,
+          -2022934.95,
+          2650315.0
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1100,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -2023045.25,
+          0.0,
+          -0.1,
+          2650315.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.008892695773392916,
+          0.012275291718542575,
+          0.007858770061284303
+        ],
+        [
+          0.17389500766992577,
+          0.15077695816755296,
+          0.16115288317203535
+        ]
+      ],
+      "polygon_count": 85,
+      "retained_pixels": 1159754,
+      "total_grid_pixels": 1213300,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/sistersRanger_19_20240703.png",
+      "thumbnail": "flight_images/sistersRanger_19_20240703_thumb.png",
+      "existing_qa_pdf": "existing_qa/sistersRanger_19_20240703_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "c1cf730b5849cd8f83a47eec8174c658fc86e1c1a56fbdf835a081769562df54"
+    },
+    {
+      "index": 38,
+      "flight_id": "sistersRanger_2_20240628",
+      "package": "sistersRanger_2-06-28-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -2021605.25,
+          2658935.0,
+          -2021494.95,
+          2659045.0
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1100,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -2021605.25,
+          0.0,
+          -0.1,
+          2659045.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.004083790993317962,
+          0.006743491403758526,
+          0.003298340835608542
+        ],
+        [
+          0.08701021611690526,
+          0.08102843075990679,
+          0.061905887871980675
+        ]
+      ],
+      "polygon_count": 88,
+      "retained_pixels": 1174809,
+      "total_grid_pixels": 1213300,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/sistersRanger_2_20240628.png",
+      "thumbnail": "flight_images/sistersRanger_2_20240628_thumb.png",
+      "existing_qa_pdf": "existing_qa/sistersRanger_2_20240628_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "518ba007b01d953611fc03b709496c3e6d9b464371722bd3dc979ee01013f571"
+    },
+    {
+      "index": 39,
+      "flight_id": "sistersRanger_36_20240625",
+      "package": "sistersRanger_36-06-25-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -2019835.25,
+          2622305.0,
+          -2019724.95,
+          2622415.0
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1100,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -2019835.25,
+          0.0,
+          -0.1,
+          2622415.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.09679388597607612,
+          0.0843869487941265,
+          0.0629869681596756
+        ],
+        [
+          0.2302311384677887,
+          0.1777663230895996,
+          0.15126435190439225
+        ]
+      ],
+      "polygon_count": 93,
+      "retained_pixels": 1204598,
+      "total_grid_pixels": 1213300,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/sistersRanger_36_20240625.png",
+      "thumbnail": "flight_images/sistersRanger_36_20240625_thumb.png",
+      "existing_qa_pdf": "existing_qa/sistersRanger_36_20240625_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "f404e2ad5a2d6f27df1b9e14d79eae38aea42828d89436fa6717193ff5d6a7b8"
+    },
+    {
+      "index": 40,
+      "flight_id": "sistersRanger_37_20240703",
+      "package": "sistersRanger_37-07-03-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -2024425.25,
+          2650595.0,
+          -2024314.95,
+          2650705.0
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1100,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -2024425.25,
+          0.0,
+          -0.1,
+          2650705.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.0035500214295461773,
+          0.0047948633320629595,
+          0.0031446656072512268
+        ],
+        [
+          0.06714754551649095,
+          0.06010105021297942,
+          0.0562785581499339
+        ]
+      ],
+      "polygon_count": 95,
+      "retained_pixels": 1171222,
+      "total_grid_pixels": 1213300,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/sistersRanger_37_20240703.png",
+      "thumbnail": "flight_images/sistersRanger_37_20240703_thumb.png",
+      "existing_qa_pdf": "existing_qa/sistersRanger_37_20240703_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "739c9e1717924a78863c1e3b2c7d2b14c59f36e4ae215751ac9dcae5e6813bb0"
+    },
+    {
+      "index": 41,
+      "flight_id": "sistersRanger_6_20240625",
+      "package": "sistersRanger_6-06-25-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -2019355.25,
+          2619875.0,
+          -2019244.95,
+          2619985.0
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1100,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -2019355.25,
+          0.0,
+          -0.1,
+          2619985.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.00347507500089705,
+          0.0044082571845501664,
+          0.003753130533732474
+        ],
+        [
+          0.2202426683902741,
+          0.17264243960380565,
+          0.15983994334936152
+        ]
+      ],
+      "polygon_count": 95,
+      "retained_pixels": 936524,
+      "total_grid_pixels": 1213300,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/sistersRanger_6_20240625.png",
+      "thumbnail": "flight_images/sistersRanger_6_20240625_thumb.png",
+      "existing_qa_pdf": "existing_qa/sistersRanger_6_20240625_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "722d5f58a70257639aa1d70cbb63ea69d4f65159ab8f9552456249ead543789f"
+    },
+    {
+      "index": 42,
+      "flight_id": "sistersRanger_8_20240628",
+      "package": "sistersRanger_8-06-28-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -2018965.25,
+          2662655.0,
+          -2018854.95,
+          2662765.0
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1100,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -2018965.25,
+          0.0,
+          -0.1,
+          2662765.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.0025140581140294673,
+          0.004658882012590766,
+          0.0026644208980724214
+        ],
+        [
+          0.10889170274138456,
+          0.1064070062339306,
+          0.07609597191214562
+        ]
+      ],
+      "polygon_count": 83,
+      "retained_pixels": 981106,
+      "total_grid_pixels": 1213300,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/sistersRanger_8_20240628.png",
+      "thumbnail": "flight_images/sistersRanger_8_20240628_thumb.png",
+      "existing_qa_pdf": "existing_qa/sistersRanger_8_20240628_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "2900d0da3adf52b9500f57646e3a6acd55dbc02f3f40329e19624cc2fae9e440"
+    },
+    {
+      "index": 43,
+      "flight_id": "sistersRanger_9_20240628",
+      "package": "sistersRanger_9-06-28-24-ExportPackage",
+      "included": true,
+      "status": "success_extracted",
+      "scientific_qa_status": "caution",
+      "brdf_status": "VALID",
+      "flags": {
+        "brdf_applied": true,
+        "brdf_fallback_due_to_nodata": false,
+        "brdf_ready": true,
+        "brdf_requested": true,
+        "brightness_applied": true,
+        "brightness_requested": true,
+        "camera_geometry_applied": true,
+        "cloud_applied": false,
+        "correction_failed": false,
+        "ndvi_brdf_bins_enabled": false,
+        "processing_mask_applied": true,
+        "reused_existing_corrected": false,
+        "topo_applied": true,
+        "topo_fallback_due_to_nodata": false,
+        "topo_ready": true,
+        "topo_requested": true,
+        "translation_applied": true,
+        "translation_requested": true
+      },
+      "grids_match": true,
+      "source_rgb": {
+        "bounds": [
+          -2019205.25,
+          2655935.0,
+          -2019094.95,
+          2656045.0
+        ],
+        "crs": "EPSG:5070",
+        "shape": [
+          1100,
+          1103
+        ],
+        "transform": [
+          0.10000000000004222,
+          0.0,
+          -2019205.25,
+          0.0,
+          -0.1,
+          2656045.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rgb_wavelengths_nm": [
+          668.0,
+          560.0,
+          475.0
+        ],
+        "displayed_finite_fraction": 1.0
+      },
+      "source_display_limits_physical": [
+        [
+          0.0025598754640668627,
+          0.004803678458556533,
+          0.0024787659849971532
+        ],
+        [
+          0.047568031027913106,
+          0.04092418931424618,
+          0.03629920318722725
+        ]
+      ],
+      "polygon_count": 71,
+      "retained_pixels": 1183264,
+      "total_grid_pixels": 1213300,
+      "error": null,
+      "native_preview_available": true,
+      "oli_preview_available": true,
+      "image": "flight_images/sistersRanger_9_20240628.png",
+      "thumbnail": "flight_images/sistersRanger_9_20240628_thumb.png",
+      "existing_qa_pdf": "existing_qa/sistersRanger_9_20240628_existing_qa.pdf",
+      "existing_qa_pages": 5,
+      "original_qa_sha256": "dc4518485b9d0345df617751297585354bd542ffc8dd5efc0ec1cbc611216904"
+    }
+  ]
+}

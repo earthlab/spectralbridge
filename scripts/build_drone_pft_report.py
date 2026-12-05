@@ -16,6 +16,7 @@ from threadpoolctl import threadpool_limits
 from spectralbridge.drone_campaign_inputs import file_sha256
 from spectralbridge.plant_spectral_atlas import run_plant_spectral_atlas
 from spectralbridge.researcher_pft_statistics import category_metadata
+from spectralbridge.radiometry import require_physical_table
 from spectralbridge.pft_method_audit import AuditConfig, method_statistics
 from spectralbridge.plant_pft_statistics import holm
 
@@ -25,6 +26,7 @@ COLORS = ['#b87924', '#14715a', '#78a329', '#8160a0', '#6b7280']
 
 def prepare_observations(source, output, stage):
     """Reuse the atlas reducer without interpolation or pixel replication."""
+    require_physical_table(source)
     category_metadata(source)
     run_plant_spectral_atlas(source, output, species_field='cover_category',
                             spectral_stage=stage, grid_step_nm=None, make_figures=False,
@@ -78,7 +80,11 @@ def pair_tests(frame, columns, *, permutations=9999, seed=20261204, minimum=10):
     table = pd.DataFrame(records)
     tested = table.status.eq('tested')
     for method in ['npc', 'max', 'integrated', 'energy', 'fpca']:
-        table.loc[tested, 'p_' + method + '_holm'] = holm(table.loc[tested, 'p_' + method])
+        if 'p_' + method not in table:
+            table['p_' + method] = np.nan
+        table['p_' + method + '_holm'] = np.nan
+        if tested.any():
+            table.loc[tested, 'p_' + method + '_holm'] = holm(table.loc[tested, 'p_' + method])
     return table, pd.DataFrame(effects)
 
 
@@ -109,8 +115,8 @@ def figures(frame, columns, comparisons, output, name):
                 ax.set_ylim(float(np.nanmin(values)), float(np.nanmax(values)) * 1.03)
             ax.set(title=f'{year}: polygon medians and between-polygon IQR', xlabel='Band center (nm)', ylabel='Physical reflectance (fraction)')
             ax.grid(alpha=.2)
-            ax.legend(fontsize=7)
-        fig.suptitle(f'{name.upper()} drone spectra by recorded researcher category\nEqual polygon weight; markers are discrete channels; lines are visual guides', fontsize=12)
+            ax.legend(fontsize=8.5)
+        fig.suptitle(f'{name.upper()} drone spectra by recorded researcher category\nEqual polygon weight; discrete channels; lines are visual guides; local y scales', fontsize=12)
         fig.tight_layout()
         fig.savefig(output / f'{name}_pft_spectra{"_full_range" if full else ""}.png', dpi=180)
         plt.close(fig)
@@ -129,7 +135,8 @@ def figures(frame, columns, comparisons, output, name):
         labels = ['Deciduous', 'Evergreen', 'Herbaceous', 'Woody shrub', 'Nonveg. & dead']
         ax.set(xticks=range(5), yticks=range(5), xticklabels=labels, yticklabels=labels, title=str(year))
         ax.tick_params(axis='x', rotation=45)
-    fig.colorbar(shown, ax=list(axes[0]), shrink=.7, label='-log10 adjusted p')
+    colorbar_axis = fig.add_axes([.9, .3, .015, .44])
+    fig.colorbar(shown, cax=colorbar_axis, label='-log10 adjusted p')
     fig.suptitle(f'{name.upper()}: between-category whole-spectrum NPC\nWithin-flight permutations; Holm over eligible year/pair contrasts; cells show adjusted p', fontsize=12)
     fig.subplots_adjust(left=.13, right=.83, bottom=.26, top=.81, wspace=.5)
     fig.savefig(output / f'{name}_pft_comparisons.png', dpi=180)
@@ -158,6 +165,16 @@ def main():
         support = frame.groupby(['year', 'cover_category']).agg(polygons=('GlobalID', 'nunique'),
                       flights=('flight_id', 'nunique'), pixels=('pixel_count', 'sum'))
         support.to_csv(args.output / f'{role}_support.csv')
+        ranges = []
+        for (year, label), group in frame.groupby(['year', 'cover_category']):
+            values = group[columns].to_numpy(float)
+            ranges.append(dict(year=int(year), cover_category=label, polygons=len(group),
+                               polygons_any_below_zero=int(np.any(values < 0, axis=1).sum()),
+                               polygons_any_above_one=int(np.any(values > 1, axis=1).sum()),
+                               minimum=float(np.nanmin(values)), maximum=float(np.nanmax(values)),
+                               median_pixels_per_polygon=float(group.pixel_count.median()),
+                               one_pixel_polygons=int(group.pixel_count.eq(1).sum())))
+        pd.DataFrame(ranges).to_csv(args.output / f'{role}_range_audit.csv', index=False)
         assert file_sha256(source) == digest, 'Immutable source library changed'
         results[role] = dict(source=str(source), source_sha256=digest, pixel_rows=int(frame.pixel_count.sum()),
                              polygons=frame.GlobalID.nunique(), flights=frame.flight_id.nunique(), bands=len(columns),
@@ -166,6 +183,8 @@ def main():
                              support=json.loads(support.reset_index().to_json(orient='records')))
     (args.output / 'pft_results.json').write_text(json.dumps(dict(
         source_cohort=report['signature'], results=results, permutations=args.permutations, seed=20261204,
+        report_code_sha256=file_sha256(Path(__file__)),
+        method_code_sha256=file_sha256(Path(method_statistics.__code__.co_filename)),
         primary='native; year-specific contrasts, flight-blocked whole-polygon label NPC; Holm across eligible contrasts',
         secondary='OLI translation sensitivity in its own family; not independent observations',
         labels='cover_category verbatim; Non-vegetated & dead is a cover comparator, not a biological PFT',

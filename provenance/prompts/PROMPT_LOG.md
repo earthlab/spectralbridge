@@ -56271,3 +56271,21 @@ Model: Not recorded
 ```text
 That's great. now we need to do some things with those results. 1) we need a report on the drone spectral library by pft and between pft comparisons. 2) we need a drone qa report, which should have already been produced and i just need to see and I want to see some confirmatory images of all the flightlies to check. 
 ```
+
+## 2026-12-04 - Continue drone PFT and QA reports
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+continue
+```
+
+## 2026-12-05 - Exclude bulky generated reports from Git
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+some fires are too big to push to github
+```

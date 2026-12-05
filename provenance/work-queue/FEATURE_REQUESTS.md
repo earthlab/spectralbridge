@@ -20,10 +20,21 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Keep bulky drone report outputs out of Git (2026-12-05)
+
+- Status: Complete; Owner: Codex; verified 2026-12-05; user-directed.
+- Plan: Identify oversized Git candidates, ignore regenerable report PDFs and visual assets while retaining local files, scripts and compact provenance. Check whether history cleanup is necessary before proposing it.
+- Verified: 110.1 MiB visual atlas is untracked. Scoped ignore rules exclude generated drone PDFs, copied QA PDFs, flight images and contact sheets; local files retained. Compact analysis/provenance and scripts remain Git candidates. No remaining Git candidate exceeds 100 MiB; no history rewrite needed for this report. Other existing large tracked assets are unchanged.
+- Next: Commit/push source and compact evidence as usual; distribute bulky report media through artifact storage separately.
+
 ### Drone PFT library report and complete flightline visual QA (2026-12-04)
 
-- Status: In progress; Owner: Codex; user-directed.
+- Status: Complete; Owner: Codex; verified 2026-12-04; user-directed.
 - Plan: Use immutable selected38-flight native/OLI libraries and canonical researcher cover_category labels; summarize polygon-level PFT spectra, blocked between-category comparisons using established methods, support/composition and limits. Surface existing per-flight QA reports and build readable confirmatory imagery for all43 attempted flightlines (38 included plus five visibly excluded), with source/corrected views, own-grid alignment, source hashes and QA flags. Create separate report artifacts; do not mutate or republish the verified cohort.
+- Delivered: `output/drone_library_qa_20261204/` contains 12-page PFT report, six-page QA overview, 43-page visual atlas, HTML gallery, three contact sheets, all 43 existing QA PDFs as checksum-verified copies, compact polygon spectra and comparison/support/range tables. Both unchanged 320,663-row libraries reduce to 2,739 labelled polygon identities from 35 overlapping flights. All 20 year-specific native and 20 secondary OLI contrasts meet adjusted NPC p<0.05 under within-flight label exchangeability, with limitations explicit.
+- QA findings: All 38 included flights retain scientific caution. All available product grids match their own prepared source; five exclusions remain visible. Strong OLI magenta shifts in several Beartooth/MTST scenes, native brightening, native 2023 polygon spectra above 1 and small OLI negatives require review; no observations or source products changed.
+- Verification: Four focused regression tests pass; Ruff/docs links pass; prompt transparency regenerated. All 61 PDF pages rendered and visually inspected; overlapping heatmap colorbar corrected and affected pages rechecked. `verification_manifest.json` records source-preservation, original-PDF hashes, report/code checksums and exact population checks.
+- Next: User visual/radiometric review of flagged scenes and independent reflectance evidence before scientific interpretation. New reports are local and separate from the already verified Data Store cohort; no republishing performed.
 
 
 ### User-selected successful-flight drone bulk cohort (2026-12-04)
@@ -33,7 +44,7 @@ left incomplete so the next agent can resume immediately.
 - Exclusions: Ruby2023, BeartoothManual1, Kremmling10, Kremmling22 and MTST5. User selection supersedes the pending full-versus-partial cohort decision.
 - Actual run: Selected38_of43 signature7e506408727faa7c; compact bulk accepted38/rejected5 and analyzed74,801,459 raster observations. Native/OLI half-diameter libraries each320,663 rows from35 overlapping flights; three no-crown flights retained. All15 global candidate fits reproduce registry-plus-brightness coefficients within tolerance. Original43-flight run and source products preserved.
 - Verification: Eleven targeted subset/post-translation tests pass, including real producer→subset→bulk/library and durable byte-identical delivery copies. Ruff/docs links pass. Normal bulk remains compact; largest analysis Parquet has2,828 rows.
-- Verified delivery: 2,073 product/metadata objects passed full remote SHA256 readback; completion receipt uploaded and independently read back last. Destination spectralbridge_processed/drone_2023_2024_successful 38_of43_campaign_294e99eebca23e98. Exactly 38 delivered flight directories, both libraries and all bulk outputs verified; original 43-flight attempt and five exclusions preserved. Full evidence in SUCCESSFUL_SUBSET.md, successful_subset_delivery.json and successful_subset_remote_receipt.json.
+- Verified delivery: 2,073 product/metadata objects passed full remote SHA256 readback; completion receipt uploaded and independently read back last. Destination spectralbridge_processed/drone_2023_2024_successful38_of43_campaign_294e99eebca23e98. Exactly 38 delivered flight directories, both libraries and all bulk outputs verified; original 43-flight attempt and five exclusions preserved. Full evidence in SUCCESSFUL_SUBSET.md, successful_subset_delivery.json and successful_subset_remote_receipt.json.
 - Next: Review/use the delivered 38-flight dataset and compact reports. Any future inclusion of the five failures requires source-camera recovery/scientific review; not required for this completed cohort. Local delivery log /private/tmp/drone_successful_subset_delivery_20261204.log.
 
 

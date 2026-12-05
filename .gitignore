@@ -50,3 +50,9 @@ tlm_check_spectra/data
 
 # Temporary narrative PDF assembled into the final report.
 /tmp/pdfs/real_landsat_validation/
+
+# Regenerable drone report media stay local; retain scripts and compact evidence.
+/output/drone_library_qa_20261204/*.pdf
+/output/drone_library_qa_20261204/qa/flight_images/
+/output/drone_library_qa_20261204/qa/existing_qa/
+/output/drone_library_qa_20261204/qa/contact_sheet_*.png

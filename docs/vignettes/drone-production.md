@@ -409,3 +409,28 @@ the libraries, bulk results and subset metadata; its completion receipt denotes
 completion of the selected subset, not the original full manifest. Scientific
 QA cautions and the distinction between application verification and empirical
 calibration remain unchanged.
+
+### PFT reports and complete visual QA
+
+`scripts/build_drone_pft_report.py` reads the selected cohort's native and
+OLI polygon libraries in place. It uses the recorded `cover_category` labels,
+reduces pixel records to polygon medians, and reports nominal imagery years
+separately. Whole-curve permutations are blocked within mixed-category flights;
+Holm-adjusted NPC comparisons and exact pair-specific support are exported with
+compact summaries. Native spectra are primary; OLI is a translated sensitivity
+representation of the same observations. `Non-vegetated & dead` is a cover
+comparator. These conditional observational comparisons do not establish
+classification accuracy, independent calibration or universal PFT differences.
+
+`scripts/build_drone_qa_gallery.py` reads the original attempt, selected cohort,
+source contracts and local work directory. It exposes existing per-flight QA
+PDFs as verified byte-identical copies and generates wavelength-selected,
+physical-unit source/native/OLI RGB comparisons on each flight's own grid.
+All attempted flights remain visible, including explicitly excluded attempts
+with unavailable or retained topographic-only outputs. Per-flight source-derived
+RGB stretches are shared across panels; thumbnails cannot establish cross-flight
+brightness agreement. `scripts/render_drone_library_reports.py` renders the
+compact results and images into printable reports using ReportLab. Report
+outputs belong outside the signed delivered cohort; no source library or product
+is modified. The 2026-12-04 report bundle is indexed under
+`output/drone_library_qa_20261204/README.md`.
