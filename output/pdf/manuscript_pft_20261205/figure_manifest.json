@@ -1,0 +1,34 @@
+{
+  "hls_plot_source": "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/publication/figure_4_plant_functional_types/data/spectral_observations_by_footprint.csv",
+  "hls_plot_source_sha256": "53d3e36848ee25e0e42083663ed5a92f144f0e9a591d697f12f2c8e53e1b4def",
+  "builder_sha256": "253deba4c4615575dfa48314ee33e93f22528ecb068adbcb4987b3eb953bf1ad",
+  "counts": {
+    "HLS L30 NBAR": {
+      "Deciduous": 165,
+      "Evergreen": 364,
+      "Herbaceous": 288,
+      "Woody shrub": 339,
+      "Non-vegetated & dead": 85
+    },
+    "AOP OLI-like": {
+      "Deciduous": 442,
+      "Evergreen": 1363,
+      "Herbaceous": 677,
+      "Woody shrub": 743,
+      "Non-vegetated & dead": 414
+    },
+    "Drone OLI-like": {
+      "Deciduous": 109,
+      "Evergreen": 878,
+      "Herbaceous": 592,
+      "Woody shrub": 742,
+      "Non-vegetated & dead": 418
+    }
+  },
+  "source_analysis_manifest_sha256": "809e38a49a461e4c8452448a707b02dbda2d2880e791737695998b4ab6d0ca5a",
+  "outputs": {
+    "figure_4_pft_three_rows.svg": "251ace24ce3d3219f5aae03afa35bdf042094c7fa1b59eac94c8104bca7b5aa4",
+    "figure_4_pft_three_rows.pdf": "ceaa3aa1265c4cf6490a53444f03e1d03992d82a68008227bf581a66029aa40e",
+    "figure_4_pft_three_rows.png": "b31908e045b3df2e0d60870815c67691df1a6b7c105d2433c9130121acbad650"
+  }
+}

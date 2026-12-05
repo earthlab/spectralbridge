@@ -56289,3 +56289,21 @@ Model: Not recorded
 ```text
 some fires are too big to push to github
 ```
+
+## 2026-12-05 - Three-row manuscript PFT figure
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+now let's work on the manuscript figure we were working on before finishing teh drone run. we want to change the tables to remove landsat and instead have aop full spectra, aop OLI-like, drone, and drone OLI-like. for each of those, we want to run the seperability and identifiabilty tests. we also want to sqeeze a second row of plots between the current two rows. that row should be the three landsat sensors with the pfts plotted per sensor. that makes the top row sensors per pft and the second pfts per sensor and the last is the tables of I and S. 
+```
+
+## 2026-12-05 - Add within-sensor PFT contrast heatmaps
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+can you add a contrast heat map for row 2 like row 1 has?
+```

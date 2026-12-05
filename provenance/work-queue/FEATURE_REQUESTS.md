@@ -20,6 +20,22 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Within-sensor PFT contrast heatmaps in Figure 4 row 2 (2026-12-05)
+
+- Status: Complete; Owner: Codex; verified 2026-12-05; user-directed.
+- Plan: Add ten pairwise category-median gap rows per sensor, by band, sharing row 1 scale/normalization and missing-band convention. Export numerical contrasts, preserve S/I results, render/inspect PDF and test gap contracts.
+- Verified: Added ten PFT-pair rows per sensor beneath row 2 curves, with shared row 1/2 color scale and black unavailable SWIR. Exported and independently checked all 210 band-pair cells (20 unavailable drone SWIR cells). Eight focused tests, Ruff and docs links pass; prompt transparency regenerated. Final one-page PDF rendered/visually verified; S/I evidence hashes unchanged.
+- Next: Manuscript layout review; updated PDF/PNG/SVG and caption remain in `output/pdf/manuscript_pft_20261205/`.
+
+### Three-row manuscript PFT figure with four tested representations (2026-12-05)
+
+- Status: Complete; Owner: Codex; verified 2026-12-05; user-directed.
+- Plan: Preserve previous delivered Figure 4; build revised three-row manuscript figure with sensors per PFT, PFTs per sensor, and AOP full/AOP OLI-like/drone native/drone OLI-like S/I tables. Read compact AOP and completed drone libraries in place, rerun identity-safe tests and archive support/predictions, methods and hashes. Retain HLS descriptive inputs and explicit calibration/reference limits; render/inspect final PDF and focused regressions.
+- Delivered: `output/pdf/manuscript_pft_20261205/figure_4_pft_three_rows.pdf`, PNG/SVG, full caption, numerical summaries and four representation evidence folders. Plot rows share current 1,241-cell HLS, 3,639 AOP and 2,739 completed-cohort drone summaries. Table replaces Landsat with AOP full (360 common channels), AOP OLI-like (7), drone native (10) and drone OLI-like (5).
+- Analysis: Forty newly run NPC contrasts (ten planned pairs per representation, 9,999 within-domain whole-polygon permutations, Holm per representation) all supported; fixed-C balanced logistic recall varies substantially. Repeated AOP years averaged within identity; identifiability uses five grouped polygon folds and held AOP site/drone flight domains, with identical memberships for paired representations. New protocol and distinct populations are explicit; old archived site-year counts are not reused or silently relabeled.
+- Verification: Seven focused regressions, Ruff and docs links pass. Four hash-matching evidence checkpoints reuse successfully; source hashes and train/test identity/domain separation checked. One-page vector PDF rendered and visually verified. No source libraries, prior publication bundle, signed cohort, response functions or calibration coefficients changed. Figure artwork is below 1 MiB per file.
+- Next: Manuscript review of three-row layout and interpretation; observational separability does not establish classification accuracy, external-site transfer or calibration. Source units and drone caution flags remain explicit in caption.
+
 ### Keep bulky drone report outputs out of Git (2026-12-05)
 
 - Status: Complete; Owner: Codex; verified 2026-12-05; user-directed.

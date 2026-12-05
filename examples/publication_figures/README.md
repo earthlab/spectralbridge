@@ -35,3 +35,22 @@ accuracy. The figures deliberately do not imply successful fraction recovery.
 Four regression tests cover the only new scientific calculations, gap handling
 and upstream checksum rejection. Full-suite results and visual QA are retained
 in the evidence directory. No production pipeline or stable package API changes.
+
+## Three-row Figure 4 revision (2026-12-05)
+
+Run from the repository root with the local compact source libraries present:
+
+```bash
+python examples/publication_figures/manuscript_pft_evidence.py
+python examples/publication_figures/manuscript_pft_panel.py
+```
+
+The evidence builder reads AOP compact polygon-year tables and the completed
+drone report's compact polygon medians in place. It computes four-representation
+S/I evidence, verifies identical identities within paired representations and
+reuses complete hash-matching results on restart. The renderer uses the latest
+manuscript HLS observations, adds PFTs per sensor between the existing rows and
+exports PDF/PNG/SVG plus numerical plot/table CSVs. It does not download data or
+modify previous publication artifacts. Outputs and the detailed caption are in
+`output/pdf/manuscript_pft_20261205/`. The caption distinguishes the new unified
+polygon-level analysis from the previous table's archived site-year protocols.

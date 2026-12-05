@@ -77,3 +77,25 @@ families are retained in the numerical tables.
 [Full method review and simulations](https://github.com/earthlab/spectralbridge/tree/main/provenance/pft-audit/2026-10-14)
 · [Module contracts](../api/scientific-analysis.md)
 · [Scientific testing philosophy](../dev/scientific-testing.md)
+
+## Three-row manuscript figure revision
+
+The 2026-12-05 revision is an explicitly separate analysis of recorded researcher
+`cover_category` labels. `examples/publication_figures/manuscript_pft_evidence.py`
+compares AOP full available common spectra, AOP OLI-like, completed-cohort drone
+native and drone OLI-like. AOP repeat years are averaged within polygon before
+testing; each identity contributes once. NPC uses within-site AOP or within-flight
+drone permutations and a ten-pair Holm family per representation. These are not
+the archived exact-history/site-year tests described above.
+
+The public grouped identifiability workflow uses fixed C=1 balanced logistic
+regression and training-only scaling. Five-fold unseen-polygon and held-domain
+recall use identical memberships for each sensor's paired representations.
+AOP holds out sites; drone holds out flights, which do not establish new-site
+transfer. The companion caption records cohorts, retained spectral channels,
+source-unit limits, conditional exchangeability and spatial/composition caveats.
+`manuscript_pft_panel.py` adds a middle row of PFTs per Landsat-mode product and
+removes real Landsat from the S/I table. HLS remains descriptive in both plot
+rows. Row 2 also shows ten within-sensor PFT-pair median gaps by band on
+the same descriptive contrast scale as row 1; these are not significance maps. Outputs and numerical evidence are under
+`output/pdf/manuscript_pft_20261205/`; the earlier delivered figure is preserved.

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-05",
+  "source_libraries_unchanged": true,
+  "paired_holdouts_identical": true,
+  "identity_and_domain_leakage_checks_passed": true,
+  "regression_tests_passed": 8,
+  "representations": 4,
+  "unique_pair_tests": 40,
+  "versions": {
+    "python": "3.12.8 (main, Jan 14 2025, 23:36:58) [Clang 19.1.6 ]",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.1"
+  },
+  "pdf_rendered_and_visually_verified": true,
+  "pdf_pages": 1,
+  "checkpoint_reuse_verified": 4,
+  "ruff_passed": true,
+  "docs_links_passed": true,
+  "row2_contrast_cells": 210,
+  "row2_missing_drone_swir_cells": 20,
+  "si_evidence_unchanged": true
+}

@@ -1,0 +1,40 @@
+{
+  "identity": {
+    "source": "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/artifacts/plant_spectral_atlas/sensor_pft_transfer/compact/olioli_undarkened_polygon_year.parquet",
+    "source_sha256": "9f1ae26af77ef3ac234afdfb23f8d55cc1cc13600ba34a00b1bb7e799ebbbf21",
+    "builder_sha256": "a129d895964c6267bbd838b0df39c53da3d7496c99b5aa39827bb01583a9d9c7",
+    "statistics_sha256": "458018dbfff411710ef2eea62a2698f8bcc86121bca0905fbf5bd0c2e88fc3df",
+    "classifier_sha256": "1de4bbf468d02b400c9b0cf0b2eb88ca3056814c139d808978c798b1326b8261",
+    "permutations": 9999,
+    "seed": 20261205
+  },
+  "n": 3639,
+  "domains": 3,
+  "columns": [
+    "olioli_undarkened_wl443nm",
+    "olioli_undarkened_wl482nm",
+    "olioli_undarkened_wl561nm",
+    "olioli_undarkened_wl655nm",
+    "olioli_undarkened_wl865nm",
+    "olioli_undarkened_wl1609nm",
+    "olioli_undarkened_wl2201nm"
+  ],
+  "dropped_columns": [],
+  "domain_unit": "AOP site",
+  "source_units": "Stored AOP library units, no physical-scale claim",
+  "outputs": {
+    "held_out_domain_confusion.csv": "855d8587a3d3ede92b68ea41c9a3760dc1d6412288707b4821c611c0e8831c18",
+    "unseen_polygon_class_metrics.csv": "309ac3d051e92240395a55ee1ee49e9924808b5526dd702c30ab7fc15d9c9d9c",
+    "held_out_domain_predictions.csv": "f8c2d04a9bd39b6adf84e99e5d268aca85f3b8372f5c2e373b839ad6157c9d91",
+    "unseen_polygon_confusion.csv": "2096290ca73532b22a0135b61cab93df6fb4e7a96cc0f188ade9ac1de353639e",
+    "unseen_polygon_memberships.csv": "8ff70d0d084b90011c45c9b419ef17c0571b005e92fb54a557819bdb67ed864d",
+    "held_out_domain_metrics.csv": "0dc5104d7aded7bc7911a14df5b516f3b49df6f7b51dd2ade6643cae94977246",
+    "separability.csv": "030f0f98f40f16039a2ed818f5afdb7e118f3c7ed72417f3d721f334cd8e499a",
+    "identities.csv": "6db2ceff6d5b85bedea3f2f6a87d7777a08be782cbedccd98aabe17525a226da",
+    "held_out_domain_memberships.csv": "d351034aec7fbe52b9cb6d88d7c300c2c2174f9769a3c71276fdf38720947ae8",
+    "unseen_polygon_metrics.csv": "d9d85ea672ec39fd6a14c27c1e217d03c42f7577b62c30075152dfbdddfca89f",
+    "class_summary.csv": "6365809709ee232a828c79d3920c217195f697a051e02f93e2609bc1e078132b",
+    "held_out_domain_class_metrics.csv": "ed19e9eb3afae5d4785ff7d1a33957dd21c916bc8e1bc8c2b3c8895333c9e709",
+    "unseen_polygon_predictions.csv": "e2ffdc7e64b25b54081ab8e428f50ffc3fd8553470161cd31683caa35f25eed3"
+  }
+}
