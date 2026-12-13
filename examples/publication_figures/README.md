@@ -54,3 +54,54 @@ exports PDF/PNG/SVG plus numerical plot/table CSVs. It does not download data or
 modify previous publication artifacts. Outputs and the detailed caption are in
 `output/pdf/manuscript_pft_20261205/`. The caption distinguishes the new unified
 polygon-level analysis from the previous table's archived site-year protocols.
+
+### Split main and supplementary figures (2026-12-07)
+
+`python examples/publication_figures/split_manuscript_pft_figures.py` reads verified
+compact plot summaries and frozen S/I results, without reopening source libraries
+or refitting models. It exports the two spectral rows with A/B header bars plus
+standalone supplementary tables with and without real Landsat. Recall columns
+explicitly distinguish new polygons, AOP sites, drone flights and Landsat patches;
+no held-region score is inferred. Outputs, captions and hashes are in
+`output/pdf/manuscript_pft_split_20261207/`. The earlier combined figure remains
+available.
+
+The main figure now uses `page_width_pft_figure.py`: it exports at the confirmed
+7.2-inch manuscript width with >=11 pt type and a 9.5-inch height. Text wrapping,
+sparse top-row tick labels and an external heatmap pair key support the minimum
+without altering analysis. `split_manuscript_pft_figures.py --plots-only` calls
+this layout and preserves supplementary artifacts. Export uses the full canvas
+rather than tight cropping, so intended physical width remains exact.
+
+### Unified journal supplementary table
+
+`journal_pft_table.py` reads the frozen 25-row SI summary and combines the five
+representations, including real Landsat, into one monochrome journal table. Use
+a Python environment with ReportLab to render the PDF; editable LaTeX and a
+full-precision CSV are also exported. The script validates polygon/patch units,
+Landsat correct/tested support and unavailable domain scores, without inference
+reruns. Outputs are in `output/pdf/manuscript_pft_journal_table_20261207/`.
+
+### Matching real Landsat to the manuscript analysis
+
+Run `MPLCONFIGDIR=/tmp/spectralbridge-mpl-cache .venv/bin/python examples/publication_figures/matched_landsat_evidence.py`
+from the repository root. Then use a ReportLab-enabled Python to run
+`examples/publication_figures/journal_pft_table.py --matched-evidence output/pdf/manuscript_pft_matched_landsat_20261207`.
+The new folder supersedes the earlier journal table for the matched-protocol
+comparison. Five-fold patch holdout uses the same public classifier as AOP/drone;
+within-region contrasts are NA because none meets the shared minimum support.
+Held-region scores remain unavailable under the shared training-class requirement.
+See `docs/validation/pft-methods.md` for scientific limits. The original pooled
+HLS analysis and earlier figures are preserved.
+
+### Figure 4 without drone brightness
+
+`figure4_without_drone_brightness.py` makes a separate descriptive sensitivity
+figure in `output/pdf/figure4_without_drone_brightness_20261207/`. It reverses
+only the documented fixed post-translation drone gains on retained polygon
+spectra **before** B1-B5-sum normalization, then recalculates medians, IQR and
+heatmap gaps. It first verifies reproduction of the corrected plot summaries;
+AOP/HLS values and all category counts must remain unchanged. PDF/PNG/SVG,
+numerical summaries, contrasts and a hash manifest are exported with the same
+page-width layout. Float32 rounding cannot be undone bit-for-bit. Existing
+corrected artwork, flightline products and S/I inference remain unchanged.

@@ -1,0 +1,52 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.2in,paperheight=9.8in,margin=0.2in]{geometry}
+\usepackage{booktabs,multirow,tabularx}
+\usepackage[T1]{fontenc}
+\pagestyle{empty}
+\begin{document}
+\noindent\textbf{Table S1. PFT separability and held-out identifiability across spectral representations}\par\medskip
+\fontsize{11}{12.5}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}p{1.05in}Xrccc@{}}
+\toprule
+\shortstack{Representation} & \shortstack{Researcher category} & \shortstack{n} & \shortstack{Supported\\contrasts} & \shortstack{Recall: new\\polygons/patches\\(\%)} & \shortstack{Recall: new\\sites/flights\\(\%)} \\
+\midrule
+\multirow{5}{1.05in}{NEON AOP\newline full spectra} & Deciduous & 442 & 4/4 & 78 & 52 \\
+ & Evergreen & 1,363 & 4/4 & 95 & 95 \\
+ & Herbaceous & 677 & 4/4 & 86 & 77 \\
+ & Woody shrub & 743 & 4/4 & 71 & 50 \\
+ & Non-vegetated \& dead & 414 & 4/4 & 93 & 92 \\
+\midrule
+\multirow{5}{1.05in}{NEON AOP\newline OLI-like} & Deciduous & 442 & 4/4 & 67 & 29 \\
+ & Evergreen & 1,363 & 4/4 & 92 & 89 \\
+ & Herbaceous & 677 & 4/4 & 48 & 36 \\
+ & Woody shrub & 743 & 4/4 & 39 & 39 \\
+ & Non-vegetated \& dead & 414 & 4/4 & 93 & 86 \\
+\midrule
+\multirow{5}{1.05in}{MicaSense\newline drone native} & Deciduous & 109 & 4/4 & 51 & 43 \\
+ & Evergreen & 878 & 4/4 & 43 & 40 \\
+ & Herbaceous & 592 & 4/4 & 30 & 24 \\
+ & Woody shrub & 742 & 4/4 & 18 & 16 \\
+ & Non-vegetated \& dead & 418 & 4/4 & 62 & 62 \\
+\midrule
+\multirow{5}{1.05in}{MicaSense\newline drone OLI-like} & Deciduous & 109 & 4/4 & 54 & 51 \\
+ & Evergreen & 878 & 4/4 & 39 & 38 \\
+ & Herbaceous & 592 & 4/4 & 32 & 31 \\
+ & Woody shrub & 742 & 4/4 & 11 & 8 \\
+ & Non-vegetated \& dead & 418 & 4/4 & 63 & 63 \\
+\midrule
+\multirow{5}{1.05in}{Landsat\newline HLS L30 NBAR} & Deciduous & 12 & NA & 92 (11/12) & \textemdash{} \\
+ & Evergreen & 11 & NA & 100 (11/11) & \textemdash{} \\
+ & Herbaceous & 14 & NA & 100 (14/14) & \textemdash{} \\
+ & Woody shrub & 15 & NA & 87 (13/15) & \textemdash{} \\
+ & Non-vegetated \& dead & 9 & NA & 100 (9/9) & \textemdash{} \\
+\bottomrule
+\end{tabularx}
+\medskip
+\noindent \textbf{n:} polygons (AOP/drone) or spatial patches (Landsat); AOP repeat years are averaged within polygon.\par\smallskip
+\noindent \textbf{Supported contrasts:} supported/tested within-domain NPC comparisons, Holm-adjusted p $\leq$ 0.05 across 10 planned pairs; minimum 10 identities per category in shared domains. NA = none testable, not evidence of no separation.\par\smallskip
+\noindent \textbf{Recall:} five-fold independent polygon/patch holdout; training-only scaling, balanced logistic regression, C = 1. Parentheses give correct/tested Landsat patches.\par\smallskip
+\noindent \textbf{New sites/flights:} held-out AOP sites or drone flights. Landsat held-region validation is unavailable: three regions lack a training class when held out (deciduous, evergreen or shrub).\par\smallskip
+\noindent Landsat has 61 provisional reference patches in five regions; none of its 10 planned within-region contrasts meets sample support. Cohorts differ, so scores are not controlled sensor comparisons. Non-vegetated \& dead is a cover comparator.\par\smallskip
+\end{document}

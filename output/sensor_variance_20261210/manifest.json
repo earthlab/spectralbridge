@@ -1,0 +1,24 @@
+{
+  "sha256": {
+    "publication/figure_4_plant_functional_types/data/spectral_observations_by_footprint.csv": "53d3e36848ee25e0e42083663ed5a92f144f0e9a591d697f12f2c8e53e1b4def",
+    "artifacts/plant_spectral_atlas/sensor_pft_transfer/compact/olioli_undarkened_polygon_year.parquet": "9f1ae26af77ef3ac234afdfb23f8d55cc1cc13600ba34a00b1bb7e799ebbbf21",
+    "output/drone_library_qa_20261204/pft/oli_polygon_spectra.parquet": "b8104fafa3017190417662b384445bfd9b80342d2475a7e3d6c20eefc8a53580",
+    "Aug_2026_all_polygons_merged_pixel_extraction.parquet": "cd3a8afd2697f09d1f4749f92df8a5e2cc71ee12490d38de12f21f90b2a75978",
+    "examples/publication_figures/sensor_variance.py": "6e004b522fcad2593ee1fae92af15adcfad3a75b12731cd2aa9d9072bcb8bfe8"
+  },
+  "design": "Descriptive finite-cohort sample variance (ddof=1); SS decomposition uses observation weights; no inferential p-values or noise estimates.",
+  "normalization": "Row-wise B1-B5 sum; retain finite negative channels; exclude nonpositive/nonfinite sums. HLS normalize cells before patch median.",
+  "brightness": "Retain supplied drone brightness and AOP undarkened product; no sensitivity reversal.",
+  "site_limit": "Drone NIWO/RMNP is retained as a combined domain; HLS regions are not matched AOP/drone sites.",
+  "physical_limit": "AOP archive lacks calibration metadata; no guessed /10000 conversion. Drone values retain existing correction/calibration limitations.",
+  "missing": "Drone pixel-level source libraries referenced by retained manifests are unavailable locally.",
+  "outputs_sha256": {
+    "decomposition.csv": "9b3f70c43fbfdf2ff5b2ed5adc242d61853a3eb86e9ebcadcb50f47a7ffb7f2e",
+    "overall.csv": "142787c32dbe1ff4939eb2b861535f609a39e472150437a96c8feaf018fff1d9",
+    "report.md": "5fe954c13332b38004ba5f4d410ae5d9b94e8bde09007b89972f9c6528da7123",
+    "support.csv": "4d06e4d60b85e630437ff395efd06b1043da69ac7ca58e65937329f257514321",
+    "within_category_site.csv": "f0521053767bd7fb1f136d50d282d7acf4d08452e59579bd55121c7e456cad3d",
+    "within_polygon_or_patch.csv": "c1379ea3364a3a8d53b42ee30d9a4471130b524feac9d81d822b595000f3afbe",
+    "within_site.csv": "51d180f71aba875bb3fd42af2b29f890794c8ce9d62eb014328d7acf5c66017e"
+  }
+}

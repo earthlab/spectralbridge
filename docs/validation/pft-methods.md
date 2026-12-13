@@ -99,3 +99,56 @@ removes real Landsat from the S/I table. HLS remains descriptive in both plot
 rows. Row 2 also shows ten within-sensor PFT-pair median gaps by band on
 the same descriptive contrast scale as row 1; these are not significance maps. Outputs and numerical evidence are under
 `output/pdf/manuscript_pft_20261205/`; the earlier delivered figure is preserved.
+
+The 2026-12-07 presentation split uses
+`examples/publication_figures/split_manuscript_pft_figures.py` to retain spectral
+panels A/B in the main figure and export supplementary S/I versions with and
+without frozen real HLS Landsat evidence. Separate percentage columns mean
+recall for new polygons versus held-out sites (AOP) or flights (drone). Real
+Landsat reports patch recall with counts, and marks new-region recall unavailable.
+This renderer reads compact evidence only, verifies hashes and does not refit
+statistics. It never substitutes patch scores into polygon or site columns.
+
+Figure 4's current main-figure presentation scales the existing normalized
+category medians, IQR and absolute differences by 10,000 for display, with axes
+0–10,000. It is explicitly scaled normalized reflectance, not absolute physical
+reflectance recovered from the B1–B5-normalized spectra.
+Cool/warm line and IQR palettes distinguish the rows; heatmaps share one blue
+palette and a single colorbar.
+These display changes do not alter source normalization, summary values or S/I
+inference. The split renderer exports `plot_contrasts.csv` with explicit units;
+`--plots-only` preserves existing supplementary artwork.
+
+The main print layout is `page_width_pft_figure.py`, exported at the user-confirmed
+7.2-inch width with minimum 11 pt type. It reflows text rather than shrinking
+the previous 16-inch artwork; a PDF font/page-dimension audit accompanies the
+figure. Further reduction below 7.2 inches would reduce the printed type size.
+
+### Matched-protocol Landsat rerun (2026-12-07)
+
+`examples/publication_figures/matched_landsat_evidence.py` applies the manuscript
+AOP/drone protocol to the 61 frozen HLS patch medians (seven direct NBAR bands,
+one independent identity per patch; no pixel replication or plot normalization).
+It reuses the manuscript `separate()` helper: whole-identity permutations within
+regions containing both categories, minimum 10 identities per category after
+restriction, 9,999 permutations when eligible, and Holm adjustment across all
+10 planned contrasts. None meets support; NA means untestable, not a null result.
+No permutation p-values are fabricated for untestable contrasts.
+
+Identifiability reuses the public five-fold StratifiedGroupKFold classifier with
+seed 20261205, training-only StandardScaler, balanced logistic C=1 and no tuning.
+Recall is 11/12 deciduous, 11/11 evergreen, 14/14 herbaceous, 13/15 shrub and 9/9
+non-vegetated/dead. These happen to match the earlier leave-one-patch-out scores,
+but come from freshly archived five-fold predictions and disjoint memberships.
+Held-region validation is unavailable under the same full-training-class contract:
+holding out California shrublands removes all shrub training patches, Cascades
+removes all evergreen training patches, and Gunnison removes all deciduous
+training patches. The two remaining regions satisfy that support check but do
+not constitute a complete five-region validation. No partial score replaces it.
+Patch holdout can exploit region-associated spectra and does not establish
+transfer to new regions. References remain provisional and cohorts differ.
+
+Outputs in `output/pdf/manuscript_pft_matched_landsat_20261207/` contain per-pair
+support, fold predictions/memberships, class metrics/confusion, held-region support,
+source/code hashes and an updated journal table. Existing pooled HLS results,
+AOP/drone inference, earlier table versions and main Figure 4 are preserved.

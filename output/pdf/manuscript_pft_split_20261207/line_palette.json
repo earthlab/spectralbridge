@@ -1,0 +1,38 @@
+{
+  "name": "G10 sensors and accessible Okabe-Ito PFT subset",
+  "source": {
+    "sensors": "https://plotly.com/python/discrete-color/",
+    "pfts": "https://jfly.uni-koeln.de/color/"
+  },
+  "sensor_markers": {
+    "HLS L30 NBAR": "o",
+    "AOP OLI-like": "o",
+    "Drone OLI-like": "o"
+  },
+  "pft_markers": {
+    "Deciduous": "o",
+    "Evergreen": "o",
+    "Herbaceous": "o",
+    "Woody shrub": "o",
+    "Non-vegetated & dead": "o"
+  },
+  "pft_linestyles": {
+    "Deciduous": "-",
+    "Evergreen": "-",
+    "Herbaceous": "-",
+    "Woody shrub": "-",
+    "Non-vegetated & dead": "-"
+  },
+  "sensors": {
+    "HLS L30 NBAR": "#3366CC",
+    "AOP OLI-like": "#990099",
+    "Drone OLI-like": "#0099C6"
+  },
+  "pfts": {
+    "Deciduous": "#E69F00",
+    "Evergreen": "#0072B2",
+    "Herbaceous": "#56B4E9",
+    "Woody shrub": "#CC79A7",
+    "Non-vegetated & dead": "#000000"
+  }
+}

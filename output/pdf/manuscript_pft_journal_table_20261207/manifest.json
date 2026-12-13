@@ -1,0 +1,30 @@
+{
+  "source": "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/output/pdf/manuscript_pft_split_20261207/si_numerical_evidence.csv",
+  "source_sha256": "5c453b076c7df2725a83bedec059cb49c3d6194e506cb83af7b0401c72573935",
+  "source_manifest_sha256": "ae803decb792a6940dddbbf9b730bbaba26d5f037015d20dd3009fbc8a67ab57",
+  "builder_sha256": "95d93c2bb24920e31a2f2b2af03c2aab3afbe0e934e0cc17b7dd02f657448ded",
+  "rows": 25,
+  "inference_rerun": false,
+  "source_unchanged": true,
+  "outputs": {
+    "table_s1_preview.png": "8308d5f728e96bc1e9bd4a39656d7a723a2f87636fd318bfcf0425b9516555ff",
+    "README.md": "8505937d1d73a6d809f638381a5d3852cb3de9fb86494cf56aa4b9a9d4be0b59",
+    "table_s1_pft_with_landsat.pdf": "c56154cea5e86d91d6ce46d4956aeed85affec8b938d014f5de3f5bb96ba98d3",
+    "table_s1_pft_with_landsat.tex": "ff383b8a2a6ca268ad86c6cedbe8acab6d9693d15c603c882df4574543e18eb1",
+    "table_s1_values.csv": "14a657fd863ecc18a9c7d6a5721259990fc0f35719ed15b4727875ca60522e81"
+  },
+  "verification": {
+    "rows": 25,
+    "representation_groups": 5,
+    "pdf_pages": 1,
+    "pdf_width_inches": 7.2,
+    "minimum_font_points": 11.0,
+    "pdf_rendered_and_visually_verified": true,
+    "focused_tests_passed": 3,
+    "ruff_passed": true,
+    "docs_links_passed": true,
+    "source_unchanged": true,
+    "latex_compiled": false,
+    "latex_reason": "pdflatex unavailable"
+  }
+}

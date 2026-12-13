@@ -10,7 +10,7 @@ AI assistance is part of the development process. Scientific interpretation and 
 
 ## Summary
 
-From 2026-03-21 through 2026-12-05, the log contains **493 prompts** totaling **195,280 words**. The median prompt contains **31 words** and the mean contains **396.1 words**. Under the published keyword rules, the most common primary topic is **Scientific pipeline and corrections**, and the most common request intent is **Implementation or modification**.
+From 2026-03-21 through 2026-12-10, the log contains **527 prompts** totaling **196,376 words**. The median prompt contains **30 words** and the mean contains **372.6 words**. Under the published keyword rules, the most common primary topic is **Scientific pipeline and corrections**, and the most common request intent is **Implementation or modification**.
 
 ![Logged prompts by month](images/ai-transparency/prompts-by-month.svg)
 
@@ -22,7 +22,7 @@ From 2026-03-21 through 2026-12-05, the log contains **493 prompts** totaling **
 
 ## What assistance and methods were discussed
 
-The following figures count **prompts mentioning** each activity, tool or validation method. Each prompt counts at most once within a category and may count in several categories. Bar lengths measure recorded attention, not effort, executed commands or successful checks. All figures use the 493 logged prompts as their denominator.
+The following figures count **prompts mentioning** each activity, tool or validation method. Each prompt counts at most once within a category and may count in several categories. Bar lengths measure recorded attention, not effort, executed commands or successful checks. All figures use the 527 logged prompts as their denominator.
 
 ![Workflows mentioned in logged prompts](images/ai-transparency/workflow-mentions.svg)
 
@@ -44,17 +44,17 @@ The prompt log declares the AI system used for logged work. Model names are repo
 
 | AI system | Logged prompts |
 | --- | ---: |
-| OpenAI Codex | 453 |
+| OpenAI Codex | 487 |
 | Cursor Agent | 40 |
 
 | Model metadata | Logged prompts |
 | --- | ---: |
-| Not recorded | 424 |
+| Not recorded | 458 |
 | GPT-5 | 36 |
 | GPT-6 | 26 |
 | GPT-5 family (exact deployment identifier not exposed) | 7 |
 
-Model metadata is recorded for **69 of 493 entries (14%)**.
+Model metadata is recorded for **69 of 527 entries (13.1%)**.
 
 ## How AI was used
 

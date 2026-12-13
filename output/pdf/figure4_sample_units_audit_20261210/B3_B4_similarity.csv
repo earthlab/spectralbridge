@@ -1,0 +1,57 @@
+stage,category,target,endpoint_distance,transition_distance
+1_old_Ruby_Goldhill_native,Deciduous,HLS L30 NBAR,0.09447775700561824,0.03326881318352776
+1_old_Ruby_Goldhill_native,Deciduous,AOP OLI-like,0.017539099281397026,0.003981649133371706
+1_old_Ruby_Goldhill_native,Evergreen,HLS L30 NBAR,0.06156435732664993,0.009936942100710111
+1_old_Ruby_Goldhill_native,Evergreen,AOP OLI-like,0.029786869048116667,0.021758633187189708
+1_old_Ruby_Goldhill_native,Herbaceous,HLS L30 NBAR,0.029530135316557772,0.03753745117320391
+1_old_Ruby_Goldhill_native,Herbaceous,AOP OLI-like,0.04446572599602135,0.002682405086490744
+1_old_Ruby_Goldhill_native,Non-vegetated & dead,HLS L30 NBAR,0.07299546481435898,0.044659363516283135
+1_old_Ruby_Goldhill_native,Non-vegetated & dead,AOP OLI-like,0.02287407860386991,0.019466727133905126
+1_old_Ruby_Goldhill_native,Woody shrub,HLS L30 NBAR,0.06581186024191696,0.04845959427331814
+1_old_Ruby_Goldhill_native,Woody shrub,AOP OLI-like,0.013261179548981272,0.010803239400090522
+2_old_matched_Goldhill_native,Deciduous,HLS L30 NBAR,0.09447775700561824,0.03326881318352776
+2_old_matched_Goldhill_native,Deciduous,AOP OLI-like,0.017539099281397026,0.003981649133371706
+2_old_matched_Goldhill_native,Evergreen,HLS L30 NBAR,0.06691522829823532,0.0086576387941152
+2_old_matched_Goldhill_native,Evergreen,AOP OLI-like,0.03419575714379992,0.020479329880594796
+2_old_matched_Goldhill_native,Herbaceous,HLS L30 NBAR,0.02866660541948351,0.03662249015911981
+2_old_matched_Goldhill_native,Herbaceous,AOP OLI-like,0.04514395094530618,0.0035973661005748447
+2_old_matched_Goldhill_native,Woody shrub,HLS L30 NBAR,0.06713408718887884,0.04836412998983862
+2_old_matched_Goldhill_native,Woody shrub,AOP OLI-like,0.011958974951611155,0.010707775116611001
+3_current_matched_Goldhill_native,Deciduous,HLS L30 NBAR,0.0975751559314343,0.033219216429115225
+3_current_matched_Goldhill_native,Deciduous,AOP OLI-like,0.014379531015439512,0.003932052378959175
+3_current_matched_Goldhill_native,Evergreen,HLS L30 NBAR,0.05970267171588657,0.006751640190737207
+3_current_matched_Goldhill_native,Evergreen,AOP OLI-like,0.02723139241776309,0.018573331277216804
+3_current_matched_Goldhill_native,Herbaceous,HLS L30 NBAR,0.03254224492256804,0.03773938539386919
+3_current_matched_Goldhill_native,Herbaceous,AOP OLI-like,0.03878269851342742,0.0024804708658254654
+3_current_matched_Goldhill_native,Woody shrub,HLS L30 NBAR,0.0666435651040745,0.04317066109692995
+3_current_matched_Goldhill_native,Woody shrub,AOP OLI-like,0.008708044024705226,0.005514306223702331
+4_current_all_native,Deciduous,HLS L30 NBAR,0.06131801408657555,0.04386165652559418
+4_current_all_native,Deciduous,AOP OLI-like,0.05685962519341229,0.014574492475438128
+4_current_all_native,Evergreen,HLS L30 NBAR,0.07184618581524405,0.009516298218467167
+4_current_all_native,Evergreen,AOP OLI-like,0.038917811138610425,0.021337989304946764
+4_current_all_native,Herbaceous,HLS L30 NBAR,0.038340771841956965,0.01976962550267583
+4_current_all_native,Herbaceous,AOP OLI-like,0.09418556035618218,0.020450230757018822
+4_current_all_native,Non-vegetated & dead,HLS L30 NBAR,0.038312771012244486,0.016112120865802354
+4_current_all_native,Non-vegetated & dead,AOP OLI-like,0.012704763335357354,0.009080515516575655
+4_current_all_native,Woody shrub,HLS L30 NBAR,0.039769900920151056,0.05513822139874175
+4_current_all_native,Woody shrub,AOP OLI-like,0.06046029637076702,0.01748186652551413
+5_current_all_translated_without_brightness,Deciduous,HLS L30 NBAR,0.05184816788433814,0.00350811781006867
+5_current_all_translated_without_brightness,Deciduous,AOP OLI-like,0.061559843535881884,0.03279528186022472
+5_current_all_translated_without_brightness,Evergreen,HLS L30 NBAR,0.07758283691126355,0.031887425559622956
+5_current_all_translated_without_brightness,Evergreen,AOP OLI-like,0.0411041378955434,0.02006573447314336
+5_current_all_translated_without_brightness,Herbaceous,HLS L30 NBAR,0.034482783981896574,0.00490569560730772
+5_current_all_translated_without_brightness,Herbaceous,AOP OLI-like,0.09706960815677965,0.04512555186700237
+5_current_all_translated_without_brightness,Non-vegetated & dead,HLS L30 NBAR,0.03971768661178323,0.005999001433783957
+5_current_all_translated_without_brightness,Non-vegetated & dead,AOP OLI-like,0.0234796158583245,0.031191637816161966
+5_current_all_translated_without_brightness,Woody shrub,HLS L30 NBAR,0.003967041284264209,0.005545985825851502
+5_current_all_translated_without_brightness,Woody shrub,AOP OLI-like,0.07311631978042235,0.04320234069907912
+6_current_all_translated_with_brightness,Deciduous,HLS L30 NBAR,0.04173342443015614,0.007144457468048149
+6_current_all_translated_with_brightness,Deciduous,AOP OLI-like,0.07214342242307732,0.0364316215182042
+6_current_all_translated_with_brightness,Evergreen,HLS L30 NBAR,0.08846748632727934,0.03519449074774808
+6_current_all_translated_with_brightness,Evergreen,AOP OLI-like,0.05193830575759988,0.023372799661268484
+6_current_all_translated_with_brightness,Herbaceous,HLS L30 NBAR,0.04765221270246432,0.011426344004571598
+6_current_all_translated_with_brightness,Herbaceous,AOP OLI-like,0.11053658790213026,0.05164620026426625
+6_current_all_translated_with_brightness,Non-vegetated & dead,HLS L30 NBAR,0.02788295937735961,0.01568174565861022
+6_current_all_translated_with_brightness,Non-vegetated & dead,AOP OLI-like,0.03629826893316213,0.04087438204098823
+6_current_all_translated_with_brightness,Woody shrub,HLS L30 NBAR,0.013647733941324847,0.010769446040294617
+6_current_all_translated_with_brightness,Woody shrub,AOP OLI-like,0.08550866078593994,0.048425800913522235

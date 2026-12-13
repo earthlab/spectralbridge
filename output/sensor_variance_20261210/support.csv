@@ -1,0 +1,9 @@
+sensor,representation,units,n,sites,excluded_spectra,within_polygon_status
+Landsat HLS,retained_values,physical_reflectance,61,5,0,available_for_reference_patches
+Landsat HLS,B1_B5_sum_normalized,dimensionless,61,5,0,available_for_reference_patches
+AOP OLI-like,retained_values,stored_AOP_units_unverified_scale,3639,3,0,unavailable_from_polygon_medians
+AOP OLI-like,B1_B5_sum_normalized,dimensionless,3639,3,0,unavailable_from_polygon_medians
+Drone OLI-like,retained_values,retained_fractional_reflectance,2739,4,0,unavailable_from_polygon_medians
+Drone OLI-like,B1_B5_sum_normalized,dimensionless,2739,4,0,unavailable_from_polygon_medians
+AOP OLI-like,retained_values,stored_AOP_units_unverified_scale,85706,3,0,available_separate_pixel_cohort
+AOP OLI-like,B1_B5_sum_normalized,dimensionless,85706,3,0,available_separate_pixel_cohort

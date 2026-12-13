@@ -14,6 +14,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, Normalize
 from matplotlib.lines import Line2D
 from matplotlib.patches import FancyBboxPatch
+from matplotlib.transforms import Bbox
 import numpy as np
 import pandas as pd
 
@@ -30,15 +31,29 @@ from manuscript_pft_evidence import OUTPUT, ROOT, SOURCES, prepare
 from spectralbridge.drone_campaign_inputs import file_sha256
 
 SENSORS = {
-    "HLS L30 NBAR": "#263e56",
-    "AOP OLI-like": "#237d83",
-    "Drone OLI-like": "#b56a4c",
+    "HLS L30 NBAR": "#3366CC",
+    "AOP OLI-like": "#990099",
+    "Drone OLI-like": "#0099C6",
 }
 COLORS = dict(
     zip(
-        CATEGORIES, ["#b87924", "#14715a", "#78a329", "#8160a0", "#6b7280"], strict=True
+        CATEGORIES, ["#E69F00", "#0072B2", "#56B4E9", "#CC79A7", "#000000"], strict=True
     )
 )
+# Sensors retain G10 colors; PFTs use an Okabe-Ito subset without red/green.
+# https://plotly.com/python/discrete-color/ ; https://jfly.uni-koeln.de/color/
+PRODUCT_LABELS = {
+    "HLS L30 NBAR": "Landsat\n(HLS L30 NBAR)",
+    "AOP OLI-like": "NEON AOP Landsat-like\n(OLI translation)",
+    "Drone OLI-like": "MicaSense drone Landsat-like\n(OLI translation)",
+}
+TITLE_SIZE = 11
+LINE_WIDTH = 0.8
+SENSOR_MARKERS = dict.fromkeys(SENSORS, "o")
+PFT_MARKERS = dict.fromkeys(CATEGORIES, "o")
+PFT_LINESTYLES = dict.fromkeys(CATEGORIES, "-")
+DISPLAY_SCALE = 10_000.0
+
 REPRESENTATIONS = ["AOP full spectra", "AOP OLI-like", "Drone", "Drone OLI-like"]
 
 
@@ -74,13 +89,32 @@ def category_gaps(item):
             (item.median.loc[a, BANDS] - item.median.loc[b, BANDS])
             .abs()
             .to_numpy(float)
-            * 100
             for a, b in combinations(CATEGORIES, 2)
         ]
     )
 
 
-def draw(summary, tables, output):
+def sensor_gaps(summary):
+    """Between-product differences in the same normalized units as the curves."""
+    spectra = list(summary.values())
+    return np.stack(
+        [
+            (spectra[i].median - spectra[j].median).abs().to_numpy(float)
+            for i, j in [(0, 2), (1, 2), (0, 1)]
+        ],
+        axis=1,
+    )
+
+
+def style_heatmap_cells(ax, rows):
+    """Identical thin white dividers for both descriptive heatmap rows."""
+    ax.set_xticks(np.arange(len(BANDS) + 1) - 0.5, minor=True)
+    ax.set_yticks(np.arange(rows + 1) - 0.5, minor=True)
+    ax.grid(which="minor", color="white", linewidth=0.4)
+    ax.tick_params(which="both", length=0)
+
+
+def draw(summary, tables, output, *, plots_only=False):
     plt.rcParams.update(
         {
             "font.family": "DejaVu Serif",
@@ -91,6 +125,7 @@ def draw(summary, tables, output):
         }
     )
     fig = plt.figure(figsize=(16, 16), facecolor="white")
+    row_b_shift = 0.060 if plots_only else 0.0
 
     def box(x, y, w, h, color):
         fig.add_artist(
@@ -107,6 +142,16 @@ def draw(summary, tables, output):
         )
 
     def section(y, letter, title):
+        if plots_only:
+            fig.text(
+                0.045,
+                0.885 if letter == "A" else 0.514 + row_b_shift,
+                letter,
+                va="center",
+                fontsize=12,
+                color=PALETTE["muted"],
+            )
+            return
         box(0.035, y, 0.93, 0.031, PALETTE["section"])
         box(0.035, y, 0.032, 0.031, PALETTE["navy"])
         fig.text(
@@ -122,7 +167,8 @@ def draw(summary, tables, output):
         fig.text(0.080, y + 0.0155, title, va="center", weight="bold", fontsize=15)
 
     def style(ax, first):
-        ax.set(xlim=(-0.5, 6.5), ylim=(lower, upper))
+        ax.set(xlim=(-0.5, 6.5), ylim=(0, DISPLAY_SCALE))
+        ax.set_yticks(np.linspace(0, DISPLAY_SCALE, 6))
         ax.set_xticks(range(7), BANDS, fontsize=9)
         ax.spines[["top", "right"]].set_visible(False)
         ax.spines[["left", "bottom"]].set_color(PALETTE["axis"])
@@ -130,30 +176,47 @@ def draw(summary, tables, output):
         ax.set_axisbelow(True)
         ax.tick_params(labelleft=first, labelsize=9)
         if first:
-            ax.set_ylabel("Normalized spectral reflectance", fontsize=10)
+            ax.set_ylabel("Normalized reflectance (×10,000)", fontsize=10)
 
-    def curve(ax, item, category, color):
+    def curve(ax, item, category, color, *, marker="o", linestyle="-"):
         x = np.arange(7)
         ax.fill_between(
             x,
-            item.q25.loc[category].to_numpy(float),
-            item.q75.loc[category].to_numpy(float),
+            item.q25.loc[category].to_numpy(float) * DISPLAY_SCALE,
+            item.q75.loc[category].to_numpy(float) * DISPLAY_SCALE,
             color=color,
             alpha=0.15,
             lw=0,
         )
-        ax.plot(x, item.median.loc[category], color=color, marker="o", ms=4, lw=1)
+        ax.plot(
+            x,
+            item.median.loc[category] * DISPLAY_SCALE,
+            color=color,
+            marker=marker,
+            linestyle=linestyle,
+            ms=3.5,
+            lw=LINE_WIDTH,
+        )
 
-    fig.text(
-        0.04,
-        0.965,
-        "Figure 4. Plant functional types across sensors and spectral representations",
-        weight="bold",
-        fontsize=19,
-    )
+    if not plots_only:
+        fig.text(
+            0.04,
+            0.965,
+            "Figure 4. Plant functional types across sensors and spectral representations",
+            weight="bold",
+            fontsize=19,
+        )
     section(0.913, "A", "Sensors within each PFT: Landsat-mode spectral shape")
     handles = [
-        Line2D([], [], color=color, marker="o", lw=1, label=name)
+        Line2D(
+            [],
+            [],
+            color=color,
+            marker=SENSOR_MARKERS[name],
+            lw=LINE_WIDTH,
+            ms=3.5,
+            label=name,
+        )
         for name, color in SENSORS.items()
     ]
     fig.legend(
@@ -162,42 +225,35 @@ def draw(summary, tables, output):
         bbox_to_anchor=(0.5, 0.885),
         ncol=3,
         frameon=False,
-        fontsize=11,
+        fontsize=13,
     )
-    lower = min(0.0, min(float(s.q25.min().min()) for s in summary.values()))
-    upper = max(float(s.q75.max().max()) for s in summary.values()) * 1.06
-    gap = np.stack(
-        [
-            (list(summary.values())[i].median - list(summary.values())[j].median)
-            .abs()
-            .to_numpy()
-            * 100
-            for i, j in [(0, 2), (1, 2), (0, 1)]
-        ],
-        axis=1,
-    )
+    gap = sensor_gaps(summary) * DISPLAY_SCALE
     cmap = LinearSegmentedColormap.from_list(
-        "gap", ["#f3f6f7", "#89a6b5", PALETTE["navy"]]
+        "sensor_gap", ["#F1F6FB", "#91B6D0", "#24476B"]
     ).with_extremes(bad="black")
-    within = {name: category_gaps(item) for name, item in summary.items()}
+    within = {
+        name: category_gaps(item) * DISPLAY_SCALE for name, item in summary.items()
+    }
     maximum_gap = max(np.nanmax(gap), *(np.nanmax(x) for x in within.values()))
-    norm = Normalize(0, max(5, 5 * np.ceil(maximum_gap / 5)))
+    step = 0.05 * DISPLAY_SCALE
+    norm = Normalize(0, max(step, step * np.ceil(maximum_gap / step)))
     grid = fig.add_gridspec(
         1, 5, left=0.108, right=0.962, top=0.811, bottom=0.660, wspace=0.16
     )
     for i, category in enumerate(CATEGORIES):
         ax = fig.add_subplot(grid[0, i])
         pos = ax.get_position()
-        box(pos.x0, 0.839, pos.width, 0.027, PALETTE["navy"])
+        if not plots_only:
+            box(pos.x0, 0.839, pos.width, 0.027, PALETTE["navy"])
         fig.text(
             pos.x0 + pos.width / 2,
             0.8525,
             category,
             ha="center",
             va="center",
-            color="white",
-            fontsize=10,
-            weight="bold",
+            color=PALETTE["ink"] if plots_only else "white",
+            fontsize=TITLE_SIZE,
+            weight="normal",
         )
         counts = " / ".join(f"{s.count[category]:,}" for s in summary.values())
         fig.text(
@@ -209,57 +265,76 @@ def draw(summary, tables, output):
             style="italic",
         )
         for sensor, color in SENSORS.items():
-            curve(ax, summary[sensor], category, color)
+            curve(ax, summary[sensor], category, color, marker=SENSOR_MARKERS[sensor])
         style(ax, i == 0)
         strip = fig.add_axes([pos.x0, 0.598, pos.width, 0.039])
-        hm = strip.imshow(
-            gap[i], aspect="auto", cmap=cmap, norm=norm, interpolation="none"
-        )
+        strip.imshow(gap[i], aspect="auto", cmap=cmap, norm=norm, interpolation="none")
         strip.set_xticks([])
         strip.set_yticks(
             range(3),
             ["HLS–drone", "AOP–drone", "HLS–AOP"] if i == 0 else [""] * 3,
             fontsize=8,
         )
-        strip.tick_params(length=0)
+        style_heatmap_cells(strip, 3)
         strip.spines[:].set_visible(False)
-    bar = fig.colorbar(
-        hm, cax=fig.add_axes([0.765, 0.571, 0.195, 0.009]), orientation="horizontal"
-    )
-    bar.set_ticks([0, norm.vmax / 2, norm.vmax])
-    bar.ax.tick_params(labelsize=8, length=2)
-    bar.outline.set_visible(False)
-    fig.text(
-        0.108,
-        0.570,
-        "Pairwise gap: |difference in category medians| × 100; black = no shared band",
-        fontsize=9,
-    )
     section(0.519, "B", "PFTs within each sensor: the same normalized spectra")
     handles = [
-        Line2D([], [], color=c, marker="o", ms=4, label=name)
+        Line2D(
+            [],
+            [],
+            color=c,
+            marker=PFT_MARKERS[name],
+            linestyle=PFT_LINESTYLES[name],
+            ms=3.5,
+            lw=LINE_WIDTH,
+            label=name,
+        )
         for name, c in COLORS.items()
     ]
     fig.legend(
         handles=handles,
         loc="center",
-        bbox_to_anchor=(0.52, 0.489),
+        bbox_to_anchor=(0.52, 0.514 + row_b_shift),
         ncol=5,
         frameon=False,
-        fontsize=10,
+        fontsize=13,
     )
     grid = fig.add_gridspec(
-        1, 3, left=0.108, right=0.962, top=0.449, bottom=0.340, wspace=0.18
+        1,
+        3,
+        left=0.108,
+        right=0.962,
+        top=0.449 + row_b_shift,
+        bottom=0.340 + row_b_shift,
+        wspace=0.18,
     )
     for i, (name, item) in enumerate(summary.items()):
         ax = fig.add_subplot(grid[0, i])
         for category, color in COLORS.items():
-            curve(ax, item, category, color)
-        ax.set_title(name, fontsize=12, weight="bold", pad=8)
+            curve(
+                ax,
+                item,
+                category,
+                color,
+                marker=PFT_MARKERS[category],
+                linestyle=PFT_LINESTYLES[category],
+            )
+        ax.set_title(PRODUCT_LABELS[name], fontsize=TITLE_SIZE, weight="normal", pad=22)
+        counts = " / ".join(f"{item.count[category]:,}" for category in CATEGORIES)
+        ax.text(
+            0.5,
+            1.015,
+            "n = " + counts,
+            transform=ax.transAxes,
+            ha="center",
+            va="bottom",
+            fontsize=8.5,
+            style="italic",
+        )
         style(ax, i == 0)
         position = ax.get_position()
-        heat = fig.add_axes([position.x0, 0.228, position.width, 0.082])
-        heat.imshow(
+        heat = fig.add_axes([position.x0, 0.228 + row_b_shift, position.width, 0.082])
+        pft_hm = heat.imshow(
             within[name], aspect="auto", cmap=cmap, norm=norm, interpolation="none"
         )
         short = {
@@ -272,17 +347,28 @@ def draw(summary, tables, output):
         labels = [short[a] + "–" + short[b] for a, b in combinations(CATEGORIES, 2)]
         heat.set_yticks(range(10), labels if i == 0 else [""] * 10, fontsize=7.5)
         heat.set_xticks([])
-        heat.set_yticks(np.arange(11) - 0.5, minor=True)
-        heat.set_xticks(np.arange(8) - 0.5, minor=True)
-        heat.grid(which="minor", color="white", linewidth=0.4)
-        heat.tick_params(which="both", length=0, pad=3)
+        style_heatmap_cells(heat, 10)
+        heat.tick_params(which="both", pad=3)
         heat.spines[:].set_visible(False)
-    fig.text(
-        0.108,
-        0.213,
-        "Heatmaps: |difference in PFT medians| × 100; shared color scale above; black = no shared band. Ribbons: IQR; spectra normalized by B1–B5 sum.",
-        fontsize=9,
+    pft_bar = fig.colorbar(
+        pft_hm,
+        cax=fig.add_axes([0.765, 0.209 + row_b_shift, 0.195, 0.009]),
+        orientation="horizontal",
     )
+    pft_bar.set_ticks([0, norm.vmax / 2, norm.vmax])
+    pft_bar.ax.tick_params(labelsize=8, length=2)
+    pft_bar.outline.set_visible(False)
+    if plots_only:
+        for suffix in ["pdf", "png", "svg"]:
+            fig.savefig(
+                output / f"figure_4_pft_spectra.{suffix}",
+                dpi=240,
+                bbox_inches=Bbox.from_bounds(
+                    0, 3.00 + 16 * row_b_shift, 16, 11.65 - 16 * row_b_shift
+                ),
+            )
+        plt.close(fig)
+        return
     section(
         0.175,
         "C",
@@ -399,7 +485,7 @@ def run(output=OUTPUT):
         for i, (a, b) in enumerate(combinations(CATEGORIES, 2)):
             for j, band in enumerate(BANDS):
                 contrasts.append(
-                    dict(sensor=sensor, a=a, b=b, band=band, gap_times_100=gaps[i, j])
+                    dict(sensor=sensor, a=a, b=b, band=band, gap=gaps[i, j])
                 )
     pd.DataFrame(contrasts).to_csv(
         output / "within_sensor_pft_contrasts.csv", index=False

@@ -20,6 +20,198 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Pixel-level Figure 4 separability and identifiability table (2026-12-10)
+
+- Status: Complete; Owner: Codex; verified 2026-12-10; user-directed, SI table confirmed.
+- Scope: Recalculated all five representations on individual pixel spectra with pixel-weighted recall; polygon/patch clusters remain intact for holdout and label randomization. No polygon spectral aggregation or independent-pixel inference.
+- Delivered: `output/pdf/figure4_pixel_si_20261210/` contains 25-row journal PDF/PNG/SVG, full-precision CSV, editable LaTeX (not compiled), METHODS/README, per-pair NPC evidence, per-pixel held-out predictions, parent memberships, source/dependency/output hashes and environment/validation records. Drone native/OLI source libraries hash-verified against delivered campaign receipt.
+- Method: 9,999 within-domain whole-parent permutations with exact pixel-weighted cluster sufficient statistics and permutation-specific denominators, synchronized max/integrated NPC, ten-pair Holm families and original minimum ten-parent support. Five grouped parent folds plus AOP-site/drone-flight/HLS-region holdout; C=1 balanced logistic with training-only scaling. Native AOP pixels harmonized individually by the existing gap-preserving helper's exact linear-basis operator.
+- Findings: 10/10 AOP pairs supported in both representations; 9/10 drone pairs supported in each (herbaceous/shrub unsupported). HLS within-region support and full held-region validation remain unavailable, not zero scores. Pixel recalls are recomputed, not old scores with new n; paired representations share exact parent memberships.
+- Verification: Seven focused tests and Ruff pass, including explicit-pixel statistic equivalence, gap preservation, unequal cluster sizes, holdout leakage and print layout. Every class recall recomputed from archived predictions; one held-out prediction per pixel, no parent leakage, zero convergence warnings. All source hashes reverified; final one-page PDF rendered/visually inspected at 7.2 inches with minimum 11 pt. Docs links and AI transparency refreshed. Computational integer-parent encoding migration preserves exact prior AOP memberships and completed fits with explicit evidence.
+- Next: User review of pixel-weighted scores and manuscript wording; retain parent support, cohort/calibration limits and provisional HLS labels. Original polygon/patch table and source data preserved; no Data Store deletion or modification.
+
+### Pixel-pooled Figure 4 (2026-12-10)
+
+- Status: Complete; Owner: Codex; verified 2026-12-10; user-directed.
+- Scope: Per-pixel B1–B5-normalized spectra pooled directly by researcher PFT; no polygon/year spectral aggregation; n counts pixel observations. Existing inferential units and original figures preserved.
+- Source: Retrieved exact 9,785,096-byte current drone OLI library using official macOS GoCommands and existing Data Store authentication. SHA256 a3a59252764983fad567bd9b0af75aa7d6ddab731c3b2e23a68d71ec94a3ca40 matches original campaign receipt. Read locally in place under output/source_cache/drone_successful38_20261204/.
+- Delivered: `output/pdf/figure4_pixel_pooled_20261210/` has brightness/no-brightness PDF/PNG/SVG, explicit pixel labels, captions, per-band medians/IQR/counts, support, source/output hashes and retrieval/PDF validation records. All 1,241 HLS, 85,706 AOP and 320,663 drone observations eligible; AOP/drone flight-row-col keys unique. Three stacked colored count rows prevent large n labels overlapping; row B references the same counts in A.
+- Verified: Seven focused regression tests, Ruff, docs links and refreshed prompt transparency; tests enforce unequal polygon pixel weights, normalization-before-summary, source identity and readable six-digit labels. Both final PDFs rendered/visually inspected at 7.2 inches/minimum 11 pt; source hashes reverified. No S/I rerun or physical source change.
+- Next: User review of pixel-weighted PFT distributions; consider site/year/category composition when interpreting changes. Larger polygons and repeated acquisition observations carry greater weight; pixels are not independent biological replicates.
+
+### Compare exact attached November 19 Figure 4 (2026-12-10)
+
+- Status: Complete; Owner: Codex; verified 2026-12-10; user-directed.
+- Scope: Exact attached PDF SHA-256 matches archived 496-cell ZIP. Compare archived data/caption against current brightness and no-brightness figures; correct previous intermediate-version comparison.
+- Plan: Verify byte identity, quantify changed HLS and drone curves/cohorts and unchanged AOP, document native-proxy meaning of the old Landsat-like label, preserve source archive.
+- Delivered: `output/pdf/figure4_exact_attachment_comparison_20261210/` contains exact archived caption, old/current band summaries, per-category counts/transitions and SHA-256 evidence. Attached PDF is byte-identical to archived November 19 PDF.
+- Finding: Old label says Landsat-like but exact caption specifies native MicaSense proxies, explicitly not empirically translated OLI-2. Both drone (243→2739 polygons and processing) and HLS (496 pixels/24 patches→1241/61) changed; AOP curves/counts unchanged. Previous audit used a later intermediate with expanded HLS, not this exact attachment.
+- Verification: Two focused regression tests and Ruff pass; exact PDF match and all AOP medians/IQR/counts checked; prompt transparency regenerated.
+- Remaining/next: Reconcile NIR metadata/source-pixel limitations recorded in prior audit; distinguish historical proxy labels from actual affine translation in manuscript.
+
+### Figure 4 sample units and B3–B4 change audit (2026-12-10)
+
+- Status: Complete for retained-data audit and revised figures; Owner: Codex; verified 2026-12-10; user-directed.
+- Scope: Explicit on-figure pixel/polygon units; compare archived two-flight native drone and expanded translated cohorts, brightness variants and matched identities. Preserve original numerical evidence and inference.
+- Plan: Verify counts and summary reproduction, quantify B3–B4 transitions by category and processing/cohort stage, audit source provenance and mappings, test contracts and inspect revised PDF.
+- Delivered: `output/pdf/figure4_sample_units_audit_20261210/` includes labeled brightness/no-brightness PDFs, audit report, six-stage category transitions, sample units, matched 157 Goldhill identities, five-band affine consistency and similarity diagnostics, source/output hashes. Historical/current summaries reproduced (old within float32/CSV rounding).
+- Finding: Not sample-size-only: old native two-flight baseline versus expanded translated/corrected campaign; deciduous 5→109. Same expanded native transition −0.05626 becomes −0.00889 after translation without brightness, versus HLS −0.01239. No aggregation/counting or green/red mapping error observed in retained summaries.
+- Verification: Five focused tests, Ruff, docs links, transparency regeneration and PDF renders/font/width/label checks pass; original figures/inference/source data preserved.
+- Remaining limits/next: Reconcile documented 842/862 nm NIR declaration against authoritative source metadata; recover current original pixel archives for full source replay. Log as a calibration/provenance review, not demonstrated cause of B3–B4 change. Retain explicit native-versus-translated and cohort caveats in manuscript.
+
+### Hierarchical sensor variance report (2026-12-10)
+
+- Status: Initial supported report complete; Owner: Codex; verified 2026-12-10; user-directed.
+- Scope: Descriptive per-band overall, within-site and within-polygon/patch variance for retained Landsat, AOP and drone cohorts; normalized B1-B5 shape and explicitly labeled retained units; no inferred calibration.
+- Plan: Reuse local source tables, preserve distinct sensor sampling supports, compute exact sum-of-squares decomposition, test synthetic nested designs, archive compact tables and source hashes. Drone pixel sources unavailable locally: mark within-polygon spatial variance unavailable; do not substitute polygon medians.
+- Delivered: `output/sensor_variance_20261210/report.md`, per-band overall/site/category/polygon CSVs, exact SS decomposition, support and source/code hashes. B1–B5 normalized between-site shares: AOP 5.1%, drone 11.8%, HLS 35.5%; descriptive unmatched cohorts only. Retained-value results included with explicit units.
+- Verification: Four synthetic regression tests and Ruff pass; exact SS identities checked on actual tables.
+- Remaining/blockers: Drone pixel libraries unavailable locally; AOP historical archive lacks authoritative calibration metadata. Within-drone-polygon spatial variance and calibrated physical AOP variance remain unavailable.
+- Next: Recover original drone pixel library and AOP calibration declaration; then extend physical and spatial estimates without substituting polygon medians.
+
+### Figure 4 without drone brightness (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Remove the documented fixed post-translation gains from retained drone polygon spectra before normalization, regenerate descriptive summaries/contrasts with the existing page-width renderer, and preserve corrected figures and all inference. Test gain reversal/order and inspect final PDF.
+- Delivered: `output/pdf/figure4_without_drone_brightness_20261207/` contains PDF/PNG/SVG, recomputed medians/IQR and 315 contrast cells, reproducibility notes, source/code hashes and checksums. Corrected baseline summaries reproduced before reversal; sample counts and AOP/HLS unchanged. Fixed gain inverted using the original float32 multiplier; prior storage rounding cannot be recovered bit-for-bit.
+- Verified: Three targeted tests pass; Ruff and docs links pass; one-page PDF rendered/visually inspected and audited at 7.2 inches/minimum 11 pt. Source and artifact hashes verified; prompt transparency regenerated. No raster/bulk or S/I rerun.
+- Next: Compare this sensitivity figure with the corrected version and select the manuscript presentation.
+
+### Match Landsat inference protocol (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Reuse the manuscript within-domain NPC/minimum-support design and fixed five-fold grouped classifier on 61 independent HLS patch medians. Audit held-region class support, preserve unavailable results, archive evidence and revise the journal SI table without changing other analyses or main artwork.
+- Delivered: `output/pdf/manuscript_pft_matched_landsat_20261207/` archives fresh five-fold predictions/memberships and metrics, within-region pair support, held-region support and updated journal PDF/LaTeX/CSV. Recalls 11/12, 11/11, 14/14, 13/15 and 9/9; none of 10 S contrasts meets shared minimum support. Three held regions remove training classes; complete held-region inference explicitly unavailable. Prior pooled HLS evidence, AOP/drone inference and Figure 4 preserved.
+- Verification: Six focused regression tests and Ruff pass; frozen source/output hashes checked; 61 unique test predictions in five disjoint folds. One-page PDF rendered and visually inspected at 7.2 inches, minimum 11 pt. Docs and prompt transparency refreshed. LaTeX not compiled (pdflatex unavailable).
+- Next: If regional transfer/separation is required, collect additional independent category references across regions using a prespecified design; do not relax support thresholds or replicate pixels.
+
+### Unified journal SI table including Landsat (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Combine five representations/25 category rows into one monochrome journal table, with grouped representation labels, sample units, supported/tested contrasts and explicitly labeled polygon/patch and site/flight recall. Preserve missing Landsat domain scores and provisional-reference caveats. Verify frozen source hashes, create PDF plus editable LaTeX/numerical data, render/inspect and regression-test formatting contracts without rerunning inference.
+- Delivered: `output/pdf/manuscript_pft_journal_table_20261207/` contains one-page Table S1 PDF, editable booktabs/multirow LaTeX source, full-precision numerical CSV and checksums. Five grouped representations/25 rows include real Landsat; monochrome horizontal rules, merged representation labels, n units and explicit recall headers. Landsat patch counts retained, domain scores remain unavailable, and cohort/provisional-reference caveats are footnoted.
+- Verification: Three synthetic unit/support regression tests pass; Ruff/docs links pass and prompt transparency regenerated. Frozen source hash unchanged. PDF rendered/visually inspected, exactly 7.2 inches wide with minimum 11 pt text. LaTeX source not compiled because pdflatex is unavailable; delivered PDF rendered with ReportLab. No scientific analysis or existing artwork changed.
+- Next: Manuscript review and insertion of Table S1; adapt editable LaTeX to the target journal template if needed.
+
+### One-line sample counts, regular y labels and centered bar (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Pack each colored count group on one line using compact separators and a shared neutral n= prefix per row, without shrinking below 11 pt. Explicitly set regular, muted y labels and center the shared colorbar on the page. Move the single-line counts below their heatmaps per latest steering; preserve all counts, colors and numerical evidence and verify bounds/final PDF.
+- Verified: Single-line, series-colored counts placed below heatmaps in both rows, with shared neutral n= prefixes and compact separators. Both y-axis labels explicitly regular weight; single colorbar centered at page midpoint. Five focused tests, Ruff/docs links and rendered PDF/font audits pass (>=11 pt at 7.2-inch width). Source values, contrast tables, palette and SI artifacts unchanged; captions, prompt transparency and checksums refreshed.
+- Next: User review of count placement and centered colorbar.
+
+### Sample counts colored by their series (2026-12-07)
+
+- Status: Complete; verified 2026-12-07; Owner: Codex; user-directed.
+- Plan: Color individual counts by sensor in row A and PFT in row B, matching the line legends. Preserve neutral n=/separators, count order, 11-pt minimum, data and current vertical arrangement; verify labels and final PDF.
+
+- Verified: Individual row A counts match sensor colors and row B counts match PFT colors, with neutral n=/separators. Packed two-line text preserves legend order, counts and 11-pt print minimum. Five focused tests and Ruff/docs links pass; final PDF rendered/visually checked and font-audited at >=11 pt at 7.2 inches. Source/evidence/palette/SI hashes unchanged. Captions, prompt transparency and checksums updated.
+- Next: User visual review of the updated layout and colored sample labels.
+
+### Reordered rows, denser y ticks and symbol-pair contrast keys (2026-12-07)
+
+- Status: Complete; verified 2026-12-07; Owner: Codex; user-directed.
+- Plan: Use requested title→plot→legend→count→heatmap hierarchy in row A and title/subtitle→plot→legend→count→heatmap→bar in row B. Add y labels to both rows, 1,000-unit ticks and paired colored line-dot heatmap keys matching source/category legends. Preserve 7.2-inch >=11-pt layout, scientific data, palettes, thin circles, stacking and shared scale; verify bounds/order and PDF.
+
+- Verified: Requested title/plot/legend/count/heatmap sequence implemented in both rows; B includes subtitle and final shared bar. Both y labels restored with 1,000-unit ticks. First heatmap in each row has paired colored line-dot keys applying across panels; key-color order checked against exact contrast rows. All borders/scales, thin circles, palette and curve stacking retained. Five focused tests and Ruff/docs links pass; final PDF rendered/visually checked and font-audited at >=11 pt at 7.2 inches. Source/evidence/palette/SI hashes unchanged. Captions, prompt transparency and checksums updated.
+- Next: User visual review of the updated layout and colored sample labels.
+
+### Restore plot-first Figure 4 hierarchy with readable type (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Remove rejected colorbar label; retain >=11 pt at confirmed 7.2-inch width while restoring plot prominence. Enlarge line panels, compress heatmaps and move their pair key into caption, differentiate 12-pt regular titles from subdued 11-pt counts/ticks, simplify upper tick density without dropping bands. Preserve data, colors, thin solid circles, stacking and shared heatmap scale; audit and visually inspect final PDF.
+- Verified: Removed rejected label. Line panels increased from 1.2/1.3 to 1.8/1.88 inches tall; heatmaps reduced from 0.57/1.55 to 0.21/0.70 inches. Titles 12 pt regular, supporting text 11 pt and subdued; top axes label alternate bands while retaining all data. Full contrast pair key moved into caption with sparse lower indices. Final PDF remains exactly 7.2 inches wide with audited minimum 11 pt; no clipped text. Five focused tests and Ruff/docs links pass; source/evidence/palette/SI hashes unchanged. Caption, font audit, prompt transparency and checksums updated.
+- Next: User aesthetic review of restored plot-first layout.
+
+### Explicit colorbar contrast label (2026-12-07)
+
+- Status: Complete; verified 2026-12-07; Owner: Codex; user-directed.
+- Plan: Label the shared heatmap bar as absolute median difference in scaled normalized-reflectance units; distinguish it from ribbon IQR rather than mislabeling a descriptive contrast as variance. Preserve the 11-pt print minimum and verify bounds.
+
+- Verified: Shared bar now explicitly names absolute median difference and scaled normalized units, distinguishing it from ribbon IQR. Final label remains 11 pt and within the page. Five focused tests, Ruff/docs links and final PDF visual inspection pass. Source tables, scientific evidence and supplementary artifacts remain unchanged. Prompt transparency, captions, print_font_audit.json and checksums updated.
+- Next: User review at actual 7.2-inch print placement.
+
+### Curve stacking follows legend order (2026-12-07)
+
+- Status: Complete; verified 2026-12-07; Owner: Codex; user-directed.
+- Plan: Set explicit descending line z-order in legend sequence for both rows: first legend entry front, last behind. Deciduous is front and black non-vegetated/dead behind in row B. Keep all IQR fills behind all lines, preserve the 7.2-inch/11-pt print layout and all values, and re-audit final PDF.
+
+- Verified: Explicit descending z-order follows legend sequence in both rows; deciduous frontmost and black non-vegetated/dead backmost. All IQR fills remain behind all lines. Regression asserts layer order and unchanged line colors. Five focused tests, Ruff/docs links and final PDF visual inspection pass. Source tables, scientific evidence and supplementary artifacts remain unchanged. Prompt transparency, captions, print_font_audit.json and checksums updated.
+- Next: User review at actual 7.2-inch print placement.
+
+### True page-width Figure 4 with minimum 11 pt type (2026-12-07)
+
+- Status: Complete; verified 2026-12-07; Owner: Codex; user-directed; printed width confirmed 7.2 inches.
+- Plan: Rebuild main Figure 4 at actual print width rather than reducing the 16-inch artwork. Reflow titles/counts and heatmap labels to retain minimum 11 pt throughout, preserve colors/curve styles/shared normalization and all data. Inspect PDF layout and audit actual PDF font sizes and page dimensions; preserve supplementary artifacts.
+
+- Verified: Main PDF rebuilt at exactly 7.2 × 9.5 inches. All 153 extracted text runs are 11 pt; effective PDF text transforms preserve that size at the confirmed placement width. Titles/counts wrap, top band labels rotate and compact heatmap abbreviations avoid clipping. Automated text-bounds check and direct PDF font audit pass. Five focused tests, Ruff/docs links and final PDF visual inspection pass. Source tables, scientific evidence and supplementary artifacts remain unchanged. Prompt transparency, captions, print_font_audit.json and checksums updated.
+- Next: User review at actual 7.2-inch print placement.
+
+### Matched heatmap borders and larger spaced legends (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Reuse one white cell-divider style across both heatmap rows, explicitly verify the same normalization and single colorbar, increase both line legends to 13 pt and move row B PFT legend upward. Preserve analytical values, palette and thin solid circle curves; render/inspect PDF and update regression contracts/metadata.
+- Verified: Shared helper adds identical white 0.4-pt cell dividers to all eight heatmaps; all use the same normalization object (0–5,000) and one colorbar. Both line legends enlarged to 13 pt; row B PFT legend moved up 0.24 inches. Four focused tests, Ruff/docs links and final rendered PDF inspection pass. Scientific evidence, palette, contrasts and supplementary files unchanged; prompt transparency and artifact metadata/checksums refreshed.
+- Next: User review of borders and legend spacing.
+
+### Solid thin circles and slightly wider row spacing (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Keep palette unchanged, make every curve/legend a 0.8-pt solid line with circle markers, increase row separation by 0.4 inches, retain matched titles/counts and regenerate/inspect main figure only. Update display metadata/caption and verify source/SI preservation.
+- Verified: Uniform 0.8-pt solid circle-marked curves and matching legend entries. Palette unchanged; row separation increased by 0.4 inches. Main PDF/PNG/SVG and swatches rebuilt, rendered PDF visually checked. Four focused tests and Ruff/docs links pass; source/SI hashes unchanged. Captions, prompt transparency and manifest/checksums refreshed.
+- Next: User visual review of uniform curves and spacing.
+
+### Accessible PFT encoding, thinner lines and uniform titles (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Replace row 2 red/green dependence with an Okabe–Ito subset and redundant markers/dashes; thin all curves and align legend symbols. Add row 2 category counts in PFT legend order. Set category/product titles to one regular-weight size, preserving simple labels, scale, heatmaps and numerical evidence. Update palette provenance, test and visually verify PDF.
+- Verified: Row 2 uses an Okabe–Ito subset with distinct markers/patterns; all curves 0.8 pt and titles 11 pt regular. Row 2 counts added in PFT legend order. Four focused tests, Ruff/docs links and rendered PDF inspection pass; evidence and supplementary artifacts unchanged. Metadata, prompt transparency and checksums refreshed.
+- Next: User visual review.
+
+### Bright eight-color palette and simpler product labels (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Research categorical palettes; preview eight G10 colors with unique assignments across three sensors/five PFTs, increase line visibility and retain shared blue heatmaps. Use requested two-line row 2 product names. Preserve scale, analytical values and supplementary figures; document palette source/hex mapping and verify final PDF.
+- Verified: Eight saturated colors selected from documented G10 categorical sequence, assigned uniquely to three sensors and five PFTs. Matching IQR fills and slightly heavier lines improve visibility; blue heatmaps retained. Requested row 2 names fitted as two-line headings. Added reusable line_palette.json and swatch PNG with source attribution. Four focused tests, Ruff/docs links and final rendered PDF inspection pass; source evidence and SI artifacts unchanged. Prompt transparency and artifact checksums refreshed.
+- Next: User aesthetic review of the brighter palette candidate.
+
+### Figure 4 display scale 0–10,000 (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Multiply rendered medians/IQR and differences by 10,000, set axes 0–10,000, preserve source B1–B5 normalization and label scaled normalized reflectance explicitly. Do not claim recovered physical reflectance. Preserve supplementary figures and numerical inference; update caption/display metadata, test and visually verify.
+- Verified: Main axes span 0–10,000 and shared heatmap bar 0–5,000. Rendered medians/IQR and gaps scaled uniformly by 10,000; axes/caption explicitly say normalized reflectance ×10,000. CSV retains base normalized gaps plus display_gap/display_scale fields. Source normalization and scientific inference unchanged; supplementary artifacts byte-identical. Four focused tests, Ruff/docs links and final rendered PDF inspection pass; prompt transparency/checksums refreshed.
+- Next: Manuscript review; an actual absolute-reflectance figure would require removing shape normalization and resolving source-unit provenance rather than merely rescaling axes.
+
+### Shared blue heatmaps and compact Figure 4 spacing (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Preserve line/IQR palettes; use one blue palette and shared colorbar for both heatmap rows, move row B upward and trim corresponding page whitespace. Preserve axes/contrast units and numerical evidence, regenerate main artwork only and visually verify.
+- Verified: All heatmaps share the existing blue palette/numeric scale and one bottom colorbar. Line/IQR colors retained. Row B moved upward and page shortened by 1.36 inches, with final PDF rendered/visually checked for readable legends and spacing. Four focused tests plus Ruff/docs links pass. Source evidence and supplementary artifacts unchanged; captions, prompt transparency and output checksums refreshed.
+- Next: Manuscript visual review of the tighter main figure.
+
+### Standardized Figure 4 axes, unscaled gaps and row palettes (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Set eight spectral axes to 0–1, remove ×100 from descriptive differences, remove on-figure heatmap explanations, use distinct coordinated row palettes with separate colorbars and shared numeric limits. Keep normalized source summaries and inference unchanged, clarify native difference units in external caption, export unscaled contrast values and verify contracts/PDF layout.
+- Verified: Eight axes fixed at 0–1; all contrast values are unmultiplied normalized-reflectance differences. Row A has cool line/blue heatmap palettes, row B warm earthy line/terracotta heatmap palettes; both heatmap bars share 0–0.5 limits. Removed both on-figure explanatory text blocks and moved definitions to external caption. Exported 315 contrast cells (40 unavailable), independently verified against previous scaled values.
+- Checks: Eight focused tests, Ruff and docs links pass. Final vector PDF rendered/visually verified; source hashes unchanged and every supplementary artifact byte-identical. Prompt transparency and final manifest/checksums refreshed. `--plots-only` redraws main artwork while preserving supplementary figures.
+- Next: Manuscript review of standardized main figure and external legend.
+
+### Minimal Figure 4 panel markers (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Remove Figure 4 decorative header bars and descriptive panel headings; retain only subtle A/B markers and essential category/sensor/axis labels. Preserve separate supplementary tables and all numerical evidence; regenerate and visually verify main artwork.
+- Verified: Main PDF/PNG/SVG now have subtle gray A/B letters without section bars/titles or decorative category bars; essential category/sensor labels remain. Figure title removed and top whitespace cropped. Final PDF rendered/visually checked; PDF text excludes removed headings. Source evidence hashes unchanged; Ruff/docs links pass, prompt transparency regenerated and output checksums refreshed.
+- Next: Manuscript visual review of the minimal panel markers.
+
+### Split manuscript spectra and supplementary S/I figures (2026-12-07)
+
+- Status: Complete; Owner: Codex; verified 2026-12-07; user-directed.
+- Plan: Export plot-only A/B with header bars, plus standalone S/I tables with and without real HLS Landsat. Replace paired percentages with separate explicit recall columns; preserve AOP site/drone flight and HLS patch protocol distinctions, verify frozen HLS evidence hashes, retain prior combined artwork and all numerical tests, render all PDFs and add focused label/evidence contracts.
+- Delivered: `output/pdf/manuscript_pft_split_20261207/` contains plot-only Figure 4 with A/B header bars and heatmaps, plus separate supplementary S/I figures with and without real HLS Landsat, each PDF/PNG/SVG. Percentage pairs are replaced by new-polygon and new-site/flight recall columns. HLS has explicit new-patch recall with counts and new-region score marked Not available.
+- Verification: Seven focused tests pass, including label/holdout-unit contracts and rejection of unsupported patch recall; Ruff/docs links pass. All three one-page PDFs rendered/visually verified and text-checked. Frozen HLS summary matches the original analysis manifest; AOP/drone values and prior combined artwork are unchanged. Manifest/checksums, numerical evidence and detailed captions included; no inference rerun. PDFs are 38–65 KiB.
+- Next: Choose preferred supplementary version for manuscript; retain provisional HLS reference and distinct holdout-unit caveats.
+
 ### Within-sensor PFT contrast heatmaps in Figure 4 row 2 (2026-12-05)
 
 - Status: Complete; Owner: Codex; verified 2026-12-05; user-directed.

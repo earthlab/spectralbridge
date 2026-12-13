@@ -1,0 +1,34 @@
+{
+  "source": "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/publication/figure_4_plant_functional_types/evidence/landsat_exploratory_patch_median_spectra.csv",
+  "source_sha256": "a1b48245cca2ced976a296dcd0383a7348cbbb5995a0d499290efa82bed6ef23",
+  "frozen_manifest_sha256": "20b3e5a5eeb893877b441c76d96ad64fc6834538bf74316f2f708058abd4a107",
+  "unchanged_aop_drone_summary_sha256": "5c453b076c7df2725a83bedec059cb49c3d6194e506cb83af7b0401c72573935",
+  "seed": 20261205,
+  "folds": 5,
+  "permutations": 9999,
+  "minimum_per_class": 10,
+  "domains": "region",
+  "sampling_unit": "patch median",
+  "model": "Training-only StandardScaler; balanced logistic C=1; no tuning",
+  "held_region": {
+    "status": "unavailable",
+    "reason": "Fold california_shrublands: every class must be supported in training after identity purging"
+  },
+  "code_sha256": {
+    "examples/publication_figures/matched_landsat_evidence.py": "8fd1ac3b7999224d1ef2294b15d8d79178b559d3d41271208c4de377506ecec2",
+    "examples/publication_figures/manuscript_pft_evidence.py": "a129d895964c6267bbd838b0df39c53da3d7496c99b5aa39827bb01583a9d9c7",
+    "src/spectralbridge/library_analysis.py": "1de4bbf468d02b400c9b0cf0b2eb88ca3056814c139d808978c798b1326b8261",
+    "src/spectralbridge/pft_method_audit.py": "458018dbfff411710ef2eea62a2698f8bcc86121bca0905fbf5bd0c2e88fc3df"
+  },
+  "outputs": {
+    "five_fold_confusion.csv": "e22e7742a6397ae57036abfbe2402c4da4aec0f6c7063a74c3f950e50d15d7f2",
+    "five_fold_metrics.csv": "ad310056ab3cade62126bd6d0cb7f97e68ed442344699bf47ae35b9358b96dca",
+    "five_fold_memberships.csv": "8296a0077c4784a41f8f31d319f61f2c79ff0fc4c75f7850ca45da3d6ce10022",
+    "held_region_support.csv": "80e8145191f52d19c2ac4502b5c5e2833c47ad97f2cc8f6feb5c876fe89d089d",
+    "separability.csv": "ed80dd778c4fba1be0ea9294c27e58ebf1537e3fdb9bc6a2fabec4a82019e734",
+    "five_fold_class_metrics.csv": "3c970f0238487e06360fded3937d4d69ac56aa0cfe3d5a59d91407624049dd65",
+    "five_fold_predictions.csv": "081453bf8bfe0b14e04be38e34787e812a27320652faa4626f2986e93cbaaa01",
+    "table_data.json": "aaf324f31707a372139623c67cd32251a4fc825c7f6ae921b08cc5d2260a1957",
+    "table_s1_values.csv": "28d29d23b86e8aa4ac018f38a2bbd8e265a8d357fd20d029b53cc11241c8e3c0"
+  }
+}

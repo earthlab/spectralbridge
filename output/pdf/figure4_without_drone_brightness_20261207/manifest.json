@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-07",
+  "variant": "without drone post-translation brightness",
+  "operation": "Each retained drone polygon B1-B5 divided by original float32 (1 + percent/100) BEFORE B1-B5-sum normalization; medians/IQR recomputed",
+  "numerical_limit": "Inverse of persisted float32 multiplication; original rounding cannot be recovered bit-for-bit",
+  "unchanged": "AOP, HLS, masks, polygon cohort, translation coefficients, corrections before translation and all S/I inference",
+  "source_sha256": {
+    "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/publication/figure_4_plant_functional_types/data/spectral_observations_by_footprint.csv": "53d3e36848ee25e0e42083663ed5a92f144f0e9a591d697f12f2c8e53e1b4def",
+    "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/artifacts/plant_spectral_atlas/sensor_pft_transfer/compact/olioli_undarkened_polygon_year.parquet": "9f1ae26af77ef3ac234afdfb23f8d55cc1cc13600ba34a00b1bb7e799ebbbf21",
+    "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/output/drone_library_qa_20261204/pft/oli_polygon_spectra.parquet": "b8104fafa3017190417662b384445bfd9b80342d2475a7e3d6c20eefc8a53580",
+    "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/output/pdf/manuscript_pft_20261205/plot_summaries.csv": "0a998e4e52588471b29303ce4d6664440720fec2c606522025299c5bc0380b5a",
+    "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/data/brightness/micasense_to_hls_niwo_20230814_masked.json": "e8c71e88256de821f998121e5b9b234b61914568fff0b57e5d9711c2bdd8a28f",
+    "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/output/drone_library_qa_20261204/pft/pft_results.json": "526c3581511f455dbcbae4177c0277543555841374a6986141b157d7b370605e"
+  },
+  "code_sha256": {
+    "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/examples/publication_figures/figure4_without_drone_brightness.py": "ff5652762b8431cd2bde295c654fd167b7148dac090677cee3bcee3c0b2c0fed",
+    "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/examples/publication_figures/page_width_pft_figure.py": "1727c0231e55cf3baa2bcb97467333235c6017bb8fcc4fa269b86ea235439401",
+    "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/examples/publication_figures/manuscript_pft_panel.py": "e97724f0e2b48ced7838e45c0b6a5e90bfd084714d6f43fc8a2b8845cc56be3a",
+    "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/examples/publication_figures/landsat_pft_panel.py": "1e8c31519f1b59a4f56174e8cc94f2fa8083d057cfb02955de7ac782d368a117"
+  },
+  "correction": {
+    "system_pair": "micasense_to_hls_niwo_20230814_masked",
+    "description": "Draft brightness coefficients to BRIGHTEN shade-masked MicaSense\u2192OLI drone products toward HLS_L30_NIWO_08202023. Same apply rule as landsat_to_micasense.json: value *= (1 + coeff/100). SIGN: positive = brighten the drone. Coeffs = (-1) * median 100*(drone-HLS)/HLS over 23 ROIs (drone was darker than HLS).",
+    "unit": "percent",
+    "coefficient_stat": "median",
+    "apply_to": "micasense_drone_oli_product",
+    "apply_rule": "value *= (1 + coeff_percent / 100)",
+    "sign_convention": {
+      "positive": "brighten the product the coeffs are applied to",
+      "negative": "darken the product the coeffs are applied to",
+      "this_file": "all bands positive \u2014 brighten drone toward HLS"
+    },
+    "n_rois": 23,
+    "n_roi_band_pairs": 115,
+    "bands": {
+      "1": 4.04203,
+      "2": 0.627942,
+      "3": 7.314622,
+      "4": 11.266579,
+      "5": 0.290718
+    }
+  },
+  "baseline_reproduction_verified": true,
+  "cohort_counts_unchanged": true,
+  "inference_rerun": false,
+  "print_width_inches": 7.2,
+  "minimum_font_points": 11,
+  "display_units": "B1-B5-sum-normalized reflectance times 10000, not absolute reflectance",
+  "outputs": {
+    "figure_4_pft_spectra.pdf": "f21b15cf52fc7405b2484b7fcc4b55fdbc7ac5f784ad2ac5f4a4f0321a9bd8b3",
+    "plot_summaries.csv": "70cedbdbef38080ff3f3eaa5106aaa3467e0206981850ae33f42d95bb8fb961d",
+    "figure_4_pft_spectra.png": "bdd0979f6bf03dff64a7023beb3b4697ac03d0e265fd4ec36cf8dd1dd00abd57",
+    "figure_4_pft_spectra.svg": "ab061a82dee0e99a06a7a410adbef47a6a8edc536dc1a1e21fd5f4a5a12dae72",
+    "plot_contrasts.csv": "d510f71a3f6ccd5c9cfa4f53f0ab1f33853e31eff85e623d1ced630aa1e7d577"
+  }
+}
