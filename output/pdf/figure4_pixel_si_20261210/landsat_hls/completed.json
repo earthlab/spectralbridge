@@ -1,0 +1,87 @@
+{
+  "signature": {
+    "source": "53d3e36848ee25e0e42083663ed5a92f144f0e9a591d697f12f2c8e53e1b4def",
+    "code": "880e15d0273aba69e3e181badd35b839d8c4931fa3f88f70542181886a3b10f8",
+    "permutations": 9999,
+    "brightness": "e8c71e88256de821f998121e5b9b234b61914568fff0b57e5d9711c2bdd8a28f",
+    "seed": 20261210,
+    "dependencies": {
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/library_analysis.py": "1de4bbf468d02b400c9b0cf0b2eb88ca3056814c139d808978c798b1326b8261",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/plant_spectral_atlas.py": "aa4b98b8c6919eac4bb9b99ec09bfcf5a3ad9097adc81d6fcc595f504ccd9248",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/pft_method_audit.py": "458018dbfff411710ef2eea62a2698f8bcc86121bca0905fbf5bd0c2e88fc3df",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/artifacts/plant_spectral_atlas/sensor_pft_transfer/compact/corr/flight_source_grids.csv": "333ad1c3d651d743539f0c3efa61269313eb833a9f95d906710cb9d6c6faa94c",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/artifacts/plant_spectral_atlas/sensor_pft_transfer/compact/corr_polygon_year.parquet": "61370e567e8367eddc5ab71d49afc58bfa1bf5a0b8b7314d1ac80af9cc1c338f"
+    }
+  },
+  "rows": [
+    {
+      "representation": "Landsat HLS",
+      "category": "Deciduous",
+      "pixels": 165,
+      "parents": 12,
+      "supported": 0,
+      "tested": 0,
+      "parent_recall": 0.9757575757575757,
+      "domain_recall": null,
+      "parent_status": "complete",
+      "domain_status": "unavailable"
+    },
+    {
+      "representation": "Landsat HLS",
+      "category": "Evergreen",
+      "pixels": 364,
+      "parents": 11,
+      "supported": 0,
+      "tested": 0,
+      "parent_recall": 0.9945054945054945,
+      "domain_recall": null,
+      "parent_status": "complete",
+      "domain_status": "unavailable"
+    },
+    {
+      "representation": "Landsat HLS",
+      "category": "Herbaceous",
+      "pixels": 288,
+      "parents": 14,
+      "supported": 0,
+      "tested": 0,
+      "parent_recall": 0.9826388888888888,
+      "domain_recall": null,
+      "parent_status": "complete",
+      "domain_status": "unavailable"
+    },
+    {
+      "representation": "Landsat HLS",
+      "category": "Woody shrub",
+      "pixels": 339,
+      "parents": 15,
+      "supported": 0,
+      "tested": 0,
+      "parent_recall": 0.9380530973451328,
+      "domain_recall": null,
+      "parent_status": "complete",
+      "domain_status": "unavailable"
+    },
+    {
+      "representation": "Landsat HLS",
+      "category": "Non-vegetated & dead",
+      "pixels": 85,
+      "parents": 9,
+      "supported": 0,
+      "tested": 0,
+      "parent_recall": 0.9529411764705882,
+      "domain_recall": null,
+      "parent_status": "complete",
+      "domain_status": "unavailable"
+    }
+  ],
+  "outputs": {
+    "separability.csv": "efa348a36ec395bcb6d6a8fa699fe1681cee5f16e3bdb7fb45bb79e7a6488c93",
+    "support.json": "8614bc4ead1d592e8c8aca1e46da0fa3a0576ef0051db501ab381914fe3953c5",
+    "held_domain/unavailable.json": "c8b53a024a3e05dec26a46c7149109e1ffd6930fffeaf8797e8483b517c4c576",
+    "held_parent/parent_memberships.csv": "ebf93f989aab685b3fc56f72a0487c25bc1bef81fa9550b3a259c00d22b8973f",
+    "held_parent/pixel_predictions.parquet": "397d427087517d149286c1908f08c9c663eb322f34b699efa230c9369142b05e",
+    "held_parent/warnings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "elapsed_seconds": 0.07603374999962398
+}

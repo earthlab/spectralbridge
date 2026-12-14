@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.2in,paperheight=10in,margin=0.26in]{geometry}
+\usepackage{booktabs,multirow}
+\pagestyle{empty}
+\begin{document}
+\noindent\textbf{Table S1. Pixel-level PFT separability and identifiability}\par\medskip
+\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}p{0.95in}p{1.25in}r r c c c@{}}\toprule
+Representation & Category & Pixel $n$ & Parent $n$ & Supported & \shortstack{New-parent\\pixel recall (\%)} & \shortstack{New-domain\\pixel recall (\%)}\\\midrule
+\multirow{5}{0.95in}{AOP full spectra} & Deciduous & 19,974 & 442 & 4/4 & 92 & 67\\
+ & Evergreen & 17,994 & 1,363 & 4/4 & 97 & 97\\
+ & Herbaceous & 24,857 & 677 & 4/4 & 92 & 81\\
+ & Woody shrub & 8,996 & 743 & 4/4 & 84 & 76\\
+ & Non-veg. \& dead & 13,885 & 414 & 4/4 & 96 & 95\\
+\midrule
+\multirow{5}{0.95in}{AOP OLI-like} & Deciduous & 19,974 & 442 & 4/4 & 81 & 47\\
+ & Evergreen & 17,994 & 1,363 & 4/4 & 92 & 90\\
+ & Herbaceous & 24,857 & 677 & 4/4 & 67 & 32\\
+ & Woody shrub & 8,996 & 743 & 4/4 & 48 & 51\\
+ & Non-veg. \& dead & 13,885 & 414 & 4/4 & 94 & 87\\
+\midrule
+\multirow{5}{0.95in}{Drone native} & Deciduous & 69,243 & 109 & 4/4 & 65 & 65\\
+ & Evergreen & 110,426 & 878 & 4/4 & 53 & 40\\
+ & Herbaceous & 71,138 & 592 & 3/4 & 58 & 48\\
+ & Woody shrub & 50,901 & 742 & 3/4 & 30 & 23\\
+ & Non-veg. \& dead & 18,955 & 418 & 4/4 & 83 & 77\\
+\midrule
+\multirow{5}{0.95in}{Drone OLI-like} & Deciduous & 69,243 & 109 & 4/4 & 65 & 65\\
+ & Evergreen & 110,426 & 878 & 4/4 & 42 & 32\\
+ & Herbaceous & 71,138 & 592 & 3/4 & 49 & 45\\
+ & Woody shrub & 50,901 & 742 & 3/4 & 25 & 24\\
+ & Non-veg. \& dead & 18,955 & 418 & 4/4 & 84 & 83\\
+\midrule
+\multirow{5}{0.95in}{Landsat HLS} & Deciduous & 165 & 12 & NA & 98 & NA\\
+ & Evergreen & 364 & 11 & NA & 99 & NA\\
+ & Herbaceous & 288 & 14 & NA & 98 & NA\\
+ & Woody shrub & 339 & 15 & NA & 94 & NA\\
+ & Non-veg. \& dead & 85 & 9 & NA & 95 & NA\\
+\bottomrule\end{tabular}\par\medskip
+Pixel spectra enter directly; parent clusters stay intact for 9,999 within-domain label permutations and grouped holdout. Holm covers ten planned pairs per representation; minimum ten parents per class in shared domains. NA denotes unavailable support, not no effect. Recall is pixel-weighted; classifier C=1 with training-only scaling. Spectra are unnormalized; drone OLI fixed brightness gains are reversed. HLS region holdout lacks training-class support; references remain provisional. Pixels are not independent biological replicates. Full methods and evidence accompany the table.
+\end{document}

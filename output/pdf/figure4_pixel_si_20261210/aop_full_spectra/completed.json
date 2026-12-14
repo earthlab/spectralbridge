@@ -1,0 +1,104 @@
+{
+  "signature": {
+    "source": "cd3a8afd2697f09d1f4749f92df8a5e2cc71ee12490d38de12f21f90b2a75978",
+    "code": "880e15d0273aba69e3e181badd35b839d8c4931fa3f88f70542181886a3b10f8",
+    "permutations": 9999,
+    "brightness": "e8c71e88256de821f998121e5b9b234b61914568fff0b57e5d9711c2bdd8a28f",
+    "seed": 20261210,
+    "dependencies": {
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/library_analysis.py": "1de4bbf468d02b400c9b0cf0b2eb88ca3056814c139d808978c798b1326b8261",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/plant_spectral_atlas.py": "aa4b98b8c6919eac4bb9b99ec09bfcf5a3ad9097adc81d6fcc595f504ccd9248",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/pft_method_audit.py": "458018dbfff411710ef2eea62a2698f8bcc86121bca0905fbf5bd0c2e88fc3df",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/artifacts/plant_spectral_atlas/sensor_pft_transfer/compact/corr/flight_source_grids.csv": "333ad1c3d651d743539f0c3efa61269313eb833a9f95d906710cb9d6c6faa94c",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/artifacts/plant_spectral_atlas/sensor_pft_transfer/compact/corr_polygon_year.parquet": "61370e567e8367eddc5ab71d49afc58bfa1bf5a0b8b7314d1ac80af9cc1c338f"
+    }
+  },
+  "rows": [
+    {
+      "representation": "AOP full spectra",
+      "category": "Deciduous",
+      "pixels": 19974,
+      "parents": 442,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.9189946931010313,
+      "domain_recall": 0.6731751276659658,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "AOP full spectra",
+      "category": "Evergreen",
+      "pixels": 17994,
+      "parents": 1363,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.968433922418584,
+      "domain_recall": 0.9655996443258864,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "AOP full spectra",
+      "category": "Herbaceous",
+      "pixels": 24857,
+      "parents": 677,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.9176489520054713,
+      "domain_recall": 0.8098322404151748,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "AOP full spectra",
+      "category": "Woody shrub",
+      "pixels": 8996,
+      "parents": 743,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.8414851044908849,
+      "domain_recall": 0.7624499777678968,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "AOP full spectra",
+      "category": "Non-vegetated & dead",
+      "pixels": 13885,
+      "parents": 414,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.9613251710478934,
+      "domain_recall": 0.9521065898451566,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    }
+  ],
+  "outputs": {
+    "separability.csv": "34ab38883da0f754edceb5f2885b0bdb1aac5e1be94801f448d2fc2f7a8f58ad",
+    "support.json": "660405ac6bab93175391eec0a5bc12bb69cc39a3451bbf28f94f92a88417dd61",
+    "held_domain/parent_memberships.csv": "d9a257cb4658c681576b8caaa70cd46c29979b622d5269c9e31e5914e0722cfc",
+    "held_domain/pixel_predictions.parquet": "ff3fcc6660a58caa55f5008199cb09f89245f235820c60506e323c4bf9bc00b7",
+    "held_domain/warnings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "held_parent/parent_memberships.csv": "d140aaf265cec98898a3806bacbd716ceddea78f7533f774e871d203118b9aef",
+    "held_parent/pixel_predictions.parquet": "3924affbc242e7cd2c33729be5e6a85842afccb1e453d6c6fd26140ea87ef5c8",
+    "held_parent/warnings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "elapsed_seconds": 224.9243880410031,
+  "equivalent_encoding_migration": {
+    "previous_code_sha256": "f7c7b12bab19f45789d6c03862db7a9a1d87d7d09ee7bba247dba115155eec1e",
+    "new_code_sha256": "880e15d0273aba69e3e181badd35b839d8c4931fa3f88f70542181886a3b10f8",
+    "proof": {
+      "held_parent": {
+        "memberships_exactly_equal": true,
+        "membership_rows": 18195
+      },
+      "held_domain": {
+        "memberships_exactly_equal": true,
+        "membership_rows": 10917
+      }
+    },
+    "reason": "Only parent identifier encoding changed: lexicographically ordered dense integers replace strings in the same grouped splitter. Exact original memberships checked for both schemes; fixed C=1 has no identity-based tuning or weights in fitting. Predictions, fits and statistical results preserved."
+  }
+}

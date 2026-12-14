@@ -20,6 +20,15 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Figure 4 spacing, difference units and NIR interpretation (2026-12-14)
+
+- Status: Complete; Owner: Codex; verified 2026-12-14; user-directed.
+- Scope: Additional 0.55-inch A/B spacing, unitless normalized-reflectance ×10,000 difference legend, explicit B1–B5 sum-normalized ordinate. Existing numerical evidence and SI preserved.
+- Delivered: `output/pdf/figure4_spacing_units_20261214/` has both brightness-variant PDF/PNG/SVG, frozen per-variant summaries, updated captions, HLS physical-versus-normalized NIR diagnostics and interpretation, source/output hashes and validation. Width remains 7.2 inches; height 10.6 inches provides space without shrinking type/plots.
+- Finding: Evergreen HLS median physical NIR 0.2756 versus median per-pixel B5/(B1+…+B5) 0.778563. High plotted NIR is a selected-band spectral-shape share; HLS receives the same plot normalization. It cannot be read as 70–80% physical reflectance or independent drone calibration evidence.
+- Verification: Seven focused tests and Ruff pass; curves/heatmaps/counts and physical axis heights preserved, actual frozen summaries reproduced, both final PDFs rendered/visually inspected at >=11 pt. Source hashes reverified; docs links and AI transparency refreshed.
+- Next: User review of spacing/unit clarity. Any absolute-reflectance figure is a distinct requested representation requiring source calibration provenance; no scientific scaling/correction assumptions changed here.
+
 ### Pixel-level Figure 4 separability and identifiability table (2026-12-10)
 
 - Status: Complete; Owner: Codex; verified 2026-12-10; user-directed, SI table confirmed.

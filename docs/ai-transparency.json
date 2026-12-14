@@ -1,11 +1,11 @@
 {
   "ai_systems": {
     "Cursor Agent": 40,
-    "OpenAI Codex": 487
+    "OpenAI Codex": 488
   },
   "branches": {
     "$(git branch --show-current 2>/dev/null || echo unknown)": 1,
-    "main": 515,
+    "main": 516,
     "unknown": 7,
     "work": 4
   },
@@ -40,7 +40,7 @@
       "Documentation / reporting": 121,
       "Implementation / refactoring": 112,
       "Reproducibility / provenance": 68,
-      "Scientific analysis / figures": 202
+      "Scientific analysis / figures": 203
     }
   },
   "method": {
@@ -177,12 +177,12 @@
     "GPT-5": 36,
     "GPT-5 family (exact deployment identifier not exposed)": 7,
     "GPT-6": 26,
-    "Not recorded": 458
+    "Not recorded": 459
   },
   "primary_intents": {
     "Audit or investigation": 51,
     "Execution or verification": 90,
-    "Implementation or modification": 228,
+    "Implementation or modification": 229,
     "Other or mixed": 158
   },
   "primary_topics": {
@@ -193,7 +193,7 @@
     "Publication, packaging, release, and governance": 34,
     "QA and visualization": 93,
     "Scientific pipeline and corrections": 112,
-    "Testing and CI": 69
+    "Testing and CI": 70
   },
   "prompts_by_month": {
     "2026-03": 9,
@@ -204,24 +204,24 @@
     "2026-09": 49,
     "2026-10": 86,
     "2026-11": 115,
-    "2026-12": 65
+    "2026-12": 66
   },
   "schema_version": 2,
   "source": {
-    "data_through": "2026-12-10",
+    "data_through": "2026-12-14",
     "path": "PROMPT_LOG.md",
-    "sha256": "bdbf8c81ed87348016a458b8d5e56adf338da07bc0c1abf4bb5c58ee010f39cf"
+    "sha256": "b3da4c21da4439fc5f92eea089153e05088cf5fc142f04421ffb46641738a9fb"
   },
   "summary": {
     "entries_with_recorded_model": 69,
     "first_prompt_date": "2026-03-21",
-    "last_prompt_date": "2026-12-10",
+    "last_prompt_date": "2026-12-14",
     "maximum_prompt_words": 9193,
-    "mean_prompt_words": 372.6,
+    "mean_prompt_words": 372.1,
     "median_prompt_words": 30.0,
     "minimum_prompt_words": 1,
     "model_metadata_coverage_pct": 13.1,
-    "prompt_count": 527,
-    "total_prompt_words": 196376
+    "prompt_count": 528,
+    "total_prompt_words": 196444
   }
 }

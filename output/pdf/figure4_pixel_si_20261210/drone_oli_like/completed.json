@@ -1,0 +1,89 @@
+{
+  "signature": {
+    "source": "a3a59252764983fad567bd9b0af75aa7d6ddab731c3b2e23a68d71ec94a3ca40",
+    "code": "880e15d0273aba69e3e181badd35b839d8c4931fa3f88f70542181886a3b10f8",
+    "permutations": 9999,
+    "brightness": "e8c71e88256de821f998121e5b9b234b61914568fff0b57e5d9711c2bdd8a28f",
+    "seed": 20261210,
+    "dependencies": {
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/library_analysis.py": "1de4bbf468d02b400c9b0cf0b2eb88ca3056814c139d808978c798b1326b8261",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/plant_spectral_atlas.py": "aa4b98b8c6919eac4bb9b99ec09bfcf5a3ad9097adc81d6fcc595f504ccd9248",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/pft_method_audit.py": "458018dbfff411710ef2eea62a2698f8bcc86121bca0905fbf5bd0c2e88fc3df",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/artifacts/plant_spectral_atlas/sensor_pft_transfer/compact/corr/flight_source_grids.csv": "333ad1c3d651d743539f0c3efa61269313eb833a9f95d906710cb9d6c6faa94c",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/artifacts/plant_spectral_atlas/sensor_pft_transfer/compact/corr_polygon_year.parquet": "61370e567e8367eddc5ab71d49afc58bfa1bf5a0b8b7314d1ac80af9cc1c338f"
+    }
+  },
+  "rows": [
+    {
+      "representation": "Drone OLI-like",
+      "category": "Deciduous",
+      "pixels": 69243,
+      "parents": 109,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.6509683289285559,
+      "domain_recall": 0.6535823115694005,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "Drone OLI-like",
+      "category": "Evergreen",
+      "pixels": 110426,
+      "parents": 878,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.4227899226631409,
+      "domain_recall": 0.3248600872982812,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "Drone OLI-like",
+      "category": "Herbaceous",
+      "pixels": 71138,
+      "parents": 592,
+      "supported": 3,
+      "tested": 4,
+      "parent_recall": 0.4890072816216368,
+      "domain_recall": 0.45337231859203236,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "Drone OLI-like",
+      "category": "Woody shrub",
+      "pixels": 50901,
+      "parents": 742,
+      "supported": 3,
+      "tested": 4,
+      "parent_recall": 0.24598730869727511,
+      "domain_recall": 0.2356338775269641,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "Drone OLI-like",
+      "category": "Non-vegetated & dead",
+      "pixels": 18955,
+      "parents": 418,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.8418886837246109,
+      "domain_recall": 0.8289633342126088,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    }
+  ],
+  "outputs": {
+    "separability.csv": "f143373c90f64586bd273c4d45001f2c381da80b8b4826a4cf717f59235aa5cb",
+    "support.json": "c188b444dc16419bf3465a3061858816449e58dffcd0de934ba274ad4c11a832",
+    "held_domain/parent_memberships.csv": "3344151ebe1201eb74dafa843c78757a8bb65a429e992348cc53dd961a46b1f6",
+    "held_domain/pixel_predictions.parquet": "5cc1f99cd07cce7bec5e95e23e13514ae06dc26bb79eb535206d3683d436f06b",
+    "held_domain/warnings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "held_parent/parent_memberships.csv": "8167fba6ec92ac709f2269e15b1768ee70bd22c00e3b324405997968c5684029",
+    "held_parent/pixel_predictions.parquet": "e4f135138c51d413014773540e2e81e6f0e3d0e784e99463119ee105b208fbae",
+    "held_parent/warnings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "elapsed_seconds": 165.45633004200135
+}

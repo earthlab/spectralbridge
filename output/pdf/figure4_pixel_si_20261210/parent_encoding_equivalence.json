@@ -1,0 +1,15 @@
+{
+  "previous_code_sha256": "f7c7b12bab19f45789d6c03862db7a9a1d87d7d09ee7bba247dba115155eec1e",
+  "new_code_sha256": "880e15d0273aba69e3e181badd35b839d8c4931fa3f88f70542181886a3b10f8",
+  "proof": {
+    "held_parent": {
+      "memberships_exactly_equal": true,
+      "membership_rows": 18195
+    },
+    "held_domain": {
+      "memberships_exactly_equal": true,
+      "membership_rows": 10917
+    }
+  },
+  "reason": "Only parent identifier encoding changed: lexicographically ordered dense integers replace strings in the same grouped splitter. Exact original memberships checked for both schemes; fixed C=1 has no identity-based tuning or weights in fitting. Predictions, fits and statistical results preserved."
+}

@@ -56617,3 +56617,12 @@ and can you redo the table with pixels.
 ```
 
 Clarification: Separability / identifiability table accompanying Figure 4.
+
+## 2026-12-14 - Figure 4 spacing, difference units and NIR interpretation
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+I would add more space between A and B, and include the units in the reflectance difference legend. It’s looking great, even thought the very high reflectance in the NIR is bothering me a little. I would expect something between 40-60% reflectance. What is making me less anxious about this is that these high values are also presented in the HLS data - which we didn’t processed. 
+```

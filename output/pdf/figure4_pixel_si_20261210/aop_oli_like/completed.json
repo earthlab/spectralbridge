@@ -1,0 +1,89 @@
+{
+  "signature": {
+    "source": "cd3a8afd2697f09d1f4749f92df8a5e2cc71ee12490d38de12f21f90b2a75978",
+    "code": "880e15d0273aba69e3e181badd35b839d8c4931fa3f88f70542181886a3b10f8",
+    "permutations": 9999,
+    "brightness": "e8c71e88256de821f998121e5b9b234b61914568fff0b57e5d9711c2bdd8a28f",
+    "seed": 20261210,
+    "dependencies": {
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/library_analysis.py": "1de4bbf468d02b400c9b0cf0b2eb88ca3056814c139d808978c798b1326b8261",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/plant_spectral_atlas.py": "aa4b98b8c6919eac4bb9b99ec09bfcf5a3ad9097adc81d6fcc595f504ccd9248",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/src/spectralbridge/pft_method_audit.py": "458018dbfff411710ef2eea62a2698f8bcc86121bca0905fbf5bd0c2e88fc3df",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/artifacts/plant_spectral_atlas/sensor_pft_transfer/compact/corr/flight_source_grids.csv": "333ad1c3d651d743539f0c3efa61269313eb833a9f95d906710cb9d6c6faa94c",
+      "/Users/tuff/Library/CloudStorage/OneDrive-UCB-O365/Documents/github/spectralbridge/artifacts/plant_spectral_atlas/sensor_pft_transfer/compact/corr_polygon_year.parquet": "61370e567e8367eddc5ab71d49afc58bfa1bf5a0b8b7314d1ac80af9cc1c338f"
+    }
+  },
+  "rows": [
+    {
+      "representation": "AOP OLI-like",
+      "category": "Deciduous",
+      "pixels": 19974,
+      "parents": 442,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.807249424251527,
+      "domain_recall": 0.46560528687293484,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "AOP OLI-like",
+      "category": "Evergreen",
+      "pixels": 17994,
+      "parents": 1363,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.9224741580526842,
+      "domain_recall": 0.90324552628654,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "AOP OLI-like",
+      "category": "Herbaceous",
+      "pixels": 24857,
+      "parents": 677,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.6671762481393572,
+      "domain_recall": 0.3181397594239047,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "AOP OLI-like",
+      "category": "Woody shrub",
+      "pixels": 8996,
+      "parents": 743,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.47954646509559806,
+      "domain_recall": 0.506447309915518,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    },
+    {
+      "representation": "AOP OLI-like",
+      "category": "Non-vegetated & dead",
+      "pixels": 13885,
+      "parents": 414,
+      "supported": 4,
+      "tested": 4,
+      "parent_recall": 0.9389989196975153,
+      "domain_recall": 0.8689232985235866,
+      "parent_status": "complete",
+      "domain_status": "complete"
+    }
+  ],
+  "outputs": {
+    "separability.csv": "91d6fdba9243fccbe63e380dba270cddbb5a7e6f73a662e822123af3836eb6a8",
+    "support.json": "d4b909ac0ec1cca727c1f259acf4b7f2803a43dc6cb3c981899ec451d0aefff7",
+    "held_domain/parent_memberships.csv": "d9a257cb4658c681576b8caaa70cd46c29979b622d5269c9e31e5914e0722cfc",
+    "held_domain/pixel_predictions.parquet": "21280cdaad71e58fddc1059c2b4b9c500a7f6dab1f4936697628bfe7a970bd7c",
+    "held_domain/warnings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "held_parent/parent_memberships.csv": "d140aaf265cec98898a3806bacbd716ceddea78f7533f774e871d203118b9aef",
+    "held_parent/pixel_predictions.parquet": "8a53644f4f6e7e07d6540fc9d584aef16c6db15b42d7b2c5317373b02c671162",
+    "held_parent/warnings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "elapsed_seconds": 36.09265983300065
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "representation": "aop_full_spectra",
+    "scheme": "held_parent",
+    "pixels": 85706,
+    "parents": 3639,
+    "leakage_check": true,
+    "recalls_reproduced": true,
+    "convergence_warnings": 0
+  },
+  {
+    "representation": "aop_full_spectra",
+    "scheme": "held_domain",
+    "pixels": 85706,
+    "parents": 3639,
+    "leakage_check": true,
+    "recalls_reproduced": true,
+    "convergence_warnings": 0
+  },
+  {
+    "representation": "aop_oli_like",
+    "scheme": "held_parent",
+    "pixels": 85706,
+    "parents": 3639,
+    "leakage_check": true,
+    "recalls_reproduced": true,
+    "convergence_warnings": 0
+  },
+  {
+    "representation": "aop_oli_like",
+    "scheme": "held_domain",
+    "pixels": 85706,
+    "parents": 3639,
+    "leakage_check": true,
+    "recalls_reproduced": true,
+    "convergence_warnings": 0
+  },
+  {
+    "representation": "drone_native",
+    "scheme": "held_parent",
+    "pixels": 320663,
+    "parents": 2739,
+    "leakage_check": true,
+    "recalls_reproduced": true,
+    "convergence_warnings": 0
+  },
+  {
+    "representation": "drone_native",
+    "scheme": "held_domain",
+    "pixels": 320663,
+    "parents": 2739,
+    "leakage_check": true,
+    "recalls_reproduced": true,
+    "convergence_warnings": 0
+  },
+  {
+    "representation": "drone_oli_like",
+    "scheme": "held_parent",
+    "pixels": 320663,
+    "parents": 2739,
+    "leakage_check": true,
+    "recalls_reproduced": true,
+    "convergence_warnings": 0
+  },
+  {
+    "representation": "drone_oli_like",
+    "scheme": "held_domain",
+    "pixels": 320663,
+    "parents": 2739,
+    "leakage_check": true,
+    "recalls_reproduced": true,
+    "convergence_warnings": 0
+  },
+  {
+    "representation": "landsat_hls",
+    "scheme": "held_parent",
+    "pixels": 1241,
+    "parents": 61,
+    "leakage_check": true,
+    "recalls_reproduced": true,
+    "convergence_warnings": 0
+  }
+]

@@ -30,7 +30,7 @@ PAGE_HEIGHT = 9.5
 MIN_FONT = 11
 
 
-def make_page_figure(summary, *, pixel_pooled=False):
+def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, difference_units=False):
     """Use physical-inch geometry so font sizes survive full-width placement."""
     plt.rcParams.update(
         {
@@ -44,15 +44,22 @@ def make_page_figure(summary, *, pixel_pooled=False):
             "legend.fontsize": MIN_FONT,
         }
     )
-    fig = plt.figure(figsize=(PAGE_WIDTH, PAGE_HEIGHT), facecolor="white")
+    if not np.isfinite(section_gap_inches) or section_gap_inches < 0:
+        raise ValueError("Section gap must be finite and nonnegative")
+    footer = .55 if difference_units else 0.0
+    page_height = PAGE_HEIGHT + section_gap_inches + footer
+    fig = plt.figure(figsize=(PAGE_WIDTH, page_height), facecolor="white")
+
+    def y_position(y):
+        return y + footer + (section_gap_inches if y >= 5.18 else 0.0)
 
     def text(x, y, value, **kwargs):
         kwargs.setdefault("fontsize", MIN_FONT)
-        return fig.text(x / PAGE_WIDTH, y / PAGE_HEIGHT, value, **kwargs)
+        return fig.text(x / PAGE_WIDTH, y_position(y) / page_height, value, **kwargs)
 
     def axes(x, y, w, h):
         return fig.add_axes(
-            [x / PAGE_WIDTH, y / PAGE_HEIGHT, w / PAGE_WIDTH, h / PAGE_HEIGHT]
+            [x / PAGE_WIDTH, y_position(y) / page_height, w / PAGE_WIDTH, h / page_height]
         )
 
     def count_box(x, y, values, colors, identity):
@@ -81,7 +88,7 @@ def make_page_figure(summary, *, pixel_pooled=False):
             frameon=False,
             pad=0,
             borderpad=0,
-            bbox_to_anchor=(x / PAGE_WIDTH, y / PAGE_HEIGHT),
+            bbox_to_anchor=(x / PAGE_WIDTH, y_position(y) / page_height),
             bbox_transform=fig.transFigure,
         )
         box.set_gid("sample-counts:" + identity)
@@ -103,7 +110,8 @@ def make_page_figure(summary, *, pixel_pooled=False):
         ax.set_axisbelow(True)
         if first:
             ax.set_ylabel(
-                "Normalized reflectance\n(×10,000)",
+                ("B1-B5 sum-normalized\nreflectance (×10,000)" if difference_units else
+                 "Normalized reflectance\n(×10,000)"),
                 labelpad=5,
                 fontweight="normal",
                 color="#526270",
@@ -186,7 +194,7 @@ def make_page_figure(summary, *, pixel_pooled=False):
     fig.legend(
         handles=handles,
         loc="center",
-        bbox_to_anchor=(3.95 / PAGE_WIDTH, 6.48 / PAGE_HEIGHT),
+        bbox_to_anchor=(3.95 / PAGE_WIDTH, y_position(6.48) / page_height),
         ncol=3,
         frameon=False,
         handlelength=1.2,
@@ -251,7 +259,7 @@ def make_page_figure(summary, *, pixel_pooled=False):
     fig.legend(
         handles=handles,
         loc="center",
-        bbox_to_anchor=(3.76 / PAGE_WIDTH, 2.08 / PAGE_HEIGHT),
+        bbox_to_anchor=(3.76 / PAGE_WIDTH, y_position(2.08) / page_height),
         ncol=5,
         frameon=False,
         handlelength=0.9,
@@ -309,6 +317,9 @@ def make_page_figure(summary, *, pixel_pooled=False):
     bar.set_ticks([0, norm.vmax / 2, norm.vmax])
     bar.ax.tick_params(labelsize=MIN_FONT, length=2, pad=3)
     bar.outline.set_visible(False)
+    if difference_units:
+        bar.set_label("Absolute median difference\n(unitless normalized reflectance ×10,000)",
+                      fontsize=MIN_FONT, labelpad=5, color="#526270")
     fig.canvas.draw()
     # Cover text created lazily by Matplotlib, including offsets/tick labels.
     for item in fig.findobj(Text):
@@ -317,8 +328,9 @@ def make_page_figure(summary, *, pixel_pooled=False):
     return fig
 
 
-def draw_page_width(summary, output, *, pixel_pooled=False):
-    fig = make_page_figure(summary, pixel_pooled=pixel_pooled)
+def draw_page_width(summary, output, *, pixel_pooled=False, section_gap_inches=0.0, difference_units=False):
+    fig = make_page_figure(summary, pixel_pooled=pixel_pooled,
+                           section_gap_inches=section_gap_inches, difference_units=difference_units)
     # Deliberately avoid tight cropping: the PDF must remain exactly 7.2 inches wide.
     for ext in ["pdf", "png", "svg"]:
         fig.savefig(output / f"figure_4_pft_spectra.{ext}", dpi=300)
