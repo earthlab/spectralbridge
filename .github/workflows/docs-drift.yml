@@ -16,8 +16,8 @@ jobs:
     name: Docs Drift Check / audit
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - run: pip install -U pip
@@ -38,7 +38,7 @@ jobs:
 
       - name: Upload diagnostic drift report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: documentation-drift-report
           path: docs/_build/doc_drift_report.*

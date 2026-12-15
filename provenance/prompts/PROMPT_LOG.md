@@ -56635,3 +56635,21 @@ Model: Not recorded
 ```text
 let's make the x axis labels the wavelengths instead of bands. the y axix doesn't need to be mulitplied by 10K, we can keep it 0-1. 
 ```
+
+## 2026-12-15 - Dependabot cleanup
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+i have a load of pull requests from dependent bots trying to fix the repo but not all those PRs clear. can you try to get everything cleaned u]
+```
+
+## 2026-12-15 - Publish Dependabot fix
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+yes, fix it
+```

@@ -885,6 +885,13 @@ def _classification_fit(
         )
     )
     model = Pipeline(steps)
+
+    def penalty_params(c):
+        # scikit-learn 1.10 introduced alpha. Keep the public grid in C units.
+        if "alpha" in model.named_steps["model"].get_params():
+            return {"model__alpha": 1.0 / float(c)}
+        return {"model__C": float(c)}
+
     grid = np.asarray(regularization, float)
     if (
         grid.ndim != 1
@@ -915,7 +922,7 @@ def _classification_fit(
             fold_scores = []
             for tr, va in cv:
                 fitted = (
-                    clone(model).set_params(model__C=float(value)).fit(x[tr], y[tr])
+                    clone(model).set_params(**penalty_params(value)).fit(x[tr], y[tr])
                 )
                 fold_scores.append(
                     balanced_accuracy_score(
@@ -927,7 +934,7 @@ def _classification_fit(
     else:
         selected = float(grid[0])
         scores = []
-    model.set_params(model__C=selected).fit(x, y)
+    model.set_params(**penalty_params(selected)).fit(x, y)
     return model, dict(C=selected, inner_memberships=memberships, inner_scores=scores)
 
 
