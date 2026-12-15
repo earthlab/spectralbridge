@@ -114,3 +114,31 @@ def test_release_workflow_reuses_candidate_for_pypi() -> None:
     assert "id-token: write" in workflow
     assert "needs: [resolve-tag, source-gates, build, wheel-smoke, sdist-smoke, github-release]" in workflow
     assert "packages-dir: release-candidate/dist/" in workflow
+
+
+def test_supported_python_floor_and_release_matrix():
+    import tomllib
+
+    from packaging.specifiers import SpecifierSet
+    import yaml
+
+    root = Path(__file__).resolve().parents[1]
+    project = tomllib.loads((root / "pyproject.toml").read_text())["project"]
+    lock = tomllib.loads((root / "uv.lock").read_text())
+    assert lock["requires-python"] == project["requires-python"] == ">=3.11.5"
+    supported = SpecifierSet(project["requires-python"])
+    assert "3.11.4" not in supported
+    assert "3.11.5" in supported
+
+    workflows = root / ".github" / "workflows"
+    ci = yaml.safe_load((workflows / "ci.yml").read_text())["jobs"]
+    release = yaml.safe_load((workflows / "release.yml").read_text())["jobs"]
+    for job in (ci["unit"], release["wheel-smoke"]):
+        versions = job["strategy"]["matrix"]["python-version"]
+        assert {"3.11.5", "3.11", "3.12"} <= set(versions)
+        assert "3.10" not in versions
+    setup = next(
+        step for step in release["sdist-smoke"]["steps"]
+        if step.get("uses", "").startswith("actions/setup-python@")
+    )
+    assert setup["with"]["python-version"] == "3.11.5"

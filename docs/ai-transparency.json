@@ -1,11 +1,11 @@
 {
   "ai_systems": {
     "Cursor Agent": 40,
-    "OpenAI Codex": 491
+    "OpenAI Codex": 494
   },
   "branches": {
     "$(git branch --show-current 2>/dev/null || echo unknown)": 1,
-    "main": 519,
+    "main": 522,
     "unknown": 7,
     "work": 4
   },
@@ -21,7 +21,7 @@
       "Lean / Lake": 1,
       "MkDocs": 15,
       "Notebooks / Jupyter": 70,
-      "Python": 48,
+      "Python": 49,
       "Ruff": 18,
       "pytest": 33
     },
@@ -36,7 +36,7 @@
       "Visual inspection": 53
     },
     "workflow_mentions": {
-      "Audit / investigation": 106,
+      "Audit / investigation": 107,
       "Documentation / reporting": 121,
       "Implementation / refactoring": 114,
       "Reproducibility / provenance": 68,
@@ -176,21 +176,21 @@
   "models": {
     "GPT-5": 36,
     "GPT-5 family (exact deployment identifier not exposed)": 7,
-    "GPT-6": 28,
+    "GPT-6": 31,
     "Not recorded": 460
   },
   "primary_intents": {
-    "Audit or investigation": 51,
+    "Audit or investigation": 52,
     "Execution or verification": 90,
     "Implementation or modification": 232,
-    "Other or mixed": 158
+    "Other or mixed": 160
   },
   "primary_topics": {
     "Data and metadata handling": 50,
     "Documentation and website": 27,
     "Drone and UAS workflow": 39,
-    "Other": 104,
-    "Publication, packaging, release, and governance": 35,
+    "Other": 105,
+    "Publication, packaging, release, and governance": 37,
     "QA and visualization": 94,
     "Scientific pipeline and corrections": 112,
     "Testing and CI": 70
@@ -204,24 +204,24 @@
     "2026-09": 49,
     "2026-10": 86,
     "2026-11": 115,
-    "2026-12": 69
+    "2026-12": 72
   },
   "schema_version": 2,
   "source": {
     "data_through": "2026-12-15",
     "path": "PROMPT_LOG.md",
-    "sha256": "745ee0cf9d44dfab756e04e63f26caf06e18fabc1d4e09f63bd81100d6b88fc9"
+    "sha256": "6fdee07d3fdbe87671db1732a734970bc20c3d02313979ca5ce413ae658feb2d"
   },
   "summary": {
-    "entries_with_recorded_model": 71,
+    "entries_with_recorded_model": 74,
     "first_prompt_date": "2026-03-21",
     "last_prompt_date": "2026-12-15",
     "maximum_prompt_words": 9193,
-    "mean_prompt_words": 370.1,
-    "median_prompt_words": 30.0,
+    "mean_prompt_words": 368.0,
+    "median_prompt_words": 29.5,
     "minimum_prompt_words": 1,
-    "model_metadata_coverage_pct": 13.4,
-    "prompt_count": 531,
-    "total_prompt_words": 196502
+    "model_metadata_coverage_pct": 13.9,
+    "prompt_count": 534,
+    "total_prompt_words": 196515
   }
 }

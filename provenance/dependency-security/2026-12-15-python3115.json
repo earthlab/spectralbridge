@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-15",
+  "source": "https://pypi.org/pypi/{package}/{version}/json (vulnerabilities field; withdrawn entries excluded)",
+  "requires_python": ">=3.11.5",
+  "lock_sha256": "6b10dec97d0e9d6ca6d605885b168368e757f2f4caf0393723c81e398529795c",
+  "audited_registry_variants": 256,
+  "unaudited_registry_variants": 0,
+  "remaining_vulnerable_variants": [],
+  "limitations": [
+    "Advisory IDs may be aliases. Counts do not measure distinct vulnerabilities or exploitability.",
+    "Scope is the repository lock. Downstream pip resolutions, GitHub alerts and system libraries were not assessed.",
+    "Default and all-extras exports exclude development groups."
+  ]
+}

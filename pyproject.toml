@@ -7,7 +7,7 @@ name = "earthlab-spectralbridge"
 version = "2.3.0rc1"
 description = "Prepare and compare sensor-specific reflectance with traceable workflows."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11.5"
 authors = [{ name = "Earth Lab" }]
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE", "NOTICE"]
@@ -22,7 +22,6 @@ classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Science/Research",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Operating System :: OS Independent",
@@ -53,7 +52,6 @@ tests = [
     "pytest>=7.4,<10",
     "pytest-xdist>=3.5",
     "pytest-cov>=4.1",
-    "tomli>=2; python_version < '3.11'",
 ]
 full = [
     "spectral>=0.23",
@@ -78,7 +76,6 @@ dev = [
     "pytest>=7.4,<10",
     "pytest-xdist>=3.5",
     "pytest-cov>=4.1",
-    "tomli>=2; python_version < '3.11'",
     "mkdocs",
     "mkdocs-material",
     "mkdocstrings[python]",
@@ -136,7 +133,7 @@ fail_under = 45
 show_missing = true
 
 [tool.ruff]
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E4", "E7", "E9", "F"]

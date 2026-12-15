@@ -56653,3 +56653,30 @@ Model: GPT-6
 ```text
 yes, fix it
 ```
+
+## 2026-12-15 - Release readiness
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+are we ready to publish this package yet?
+```
+
+## 2026-12-15 - Dependency security audit
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+do step 1
+```
+
+## 2026-12-15 - Raise minimum supported Python
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+do it
+```

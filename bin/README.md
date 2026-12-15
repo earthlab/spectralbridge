@@ -6,7 +6,7 @@ tasks. Each script wraps functionality from `src/` so you can run the workflow
 without writing your own Python code.
 
 ## Prerequisites
-- Python 3.10+
+- Python 3.11.5+
 - Required libraries installed from `requirements.txt`
 
 ## Step-by-step tutorial

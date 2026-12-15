@@ -2,7 +2,7 @@
 
 | Component | Known-good |
 |---|---|
-| Python   | 3.10–3.12 |
+| Python   | 3.11.5–3.12 |
 | OS       | macOS 13+, Ubuntu 22.04+ |
 | Core libs| numpy, pandas, pyarrow, h5py, rasterio, geopandas, ray, duckdb, spectral |
 

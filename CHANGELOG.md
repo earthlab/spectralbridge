@@ -1,5 +1,11 @@
 ## [2.3.0rc1] – 2026-09-08
 
+### Changed
+
+- SpectralBridge now requires Python 3.11.5 or newer. Upgrade older environments
+  before installing. The refreshed lock drops the affected versions of filelock,
+  Pillow, soupsieve, and tornado.
+
 ### Added
 
 - Verified drone source-encoding recognition at production TIFF/H5 ingestion,

@@ -62,13 +62,13 @@ before claiming the entire cross-platform lock is clear. Validate updated packag
 in the supported Python matrix before release; a lockfile audit alone does not
 establish pipeline compatibility.
 
-The 2026-11-30 audit covers every locked registry variant. Python 3.10 still
-selects vulnerable `filelock`, `Pillow`, `soupsieve`, and `tornado` versions because
-patched releases require newer Python. Python 3.11 before 3.11.5 also retains
-vulnerable `soupsieve`. Full remediation requires upstream backports or an
-explicit supported-Python policy change; this refresh does not change that policy.
-The dated audit is recorded in
-[`provenance/dependency-security/2026-11-30.json`](https://github.com/earthlab/spectralbridge/blob/main/provenance/dependency-security/2026-11-30.json).
+Python 3.11.5 is the minimum supported version. The
+[2026-12-15 audit](https://github.com/earthlab/spectralbridge/blob/main/provenance/dependency-security/2026-12-15-python3115.json)
+found no active PyPI advisories across 256 locked registry versions after the
+minimum changed. The [previous lock](https://github.com/earthlab/spectralbridge/blob/main/provenance/dependency-security/2026-12-15.json)
+selected affected releases of filelock, Pillow, soupsieve and tornado on older
+interpreters. Recheck before publishing. Downstream pip installs can resolve
+different versions from the repository lock.
 
 ## One-time PyPI and GitHub configuration
 
@@ -101,8 +101,8 @@ runs these gates in order:
    and a strict documentation build;
 3. build one wheel and one sdist and run `twine check`;
 4. record SHA-256 checksums and upload one `release-candidate` artifact;
-5. install the exact wheel outside the checkout on Python 3.10, 3.11, and 3.12;
-6. install the exact sdist outside the checkout on Python 3.10;
+5. install the exact wheel outside the checkout on Python 3.11.5, latest 3.11, and 3.12;
+6. install the exact sdist outside the checkout on Python 3.11.5;
 7. run the bounded, offline installed-artifact smoke in every environment;
 8. create a GitHub release using those artifacts, marking PEP 440 prereleases
    as GitHub prereleases;

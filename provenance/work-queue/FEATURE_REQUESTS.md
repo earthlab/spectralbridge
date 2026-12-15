@@ -20,15 +20,30 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Python 3.11.5 minimum (2026-12-15)
+
+- Status: Complete locally. Owner: Codex. Started: 2026-12-15.
+- Plan: Align packaging, supported test matrix, release gates and documentation. Refresh and recheck the lock against PyPI.
+- Verified 256 of 256 registry versions with zero active PyPI advisories. See provenance/dependency-security/2026-12-15-python3115.json. The lock dropped 18 variants and added none.
+- Passed 11 release metadata tests on Python 3.11.5 and 24 targeted tests on Python 3.12, plus Ruff, lock, release identity, generated API/transparency/supplement and documentation link checks.
+- Next: Run full branch CI and exact wheel/sdist gates for the changed candidate before publication.
+
+### Dependency security audit (2026-12-15)
+
+- Status: Audit complete. Owner: Codex. Started: 2026-12-15.
+- Plan: Check every registry version in the merged lock against PyPI and compare with November. Preserve dependency versions.
+- Verified all 274 registry variants against PyPI. See provenance/dependency-security/2026-12-15.json. The same four versions remain flagged, with 27 additional filelock advisory IDs. Default locked Python 3.10 includes filelock and Pillow. All extras also select older tornado on 3.10 and soupsieve below 3.11.5.
+- Follow-up: The Python 3.11.5 minimum above addresses the four affected pins.
+
 ### Dependabot cleanup (2026-12-15)
 
-- Status: Combined on codex/dependabot-cleanup, pending CI. Owner: Codex. Started: 2026-12-15.
+- Status: Complete, merged in #274. Owner: Codex. Started: 2026-12-15.
 - Plan: Inspect seven bot PRs, refresh the stale API inventory blocking #273, verify generated files and lock compatibility.
 - Results: #265–269 and #271 passed recorded checks. Reproduced #273's stale inventory on main and regenerated it. API reference and AI transparency checks passed, as did all 13 API reference tests. Both proposed locks and a temporary combined lock passed offline uv lock --check.
 - Integration: Preserved all seven bot commits, resolved adjacent checkout/setup-python changes and retained DuckDB 1.5.6 in the grouped lock. Verified workflow YAML and the combined lock offline.
 - Compatibility follow-up: PR #274 exposed Python 3.10 file_digest and scikit-learn 1.10 C deprecation failures. Reuse streaming SHA256 and map C to reciprocal alpha on supported versions.
 - Verification: All 30 targeted tests passed with scikit-learn 1.9.1 and 1.10.0, including hash validation without file_digest and reciprocal regularization. Ruff and API freshness passed.
-- Next: Check integrated CI and merge with a merge commit to retain bot history. Confirm closure of #265–269, #271 and #273.
+- Verified all five workflows passed and GitHub marked #265–269, #271 and #273 merged.
 
 ### Figure 4 wavelengths and unit interval (2026-12-15)
 

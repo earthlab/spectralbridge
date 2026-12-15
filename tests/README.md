@@ -6,9 +6,8 @@ run them before committing changes to verify that new code or documentation
 does not break existing functionality.
 
 ## Prerequisites
-- Python 3.10+
+- Python 3.11.5+
 - Install the test dependencies with `python -m pip install -e '.[tests]'`.
-  This installs the `tomli` backport on Python 3.10; Python 3.11+ uses `tomllib`.
 - CI collects the research example tests as well as package tests, including
   before lite-marker selection. Install
   `python -m pip install -e '.[tests,analytics,landsat]'` to reproduce that

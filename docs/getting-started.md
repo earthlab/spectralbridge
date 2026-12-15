@@ -10,7 +10,7 @@ differently](concepts/measurements.md) first.
 
 ## Verify your installation
 
-Use Python 3.10–3.12. Start from a terminal; these commands create a separate
+Use Python 3.11.5–3.12. Start from a terminal; these commands create a separate
 environment, install the source checkout and run an offline lesson:
 
 ```bash

@@ -101,8 +101,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12"]
-    runs-on: ubuntu-latest
+        python-version: ["3.11.5", "3.11", "3.12"]
+    runs-on: ubuntu-24.04
     needs: lite
     steps:
       - uses: actions/checkout@v7

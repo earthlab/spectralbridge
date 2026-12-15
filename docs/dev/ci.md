@@ -36,7 +36,7 @@ the audit as a separate heuristic whose outputs are an artifact, not a tutorial.
 
 ## Scientific documentation and regression gates
 
-The ordinary unit job now runs a Python 3.10/3.11/3.12 matrix with offline branch
+The ordinary unit job now runs on Python 3.11.5, latest 3.11, and 3.12 with offline branch
 coverage; the aggregate `CI / unit` gate preserves the existing check name.
 Live/network, external `full` and local-server `playwright` tests are excluded
 from this job. The documentation workflow runs the verified scientific snapshot

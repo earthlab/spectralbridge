@@ -125,11 +125,11 @@ jobs:
   wheel-smoke:
     name: Release / wheel smoke / Python ${{ matrix.python-version }}
     needs: [resolve-tag, build]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12"]
+        python-version: ["3.11.5", "3.11", "3.12"]
     steps:
       - uses: actions/setup-python@v7
         with:
@@ -155,13 +155,13 @@ jobs:
             --expected-version "${RELEASE_TAG#v}"
 
   sdist-smoke:
-    name: Release / sdist smoke / Python 3.10
+    name: Release / sdist smoke / Python 3.11.5
     needs: [resolve-tag, build]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.10"
+          python-version: "3.11.5"
 
       - uses: actions/download-artifact@v8
         with:

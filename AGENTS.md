@@ -114,7 +114,7 @@ After changing code:
 
 Baseline expectations from repo docs:
 
-- Python 3.10 is the main supported baseline.
+- Python 3.11.5 is the main supported baseline.
 - `pytest` is the standard test runner.
 - Ruff is expected when available.
 
@@ -254,7 +254,7 @@ When editing notebooks:
   such as `v2.3.0rc1`; do not use hyphenated RC tags.
 - Build the wheel and sdist once. Test those exact bytes and publish the same
   artifacts; never rebuild between validation and publication.
-- Validate wheels on Python 3.10, 3.11, and 3.12 and the sdist on Python 3.10.
+- Validate wheels on Python 3.11.5, latest 3.11, and 3.12 and the sdist on Python 3.11.5.
 - The installed-artifact smoke must run outside the source checkout and cover
   normal, drone, bulk, compact results, spectral-library, public API, console
   script, and packaged-data wiring without network access.
