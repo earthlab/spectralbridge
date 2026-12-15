@@ -23,18 +23,45 @@ The reusable numerical surface below is available by explicit module import; no 
 ```python
 import numpy as np
 from spectralbridge.plant_spectral_atlas import harmonize_spectrum
-from spectralbridge.sensor_pft_transfer import project_neon_to_oli
+from spectralbridge.sensor_pft_transfer import OLI_NAMES, project_neon_to_oli
 from spectralbridge.landsat_agreement import compute_agreement_metrics
 
 wavelengths = np.arange(385.0, 2511.0, 5.0)
-values = np.full(len(wavelengths), 0.2)  # invented teaching spectrum
+values = np.full(len(wavelengths), 0.2)
 harmonized = harmonize_spectrum(wavelengths, values, wavelengths)
 oli, support = project_neon_to_oli(harmonized[None, :], wavelengths)
+valid = (support >= 0.99) & np.isfinite(oli[0])
+for band, fraction, usable in zip(OLI_NAMES, support, valid):
+    print(band, f"{fraction:.3g}", bool(usable))
+if not valid.all():
+    raise ValueError("This exercise requires all seven bands")
+np.testing.assert_allclose(oli, 0.2)
 metrics = compute_agreement_metrics(oli[0], oli[0])
-assert metrics["RMSE"] < 1e-12
+if metrics["status"] == "ok":
+    assert metrics["N"] == 7 and metrics["RMSE"] < 1e-12
+else:
+    raise ValueError(metrics["status"])
+
+reference = np.array([0.1, 0.2, 0.3])
+offset = compute_agreement_metrics(reference, reference + 0.1)
+if offset["status"] == "ok":
+    np.testing.assert_allclose([offset["mean_bias"], offset["RMSE"]], [0.1, 0.1])
+else:
+    raise ValueError(offset["status"])
 ```
 
-This flat teaching curve verifies numerical usage, not real sensor performance.
+The flat spectrum checks all seven bands, so the exercise allows at most 1%
+missing Gaussian response per band. A finite value alone can come from a
+normalized tail outside the measured wavelengths. Keep the explicit check
+when using the published 2.3.0rc1 wheel, which predates default masking.
+See [band support](../vignettes/sensor-harmonization.md#check-diagnostic-band-support).
+
+Pair arrays of identical shape in the same units. Only `N` and `status` are
+guaranteed. When there are no finite pairs, `N` is zero and `status` is
+`no_common_support`. Only read `RMSE` and `mean_bias` when status is `ok`.
+Bias is synthetic minus reference. The invented offset tests the sign.
+These checks establish no real sensor accuracy.
+
 Run `python examples/scientific_workflows_offline.py` for checked IO/preflight,
 atlas aggregation, OLI projection and agreement without external data or network.
 The [processing guides](../vignettes/full-pipeline.md) require real source data;
@@ -98,8 +125,7 @@ The focused generic numerical surface is **`spectralbridge.library_analysis`**.
 Its twelve named exports are supported callable contracts for finite in-memory
 arrays; their scientific interpretations remain conditional. Existing experimental
 study workflows and top-level pipeline APIs retain their previous status. Install
-`earthlab-spectralbridge[analytics]`; these additions currently describe the checkout,
-not a claim that a containing release has been published.
+`earthlab-spectralbridge[analytics]` for these workflows.
 
 | Function | Input and sampling unit | Structured output / scientific limit |
 |---|---|---|

@@ -113,19 +113,25 @@ def compute_agreement_metrics(real, synthetic) -> dict:
         synthetic (array-like): Same-shape modeled reflectance values.
 
     Returns:
-        dict: Finite-pair N/status, bias (synthetic minus real), MAE, RMSE,
+        dict: Always includes N and status. With no finite pairs, returns only
+            N=0 and status="no_common_support". Otherwise status="ok" and
+            metrics include mean_bias (synthetic minus real), MAE, RMSE,
             IQR-normalized RMSE, correlations, identity/Deming fits and residual
             diagnostics. Undefined sparse/constant statistics are NaN. No clipping
             or unit conversion occurs; bias/MAE/RMSE retain reflectance units.
 
     Raises:
-        ValueError: Inputs cannot be broadcast/aligned for pairwise evaluation.
+        ValueError: The two input shapes differ. Broadcasting is not supported.
 
     Correlation is not radiometric agreement. This function supplies no
     population uncertainty; spatial-block intervals are added by the workflow.
     """
     x = np.asarray(real, float)
     y = np.asarray(synthetic, float)
+    if x.shape != y.shape:
+        raise ValueError(
+            f"Paired inputs must have equal shapes: real {x.shape}, synthetic {y.shape}"
+        )
     valid = np.isfinite(x) & np.isfinite(y)
     x = x[valid]
     y = y[valid]

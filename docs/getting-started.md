@@ -8,6 +8,16 @@ background, credentials or real data are required.
 If the terms are new, read [why sensors see the same landscape
 differently](concepts/measurements.md) first.
 
+## Already installed from PyPI?
+
+After `python -m pip install earthlab-spectralbridge==2.3.0rc2` finishes, run
+the [no-file check](https://github.com/earthlab/spectralbridge#install-and-verify).
+For numerical analytics, use `python -m pip install 'earthlab-spectralbridge[analytics]==2.3.0rc2'`.
+The commands below assume a source checkout. To keep using the installed
+wheel, download the matching [first lesson](https://github.com/earthlab/spectralbridge/blob/v2.3.0rc2/examples/first_example.py)
+and [offline workflow](https://github.com/earthlab/spectralbridge/blob/v2.3.0rc2/examples/scientific_workflows_offline.py)
+into an `examples` directory and skip the editable install.
+
 ## Verify your installation
 
 Use Python 3.11.5–3.12. Start from a terminal; these commands create a separate
@@ -25,7 +35,7 @@ python examples/first_example.py
 On Windows Command Prompt, replace the activation command with
 `.venv\Scripts\activate`. Keep this environment active for the following commands.
 The distribution is **earthlab-spectralbridge**; the import is **spectralbridge**.
-These instructions install your checkout, not a claimed published RC2 release.
+These instructions install the version in your checkout.
 Check it with `python -c "import spectralbridge; print(spectralbridge.__version__)"`.
 
 | Optional task | Install from the checkout |
@@ -76,7 +86,7 @@ bands and compares identical arrays. It writes:
 - `lesson_output/library_summary/`: compact group/band summaries, with exact paths
   in the JSON result.
 
-A fresh output directory is required so another run cannot overwrite your result.
+Use a fresh directory for each rerun, for example `--output-dir lesson_output_2`. Two runs cannot share the same output directory.
 Omit `--output-dir` for a temporary lesson that cleans up automatically. Matching
 an array to itself checks software use; it does not measure real sensor agreement.
 For a short analysis lesson, install `analytics` above and run

@@ -6,7 +6,7 @@ bytes to PyPI. Never rebuild between validation and publication.
 
 Review date: 2026-12-15
 
-The repository currently targets **2.3.0rc1**. The
+The repository currently targets **2.3.0rc2**. The
 [recorded RC audit](https://github.com/earthlab/spectralbridge/blob/main/provenance/release/2026-10-13/RC_READINESS.md)
 contains dated source and exact-artifact checks. It records no publication or
 deployment. Its results apply to the audited candidate, not subsequent edits;
@@ -31,13 +31,13 @@ The release identities are deliberately distinct and must remain so:
 - GitHub repository: `earthlab/spectralbridge`
 
 Final tags use `vMAJOR.MINOR.PATCH`. Prereleases use strict PEP 440 suffixes,
-for example `v2.3.0rc1`, `v2.3.0b1`, or `v2.3.0a1`. Do not use
+for example `v2.3.0rc2`, `v2.3.0b1`, or `v2.3.0a1`. Do not use
 `v2.3.0-rc1` or `v2.3.0.rc1`.
 
 Validate the candidate identity locally:
 
 ```bash
-python scripts/check_release_metadata.py --tag v2.3.0rc1
+python scripts/check_release_metadata.py --tag v2.3.0rc2
 ```
 
 ## Dependency security maintenance
@@ -153,14 +153,14 @@ Build into a clean directory and inspect both distributions:
 ```bash
 python -m build
 python -m twine check dist/*
-python -m zipfile -l dist/earthlab_spectralbridge-2.3.0rc1-py3-none-any.whl
-python -m tarfile -l dist/earthlab_spectralbridge-2.3.0rc1.tar.gz
+python -m zipfile -l dist/earthlab_spectralbridge-2.3.0rc2-py3-none-any.whl
+python -m tarfile -l dist/earthlab_spectralbridge-2.3.0rc2.tar.gz
 ```
 
 For each required Python, create a fresh environment, install one exact local
 artifact without editable/source-checkout leakage, run `pip check`, change to a
 temporary directory, and execute `scripts/check_installed_artifact.py` with
-`--expected-version 2.3.0rc1`.
+`--expected-version 2.3.0rc2`.
 
 ## Recommended RC sequence
 
@@ -168,10 +168,10 @@ temporary directory, and execute `scripts/check_installed_artifact.py` with
 2. configure or verify the PyPI trusted publisher and protected GitHub `pypi`
    environment;
 3. push the preparation commit and wait for branch CI;
-4. create and push `v2.3.0rc1` from that exact commit;
+4. create and push `v2.3.0rc2` from that exact commit;
 5. approve the protected PyPI environment only after the artifact jobs pass;
 6. verify the GitHub release is a prerelease with wheel, sdist, and checksums;
-7. verify `https://pypi.org/project/earthlab-spectralbridge/2.3.0rc1/` and install it in
+7. verify `https://pypi.org/project/earthlab-spectralbridge/2.3.0rc2/` and install it in
    a fresh external environment;
 8. ask external testers to run `examples/release_candidate_smoke.py` and one
    representative workflow appropriate to their data;
@@ -179,7 +179,7 @@ temporary directory, and execute `scripts/check_installed_artifact.py` with
 
 Do not publish a second build under the same version. If candidate contents
 must change after publication, increment the prerelease number (for example,
-`2.3.0rc2`).
+`2.3.0rc3`).
 
 ## Dependency and artifact review
 

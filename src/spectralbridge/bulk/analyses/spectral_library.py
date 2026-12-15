@@ -662,7 +662,7 @@ def _group_count_rows(
         GROUP BY CAST({field_sql} AS VARCHAR)
         ORDER BY group_value
     """
-    rows = con.execute(query, [schema.source.as_posix()]).to_arrow_table().to_pylist()
+    rows = con.sql(query, params=[schema.source.as_posix()]).to_arrow_table().to_pylist()
     for row in rows:
         row["grouping_field"] = grouping_field
         if grouping_field == schema.species_field:
@@ -756,7 +756,7 @@ def _write_species_spectral_summaries(
                 GROUP BY CAST({species_sql} AS VARCHAR)
                 ORDER BY species
             """
-            records = con.execute(query, [schema.source.as_posix()]).to_arrow_table().to_pylist()
+            records = con.sql(query, params=[schema.source.as_posix()]).to_arrow_table().to_pylist()
             band_rows: list[dict[str, Any]] = []
             quantile_rows: list[dict[str, Any]] = []
             median_rows: list[dict[str, Any]] = []
@@ -947,13 +947,13 @@ def _write_plot_ranges(
     relation_name = "_spectralbridge_species_robust_bounds"
     con.register(relation_name, bounds_table)
     try:
-        global_lower = repr(global_robust[0])
-        global_upper = repr(global_robust[1])
-        records = con.execute(
+        # Decimal SQL literals can round a boundary inward on DuckDB 1.x.
+        global_lower, global_upper = "$2", "$3"
+        records = con.sql(
             f"""
                 WITH valid AS (
                     SELECT *
-                    FROM read_parquet(?)
+                    FROM read_parquet($1)
                     WHERE {species_sql} IS NOT NULL
                       AND TRIM(CAST({species_sql} AS VARCHAR)) <> ''
                       AND {_valid_predicate(schema, config)}
@@ -978,7 +978,7 @@ def _write_plot_ranges(
                 GROUP BY CAST(valid.{species_sql} AS VARCHAR)
                 ORDER BY species
             """,
-            [schema.source.as_posix()],
+            params=[schema.source.as_posix(), *global_robust],
         ).to_arrow_table().to_pylist()
     finally:
         con.unregister(relation_name)
@@ -1064,7 +1064,7 @@ def _write_extreme_spectra(
     )
     below = _outside_value_expression(schema, "<", lower)
     above = _outside_value_expression(schema, ">", upper)
-    rows = con.execute(
+    rows = con.sql(
         f"""
             WITH valid AS (
                 SELECT CAST({species_sql} AS VARCHAR) AS species,
@@ -1120,7 +1120,7 @@ def _write_extreme_spectra(
             WHERE rank_within_species <= ?
             ORDER BY species, rank_within_species
         """,
-        [
+        params=[
             schema.source.as_posix(),
             paths.species_plot_ranges.as_posix(),
             range_policy,

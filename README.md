@@ -20,10 +20,29 @@ agreement with independent sensor observations or field fractional cover.
 The distribution is **`earthlab-spectralbridge`**; the Python import is
 **`spectralbridge`**. Requires Python 3.11.5 or newer. Release CI targets Python 3.11 and 3.12.
 
-To try the [2.3.0rc1 prerelease](https://pypi.org/project/earthlab-spectralbridge/2.3.0rc1/)
-in a virtual environment, run `python -m pip install earthlab-spectralbridge==2.3.0rc1`.
+To try the [2.3.0rc2 prerelease](https://pypi.org/project/earthlab-spectralbridge/2.3.0rc2/)
+in a virtual environment, run `python -m pip install earthlab-spectralbridge==2.3.0rc2`.
 
-These commands install the checked-out source and run an offline lesson. Use a
+Wait for installation to finish. Run this offline check in Python from any
+directory. It uses three invented pairs and needs no files or optional extras.
+
+```python
+from spectralbridge.landsat_agreement import compute_agreement_metrics
+
+result = compute_agreement_metrics([0.1, 0.2, 0.3], [0.2, 0.3, 0.4])
+if result["status"] == "ok":
+    print(result["N"], round(result["mean_bias"], 2), round(result["RMSE"], 2))
+else:
+    print(result["status"])
+```
+
+Expected output is `3 0.1 0.1`. The second series is higher by 0.1.
+For optional analytics, run `python -m pip install 'earthlab-spectralbridge[analytics]==2.3.0rc2'`.
+
+### Run the lesson from a checkout
+
+The wheel does not install an `examples/` directory. The following commands
+install the checked-out source and run an offline lesson. Use a
 virtual environment so this installation stays separate from other projects:
 
 ```bash

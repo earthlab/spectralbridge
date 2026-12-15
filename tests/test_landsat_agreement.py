@@ -170,3 +170,21 @@ def test_missing_data_metrics_and_unmatched_grids(tmp_path):
     )
     with pytest.raises(ValueError, match="identical source pixel grid"):
         aggregate_to_landsat_grid({"u": p, "a": q}, grid)
+
+
+@pytest.mark.parametrize("shapes", [((3, 1), (3,)), ((3,), (1,))])
+def test_agreement_rejects_broadcasting(shapes):
+    with pytest.raises(ValueError) as error:
+        compute_agreement_metrics(*(np.ones(shape) for shape in shapes))
+    assert all(str(shape) in str(error.value) for shape in shapes)
+
+
+def test_agreement_empty_and_positive_offset():
+    assert compute_agreement_metrics([np.nan, 1], [1, np.inf]) == {
+        "N": 0, "status": "no_common_support"
+    }
+    real = np.array([0.1, 0.2, 0.3, np.nan])
+    result = compute_agreement_metrics(real, real + 0.1)
+    assert result["status"] == "ok" and result["N"] == 3
+    assert result["mean_bias"] == pytest.approx(0.1)
+    assert result["RMSE"] == pytest.approx(0.1)

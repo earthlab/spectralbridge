@@ -40,6 +40,28 @@ Target products follow the pattern:
 Use the matching ENVI header to interpret band order and wavelengths. Use the
 Parquet sidecar or merged table for tabular analysis.
 
+## Check diagnostic band support
+
+The [offline diagnostic](../api/scientific-analysis.md#minimal-offline-use)
+projects a table of spectra with Gaussian approximations. It shares finite
+wavelengths across rows and integrates intervals up to 8 nm. A missing row
+can therefore remove support for the entire group. The raster workflow above
+uses its registered responses independently.
+
+- **Exploration** — In 2.3.0rc2, `project_neon_to_oli` masks values
+  below `min_support=0.5` with NaN. This requires at least half the modeled
+  response to be covered, a basic screen against tail-only estimates.
+- **Seven-band lesson** — Require at least 0.99 in every band before computing
+  agreement. This limits missing response mass to 1% per band for a synthetic
+  full-grid check. A 385–580 nm grid fails red, NIR and both SWIR bands.
+  Check every required band even if agreement reports some finite pairs.
+- **Raw diagnostics** — In 2.3.0rc2, pass `min_support=0` to inspect
+  positive-mass tails. A zero-mass band stays NaN. No support anywhere raises
+  `ValueError`. The published 2.3.0rc1 wheel requires a manual mask.
+
+Neither cutoff bounds reflectance error. For scientific comparisons, justify
+the coverage requirement for each target band and the intended analysis.
+
 ## Validate against a real Landsat observation
 
 Synthetic target bands test spectral integration; they are not real satellite

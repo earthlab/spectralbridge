@@ -20,6 +20,21 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### 2.3.0rc2 publication
+
+In progress. All 93 focused tests, Ruff, metadata, lock and link checks passed.
+Bound double parameters restored exact agreement across all seven tables on
+DuckDB 1.0.0, 1.5.5, 1.5.6 and 2.0.1. Next run branch CI,
+then publish and validate the exact candidate artifacts. Stable remains deferred.
+
+### First-use review (2026-12-15)
+
+- Status: Complete locally. Owner: Codex. Started: 2026-12-15.
+- Plan: Guard Gaussian projection support, validate paired shapes, improve wheel onboarding and compare DuckDB relation outputs across versions. Retain published RC1 unchanged.
+- Verified visible-only rejection, full-grid control, paired offsets and no-support handling. Both documentation snippets ran against the installed RC1 wheel. Focused tests, Ruff, generated references, doc links and strict MkDocs passed.
+- Compared seven Parquet summaries within each DuckDB version (1.0.0, 1.5.5, 1.5.6, 2.0.1). All matched. For 1.0.0 the original connection method was absent, so the control used fetch_arrow_table. Two plot-range counts varied across versions independently of the change. Both lessons passed with the 2.0.1 extra-copy warning treated as an error.
+- Boundary counts resolved in RC2. The supplied review omitted checks.py, so tests reproduce the described inputs.
+
 ### Publish 2.3.0rc1 (2026-12-15)
 
 - Status: Published and verified. Owner: Codex. Started: 2026-12-15.

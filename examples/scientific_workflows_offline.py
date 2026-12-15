@@ -16,7 +16,7 @@ from spectralbridge.plant_spectral_atlas import (
     harmonize_spectrum,
     run_plant_spectral_atlas,
 )
-from spectralbridge.sensor_pft_transfer import project_neon_to_oli
+from spectralbridge.sensor_pft_transfer import OLI_NAMES, project_neon_to_oli
 from spectralbridge.landsat_agreement import compute_agreement_metrics
 
 
@@ -27,8 +27,13 @@ def run_example(destination: Path) -> dict:
     values = np.full(len(wavelengths), 0.2)
     mapped = harmonize_spectrum(wavelengths, values, wavelengths)
     oli, response_support = project_neon_to_oli(mapped[None, :], wavelengths)
+    valid = (response_support >= 0.99) & np.isfinite(oli[0])
+    if not valid.all():
+        raise ValueError(f"Insufficient support for {np.asarray(OLI_NAMES)[~valid].tolist()}")
     np.testing.assert_allclose(oli, 0.2, atol=1e-12)
     agreement = compute_agreement_metrics(oli[0], oli[0])
+    if agreement["status"] != "ok":
+        raise ValueError(agreement["status"])
     rows = []
     for plant in range(2):
         for pixel in range(3):
@@ -72,6 +77,10 @@ def run_example(destination: Path) -> dict:
         compact_library_outputs=library["compact_outputs"],
         OLI_values=oli[0].tolist(),
         response_support=response_support.tolist(),
+        band_support=[
+            dict(band=name, fraction=float(fraction), valid=bool(usable))
+            for name, fraction, usable in zip(OLI_NAMES, response_support, valid, strict=True)
+        ],
         identity_RMSE=agreement["RMSE"],
     )
 

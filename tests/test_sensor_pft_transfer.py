@@ -159,3 +159,28 @@ def test_end_to_end_paired_inference_and_restart(tmp_path):
     )
     np.testing.assert_allclose(result.OLI_effect, again.OLI_effect)
     assert all(p.stat().st_mtime_ns == v for p, v in mtimes.items())
+
+
+def test_visible_only_projection_rejects_gaussian_tails():
+    w = np.arange(385, 581, 5)
+    y = np.linspace(0.1, 0.4, len(w))[None, :]
+    values, support = project_neon_to_oli(y, w)
+    raw, raw_support = project_neon_to_oli(y, w, min_support=0)
+    np.testing.assert_array_equal(support, raw_support)
+    np.testing.assert_array_equal(np.isfinite(values[0]), [True] * 3 + [False] * 4)
+    assert np.all((support[4:] > 0) & (support[4:] < 1e-90))
+    np.testing.assert_allclose(raw[0, 4:], [0.4000, 0.3997, 0.3954], atol=5e-5)
+    strict, _ = project_neon_to_oli(y, w, min_support=0.99)
+    assert np.isnan(strict[0, 2])
+    assert np.isfinite(strict[0, 0])
+
+
+def test_zero_mass_bands_do_not_discard_supported_bands():
+    w = np.arange(2100, 2301, 5)
+    y = np.full((1, len(w)), 0.2)
+    projected, support = project_neon_to_oli(y, w, min_support=0)
+    assert support[0] == 0 and np.isnan(projected[0, 0])
+    assert projected[0, -1] == pytest.approx(0.2)
+    for bad in (-0.1, 1.1, np.nan):
+        with pytest.raises(ValueError, match="min_support"):
+            project_neon_to_oli(y, w, min_support=bad)

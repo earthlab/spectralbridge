@@ -49,7 +49,7 @@ def test_release_candidate_smoke_checks_current_installation() -> None:
             sys.executable,
             str(REPO_ROOT / "examples" / "release_candidate_smoke.py"),
             "--expected-version",
-            "2.3.0rc1",
+            "2.3.0rc2",
         ],
         cwd=REPO_ROOT,
         check=False,

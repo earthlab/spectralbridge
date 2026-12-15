@@ -1,3 +1,14 @@
+## [2.3.0rc2] – 2026-12-15
+
+- Gaussian OLI diagnostics now mask bands with less than half the modeled
+  response by default. Use `min_support=0` to inspect positive-mass tails.
+  The offline lesson checks 99% support for each required band.
+- Agreement metrics reject unequal input shapes with a descriptive error.
+- The wheel quickstart now runs without example files. Compact spectral-library
+  summaries use DuckDB relations to avoid an extra Arrow copy.
+- Plot diagnostics preserve floating-point bounds so values on a boundary
+  stay inside the range across DuckDB versions.
+
 ## [2.3.0rc1] – 2026-12-15
 
 **Upgrade requirement** — Use Python 3.11.5 or newer. The distribution is
@@ -184,7 +195,7 @@
   least one sensor succeeded (or had a valid preexisting output).
 - Added final site-level completion log: `✅ All requested flightlines processed.`
 
-### Unreleased investigation additions (2026-11-04)
+### [2.3.0rc2] – 2026-12-15 investigation additions (2026-11-04)
 
 - Add opt-in spatial BRDF fitting masks and cluster uncertainty, with restart
   identity and explicit experimental provenance.

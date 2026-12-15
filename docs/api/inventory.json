@@ -2233,7 +2233,7 @@
         {
           "annotation": null,
           "name": "__version__",
-          "value": "'2.3.0rc1'"
+          "value": "'2.3.0rc2'"
         }
       ],
       "declared_exports": [
@@ -2344,7 +2344,7 @@
         }
       ],
       "path": "src/spectralbridge/__init__.py",
-      "sha256": "e2b659adca27ed6e2c04f35cbe910ac924d59e8a0f71ec575d6e8daac8d9bfb6"
+      "sha256": "ca4b6302fdc5e1f30e6998baf3d7d53b19ba3ae28033ae9a9dbaf24f8383f67d"
     },
     {
       "area": "utilities",
@@ -6719,7 +6719,7 @@
         }
       ],
       "path": "src/spectralbridge/bulk/analyses/spectral_library.py",
-      "sha256": "ebae6c8b7825bb93b7cc335ce35082d5713f11c8ccaf602b5e0b0423650703a4"
+      "sha256": "a5bb61ef492f148d7b6ba340aadf8eefe229c55c6c957ee059f52a76b85dd5fe"
     },
     {
       "area": "bulk",
@@ -30619,7 +30619,7 @@
           "docs_references": [
             "docs/api/scientific-analysis.md"
           ],
-          "docstring": "Summarize paired scalar reflectance observations in their supplied units.\n\nArgs:\n    real (array-like): Reference reflectance values.\n    synthetic (array-like): Same-shape modeled reflectance values.\n\nReturns:\n    dict: Finite-pair N/status, bias (synthetic minus real), MAE, RMSE,\n        IQR-normalized RMSE, correlations, identity/Deming fits and residual\n        diagnostics. Undefined sparse/constant statistics are NaN. No clipping\n        or unit conversion occurs; bias/MAE/RMSE retain reflectance units.\n\nRaises:\n    ValueError: Inputs cannot be broadcast/aligned for pairwise evaluation.\n\nCorrelation is not radiometric agreement. This function supplies no\npopulation uncertainty; spatial-block intervals are added by the workflow.",
+          "docstring": "Summarize paired scalar reflectance observations in their supplied units.\n\nArgs:\n    real (array-like): Reference reflectance values.\n    synthetic (array-like): Same-shape modeled reflectance values.\n\nReturns:\n    dict: Always includes N and status. With no finite pairs, returns only\n        N=0 and status=\"no_common_support\". Otherwise status=\"ok\" and\n        metrics include mean_bias (synthetic minus real), MAE, RMSE,\n        IQR-normalized RMSE, correlations, identity/Deming fits and residual\n        diagnostics. Undefined sparse/constant statistics are NaN. No clipping\n        or unit conversion occurs; bias/MAE/RMSE retain reflectance units.\n\nRaises:\n    ValueError: The two input shapes differ. Broadcasting is not supported.\n\nCorrelation is not radiometric agreement. This function supplies no\npopulation uncertainty; spatial-block intervals are added by the workflow.",
           "examples": [
             "examples/scientific_workflows_offline.py"
           ],
@@ -30656,7 +30656,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 180,
+          "line": 186,
           "methods": [],
           "name": "spatial_bootstrap_indices",
           "parameters": [
@@ -30705,7 +30705,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 205,
+          "line": 211,
           "methods": [],
           "name": "_axis_weights",
           "parameters": [
@@ -30736,7 +30736,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 224,
+          "line": 230,
           "methods": [],
           "name": "_source_scale",
           "parameters": [
@@ -30769,7 +30769,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 241,
+          "line": 247,
           "methods": [],
           "name": "aggregate_to_landsat_grid",
           "parameters": [
@@ -30818,7 +30818,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 403,
+          "line": 409,
           "methods": [],
           "name": "_aggregate_cross_crs",
           "parameters": [
@@ -30848,7 +30848,7 @@
         }
       ],
       "path": "src/spectralbridge/landsat_agreement.py",
-      "sha256": "e4b40f0a9ba05a5a6315d74599400b64ba369fd505afa1bc969c2f24b930dd91"
+      "sha256": "1f282aa4d394650d9be4c3c1ee0c3276273d5f9d77ecd83fd7d09b80f6d6ee6f"
     },
     {
       "area": "analysis",
@@ -60232,7 +60232,7 @@
           "docs_references": [
             "docs/api/scientific-analysis.md"
           ],
-          "docstring": "Diagnostically project common-support NEON curves to seven OLI channels.\n\nArgs:\n    values (array-like): Stored reflectance, shape (N, B).\n    wavelengths (array-like): Increasing finite native coordinates (B,), nm.\n\nReturns:\n    tuple[numpy.ndarray, numpy.ndarray]: Projected values (N, 7), in input\n        units, and Gaussian response-mass fractions (7,). Order is coastal,\n        blue, green, red, NIR, SWIR1, SWIR2. Packaged centers/FWHMs define the\n        Gaussian approximation; these are not independent Landsat observations.\n\nRaises:\n    ValueError: Invalid grid/dimensions or no supported response mass.\n\nUses columns finite across all supplied observations and local quadrature\nonly across adjacent intervals <=8 nm. No interpolation across atmospheric\ngaps. Caller must omit excluded regions before this diagnostic. Applied\nafter medians, it need not equal a product convolved before medians.",
+          "docstring": "Diagnostically project common-support NEON curves to seven OLI channels.\n\nArgs:\n    values (array-like): Stored reflectance, shape (N, B).\n    wavelengths (array-like): Increasing finite native coordinates (B,), nm.\n    min_support (float): Minimum fraction of each Gaussian response required\n        in [0, 1]. The default rejects bands missing more than half their\n        response. Use 0 only to inspect raw positive-mass diagnostics.\n\nReturns:\n    tuple[numpy.ndarray, numpy.ndarray]: Projected values (N, 7), in input\n        units, and Gaussian response-mass fractions (7,). Values below the\n        support threshold or with zero mass are NaN. Order is coastal,\n        blue, green, red, NIR, SWIR1, SWIR2. Packaged centers/FWHMs define the\n        Gaussian approximation; these are not independent Landsat observations.\n\nRaises:\n    ValueError: Invalid threshold, grid, dimensions or no response in any band.\n\nUses columns finite across all supplied observations and local quadrature\nonly across adjacent intervals <=8 nm. No interpolation across atmospheric\ngaps. Caller must omit excluded regions before this diagnostic. Applied\nafter medians, it need not equal a product convolved before medians.",
           "examples": [
             "examples/brdf_benefit_aop.py",
             "examples/scientific_workflows_offline.py"
@@ -60254,10 +60254,16 @@
               "default": null,
               "kind": "positional-or-keyword",
               "name": "wavelengths"
+            },
+            {
+              "annotation": "float",
+              "default": "0.5",
+              "kind": "keyword-only",
+              "name": "min_support"
             }
           ],
           "path": "spectralbridge.sensor_pft_transfer.project_neon_to_oli",
-          "signature": "project_neon_to_oli(values, wavelengths) -> tuple[np.ndarray, np.ndarray]",
+          "signature": "project_neon_to_oli(values, wavelengths, *, min_support: float=0.5) -> tuple[np.ndarray, np.ndarray]",
           "summary": "Diagnostically project common-support NEON curves to seven OLI channels.",
           "summary_basis": "source docstring"
         },
@@ -60272,7 +60278,7 @@
           ],
           "exports": [],
           "kind": "function",
-          "line": 177,
+          "line": 190,
           "methods": [],
           "name": "_prepare",
           "parameters": [
@@ -60307,7 +60313,7 @@
           ],
           "exports": [],
           "kind": "function",
-          "line": 247,
+          "line": 260,
           "methods": [],
           "name": "run_sensor_pft_transfer",
           "parameters": [
@@ -60359,7 +60365,7 @@
           ],
           "exports": [],
           "kind": "function",
-          "line": 665,
+          "line": 681,
           "methods": [],
           "name": "_correlations",
           "parameters": [
@@ -60396,7 +60402,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 709,
+          "line": 725,
           "methods": [],
           "name": "_cos",
           "parameters": [
@@ -60427,7 +60433,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 713,
+          "line": 729,
           "methods": [],
           "name": "_cross_site",
           "parameters": [
@@ -60457,7 +60463,7 @@
         }
       ],
       "path": "src/spectralbridge/sensor_pft_transfer.py",
-      "sha256": "6210796fa19b01a989901d153dba0ee0e4f69c179d26f90f08c04ac0514a1424"
+      "sha256": "b063d6eac6af2d2c4edd3af3833e14c075bb9db791131844112186639bba82ad"
     },
     {
       "area": "utilities",

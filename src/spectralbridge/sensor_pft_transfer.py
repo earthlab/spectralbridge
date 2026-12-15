@@ -131,27 +131,35 @@ def bootstrap_contrasts(values, labels, blocks, multiplicities, integration_weig
     return effect, delta
 
 
-def project_neon_to_oli(values, wavelengths) -> tuple[np.ndarray, np.ndarray]:
+def project_neon_to_oli(
+    values, wavelengths, *, min_support: float = 0.5
+) -> tuple[np.ndarray, np.ndarray]:
     """Diagnostically project common-support NEON curves to seven OLI channels.
 
     Args:
         values (array-like): Stored reflectance, shape (N, B).
         wavelengths (array-like): Increasing finite native coordinates (B,), nm.
+        min_support (float): Minimum fraction of each Gaussian response required
+            in [0, 1]. The default rejects bands missing more than half their
+            response. Use 0 only to inspect raw positive-mass diagnostics.
 
     Returns:
         tuple[numpy.ndarray, numpy.ndarray]: Projected values (N, 7), in input
-            units, and Gaussian response-mass fractions (7,). Order is coastal,
+            units, and Gaussian response-mass fractions (7,). Values below the
+            support threshold or with zero mass are NaN. Order is coastal,
             blue, green, red, NIR, SWIR1, SWIR2. Packaged centers/FWHMs define the
             Gaussian approximation; these are not independent Landsat observations.
 
     Raises:
-        ValueError: Invalid grid/dimensions or no supported response mass.
+        ValueError: Invalid threshold, grid, dimensions or no response in any band.
 
     Uses columns finite across all supplied observations and local quadrature
     only across adjacent intervals <=8 nm. No interpolation across atmospheric
     gaps. Caller must omit excluded regions before this diagnostic. Applied
     after medians, it need not equal a product convolved before medians.
     """
+    if not 0 <= min_support <= 1:
+        raise ValueError("min_support must be between 0 and 1")
     y = np.asarray(values, float)
     w = np.asarray(wavelengths, float)
     if y.ndim != 2 or w.ndim != 1 or y.shape[1] != len(w) or len(w) < 2 or not np.isfinite(w).all() or np.any(np.diff(w) <= 0):
@@ -169,9 +177,14 @@ def project_neon_to_oli(values, wavelengths) -> tuple[np.ndarray, np.ndarray]:
     )
     mass = (responses * lengths[:, None]).sum(0)
     full = OLI_WIDTHS / 2.354820045 * np.sqrt(2 * np.pi)
-    if np.any(mass <= 0):
+    if not np.any(mass > 0):
         raise ValueError("No supported NEON response mass")
-    return y @ (responses * lengths[:, None] / mass), mass / full
+    support = mass / full
+    usable = (mass > 0) & (support >= min_support)
+    projected = np.full((len(y), len(mass)), np.nan)
+    weights = responses[:, usable] * lengths[:, None] / mass[usable]
+    projected[:, usable] = y @ weights
+    return projected, support
 
 
 def _prepare(source, root):
@@ -477,6 +490,9 @@ def run_sensor_pft_transfer(source, output, *, config=None, bootstraps=499, mini
                             [float(c.split("_wl")[1][:-2]) for c in columns["corr"]]
                         ),
                     )
+                    if not np.isfinite(projection).all():
+                        missing = np.asarray(OLI_NAMES)[~np.isfinite(projection).all(axis=0)]
+                        raise ValueError(f"Insufficient OLI projection support for {key}: {missing.tolist()}")
                     x = _center(z[:, None], blocks).ravel()
                     yc = _center(projection, blocks)
                     scale = np.sqrt(np.sum(yc**2, axis=0) / (len(ix) - len(mixed)))

@@ -1,11 +1,11 @@
 {
   "ai_systems": {
     "Cursor Agent": 40,
-    "OpenAI Codex": 500
+    "OpenAI Codex": 502
   },
   "branches": {
     "$(git branch --show-current 2>/dev/null || echo unknown)": 1,
-    "main": 528,
+    "main": 530,
     "unknown": 7,
     "work": 4
   },
@@ -17,16 +17,16 @@
     "tool_mentions": {
       "Browser / Playwright": 11,
       "Docker / containers": 4,
-      "Git / GitHub": 47,
+      "Git / GitHub": 48,
       "Lean / Lake": 1,
       "MkDocs": 15,
       "Notebooks / Jupyter": 70,
-      "Python": 49,
+      "Python": 50,
       "Ruff": 18,
       "pytest": 33
     },
     "validation_mentions": {
-      "Artifact / installation checks": 17,
+      "Artifact / installation checks": 18,
       "Documentation / link builds": 17,
       "Formal verification": 4,
       "Human review / approval": 10,
@@ -36,11 +36,11 @@
       "Visual inspection": 53
     },
     "workflow_mentions": {
-      "Audit / investigation": 107,
-      "Documentation / reporting": 121,
-      "Implementation / refactoring": 114,
+      "Audit / investigation": 108,
+      "Documentation / reporting": 122,
+      "Implementation / refactoring": 115,
       "Reproducibility / provenance": 68,
-      "Scientific analysis / figures": 205
+      "Scientific analysis / figures": 206
     }
   },
   "method": {
@@ -176,23 +176,23 @@
   "models": {
     "GPT-5": 36,
     "GPT-5 family (exact deployment identifier not exposed)": 7,
-    "GPT-6": 37,
+    "GPT-6": 39,
     "Not recorded": 460
   },
   "primary_intents": {
     "Audit or investigation": 52,
     "Execution or verification": 92,
-    "Implementation or modification": 232,
-    "Other or mixed": 164
+    "Implementation or modification": 233,
+    "Other or mixed": 165
   },
   "primary_topics": {
     "Data and metadata handling": 50,
     "Documentation and website": 27,
     "Drone and UAS workflow": 39,
     "Other": 105,
-    "Publication, packaging, release, and governance": 43,
+    "Publication, packaging, release, and governance": 44,
     "QA and visualization": 94,
-    "Scientific pipeline and corrections": 112,
+    "Scientific pipeline and corrections": 113,
     "Testing and CI": 70
   },
   "prompts_by_month": {
@@ -204,24 +204,24 @@
     "2026-09": 49,
     "2026-10": 86,
     "2026-11": 115,
-    "2026-12": 78
+    "2026-12": 80
   },
   "schema_version": 2,
   "source": {
     "data_through": "2026-12-15",
     "path": "PROMPT_LOG.md",
-    "sha256": "b3abe17c8fbb3b2dec96effc04144b8e386958cf190f182c787cbca690c57b54"
+    "sha256": "b7703c3f1d453f84342b238f7f6e053b866b8025ff0cc8111471b07d4ec68440"
   },
   "summary": {
-    "entries_with_recorded_model": 80,
+    "entries_with_recorded_model": 82,
     "first_prompt_date": "2026-03-21",
     "last_prompt_date": "2026-12-15",
     "maximum_prompt_words": 9193,
-    "mean_prompt_words": 363.9,
+    "mean_prompt_words": 364.1,
     "median_prompt_words": 29.0,
     "minimum_prompt_words": 1,
-    "model_metadata_coverage_pct": 14.8,
-    "prompt_count": 540,
-    "total_prompt_words": 196529
+    "model_metadata_coverage_pct": 15.1,
+    "prompt_count": 542,
+    "total_prompt_words": 197323
   }
 }

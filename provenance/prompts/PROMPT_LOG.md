@@ -56734,3 +56734,53 @@ Model: GPT-6
 ```text
 do next step
 ```
+
+## 2026-12-15 - First-use review fixes
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+# SpectralBridge 2.3.0rc1 | First-use review, 15 December 2026
+
+**Offline onboarding passed with friction. Add a band-support check before encouraging unsupervised use of the projection example.** This is a public-interface test on invented data. It establishes no accuracy against real sensors.
+
+## First session
+
+I followed the [README](https://github.com/earthlab/spectralbridge#install-and-verify), [beginner guide](https://earthlab.github.io/spectralbridge/getting-started/), [harmonization guide](https://earthlab.github.io/spectralbridge/vignettes/sensor-harmonization/) and [analysis example](https://earthlab.github.io/spectralbridge/api/scientific-analysis/). The distribution/import distinction and explanation of synthetic observations helped. On macOS 26.7.3 arm64 I chose a fresh uv environment with Python 3.12.8 and pip 26.3.1, within the stated CI range.
+
+```sh
+python -m pip install earthlab-spectralbridge==2.3.0rc1
+python -m pip check
+python -c "import spectralbridge; print(spectralbridge.__version__)"
+```
+
+Installation succeeded, requirements checked cleanly and the import reported 2.3.0rc1. The environment occupied about 1 GiB. My first checks overlapped installation and produced premature import errors. The two runs also competed for the same lesson folder. The refusal to overwrite it was helpful. See [early run](first.log) and [post-install run](retry.log). The latter is authoritative.
+
+The README clearly labels checkout instructions. After installing from PyPI I still wanted the same quick success. Running the example path in a clean directory failed because there was no examples folder. I downloaded the public [first lesson](https://github.com/earthlab/spectralbridge/blob/main/examples/first_example.py) and [offline workflow](https://github.com/earthlab/spectralbridge/blob/main/examples/scientific_workflows_offline.py) from main separately and ran them against the installed wheel. These links can change.
+
+- Preflight found six valid spectra, two species and three wavelengths. The separate workflow counted six pixels and two independent plants, wrote JSON and produced seven readable Parquet summaries. I reopened all seven with PyArrow. The extreme spectra table was empty.
+- The published analysis snippet passed its self-comparison assertion. Pipeline CLI help worked. No editable installation, optional analytics extra, real flightline, drone processing, credentialed service or external scientific data was tested.
+
+## Developer priorities
+
+1. **Guard projections with negligible support.** In [checks.py](checks.py), run the partial slope case with 40 samples from 385 to 580 nm in 5 nm steps, increasing from 0.1 to 0.4. The returned NIR, SWIR1 and SWIR2 values are 0.4000, 0.3997 and 0.3954 despite response fractions near 1e-123, 6e-180 and 4e-93. These are normalized Gaussian tails. The diagnostic returns support as documented, yet the guide uses the values without checking it. A beginner can mistake them for usable estimates. Show band names, fractions and a validity mask together. Document a justified minimum for each intended use, warn or mask negligible support by default and retain raw diagnostics by explicit option. Test that visible-only input cannot silently pass infrared QA. Keep the full-grid constant test as a control.
+2. **Make agreement failures predictable.** Pairing shapes (3,1) and (3,) or lengths 3 and 1 raised a NumPy boolean indexing error. Validate equal shapes first and include both shapes in a ValueError. With no finite pairs the function correctly reports N=0 and no_common_support but omits RMSE. My first formatter raised KeyError. Show a status check before indexing metrics and specify which keys are guaranteed. Add a known offset to the tutorial so it tests bias direction as well as identity.
+3. **Give wheel users a self-contained first run.** Put a copyable, no-file example beside the pip command with expected output, or ship a module runnable with Python. Show the release-pinned analytics extra alongside the editable variant. Explain that reruns need a fresh lesson directory.
+4. **Clean up the first lesson.** With DuckDB 2.0.1 I saw one Arrow extra-copy warning during preflight and four during the longer workflow. The warning suggests a database change outside the beginner's control. Test the relation-based Arrow conversion suggested by DuckDB against supported versions and compare summary outputs before switching.
+
+## Controls and reproduction
+
+Run `python checks.py` in the environment above and compare [results](results.txt). The script prints observations including expected exceptions. Linear interpolation preserved negative reflectance, avoided extrapolation and respected missing samples, a 10 nm gap and the atmospheric mask. Descending grids were rejected. A constant 0.2 spectrum spanning all bands returned seven 0.2 values. Three finite pairs offset by +0.1 yielded bias +0.1 and RMSE 0.1. A fully missing row removed shared support as the docstring describes.
+
+[Initial results](initial-results.txt) preserve the formatter failure. [Environment](environment.txt) lists frozen dependencies. [Session commands](run.sh) record the original working-directory assumptions, including the unavailable checkout path and the analysis snippet saved as scientific-analysis0.txt. Use checks.py for standalone reproduction. The exploration and final SHA-256 lists preserve the two stages.
+```
+
+## 2026-12-15 - Publish the second release candidate
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+do it
+```
