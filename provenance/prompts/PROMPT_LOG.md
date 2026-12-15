@@ -56626,3 +56626,12 @@ Model: Not recorded
 ```text
 I would add more space between A and B, and include the units in the reflectance difference legend. It’s looking great, even thought the very high reflectance in the NIR is bothering me a little. I would expect something between 40-60% reflectance. What is making me less anxious about this is that these high values are also presented in the HLS data - which we didn’t processed. 
 ```
+
+## 2026-12-15 - Figure 4 wavelengths and unit interval
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+let's make the x axis labels the wavelengths instead of bands. the y axix doesn't need to be mulitplied by 10K, we can keep it 0-1. 
+```

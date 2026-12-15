@@ -62,3 +62,37 @@ def test_nir_is_normalized_per_pixel_not_physical_percent(module):
     assert result.physical_nir_median == .5
     assert result.normalized_nir_median == pytest.approx((.5/.9+.5/4.5)/2)
     assert result.normalized_nir_median != pytest.approx(.5/frame[[f"B{i}" for i in range(1,6)]].sum(axis=1).median())
+
+
+def test_wavelength_labels_and_unit_interval_preserve_data(module):
+    import page_width_pft_figure as renderer
+    summary = {}
+    for name in renderer.SENSORS:
+        median = pd.DataFrame(.25, index=renderer.CATEGORIES, columns=renderer.BANDS)
+        summary[name] = SimpleNamespace(median=median, q25=median-.01, q75=median+.01,
+            count=pd.Series(123456, index=renderer.CATEGORIES))
+    fig = renderer.make_page_figure(summary, pixel_pooled=True, section_gap_inches=.55,
+                                    difference_units=True, wavelength_labels=True)
+    try:
+        spectra = [ax for ax in fig.axes if len(ax.lines)>=3 and not ax.images]
+        assert len(spectra)==8
+        for ax in spectra:
+            assert ax.get_ylim()==(0,1)
+            assert all(t.get_text() in ["443","482","561","655","865","1609","2201"] for t in ax.get_xticklabels())
+            for line in ax.lines:
+                np.testing.assert_allclose(line.get_ydata(), .25)
+        assert "10,000" not in fig.axes[-1].get_xlabel()
+        assert "unitless normalized reflectance" in fig.axes[-1].get_xlabel()
+        assert any(t.get_text()=="Wavelength (nm)" for t in fig.texts)
+        renderer_=fig.canvas.get_renderer()
+        for axes_group, legend in [(spectra[:5], fig.legends[0]), (spectra[5:], fig.legends[1])]:
+            for ax in axes_group:
+                assert min(t.get_window_extent(renderer_).y0 for t in ax.get_xticklabels()) > legend.get_window_extent(renderer_).y1
+        for t in fig.findobj(Text):
+            if t.get_visible() and t.get_text().strip():
+                b=t.get_window_extent(renderer_)
+                assert t.get_fontsize()>=11
+                assert b.x0>=-1 and b.x1<=fig.bbox.width+1
+                assert b.y0>=-1 and b.y1<=fig.bbox.height+1
+    finally:
+        plt.close(fig)

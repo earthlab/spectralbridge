@@ -30,7 +30,7 @@ PAGE_HEIGHT = 9.5
 MIN_FONT = 11
 
 
-def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, difference_units=False):
+def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, difference_units=False, wavelength_labels=False):
     """Use physical-inch geometry so font sizes survive full-width placement."""
     plt.rcParams.update(
         {
@@ -48,6 +48,7 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
         raise ValueError("Section gap must be finite and nonnegative")
     footer = .55 if difference_units else 0.0
     page_height = PAGE_HEIGHT + section_gap_inches + footer
+    display_scale = 1.0 if wavelength_labels else DISPLAY_SCALE
     fig = plt.figure(figsize=(PAGE_WIDTH, page_height), facecolor="white")
 
     def y_position(y):
@@ -95,12 +96,16 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
         fig.add_artist(box)
 
     def spectral_axis(ax, first, sparse=False):
-        ax.set(xlim=(-0.5, 6.5), ylim=(0, DISPLAY_SCALE))
+        ax.set(xlim=(-0.5, 6.5), ylim=(0, display_scale))
         positions = [0, 2, 4, 6] if sparse else list(range(7))
-        ax.set_xticks(positions, [BANDS[i] for i in positions])
+        labels = ["443", "482", "561", "655", "865", "1609", "2201"] if wavelength_labels else BANDS
+        ax.set_xticks(positions, [labels[i] for i in positions], rotation=60 if wavelength_labels else 0)
+        if wavelength_labels:
+            for label in ax.get_xticklabels():
+                label.set_ha("right")
         if sparse:
             ax.set_xticks([1, 3, 5], minor=True)
-        ax.set_yticks(np.arange(0, DISPLAY_SCALE + 1, 1000))
+        ax.set_yticks(np.linspace(0, display_scale, 11))
         ax.tick_params(
             labelleft=first, labelsize=MIN_FONT, length=2, pad=3, colors="#526270"
         )
@@ -110,7 +115,8 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
         ax.set_axisbelow(True)
         if first:
             ax.set_ylabel(
-                ("B1-B5 sum-normalized\nreflectance (×10,000)" if difference_units else
+                ("Sum-normalized\nreflectance" if wavelength_labels else
+                 "B1-B5 sum-normalized\nreflectance (×10,000)" if difference_units else
                  "Normalized reflectance\n(×10,000)"),
                 labelpad=5,
                 fontweight="normal",
@@ -121,8 +127,8 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
         x = np.arange(7)
         ax.fill_between(
             x,
-            item.q25.loc[category].to_numpy(float) * DISPLAY_SCALE,
-            item.q75.loc[category].to_numpy(float) * DISPLAY_SCALE,
+            item.q25.loc[category].to_numpy(float) * display_scale,
+            item.q75.loc[category].to_numpy(float) * display_scale,
             color=color,
             alpha=0.15,
             lw=0,
@@ -130,7 +136,7 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
         )
         ax.plot(
             x,
-            item.median.loc[category].to_numpy(float) * DISPLAY_SCALE,
+            item.median.loc[category].to_numpy(float) * display_scale,
             color=color,
             lw=LINE_WIDTH,
             marker="o",
@@ -138,12 +144,12 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
             zorder=3 + depth,
         )
 
-    gap = sensor_gaps(summary) * DISPLAY_SCALE
+    gap = sensor_gaps(summary) * display_scale
     within = {
-        name: category_gaps(item) * DISPLAY_SCALE for name, item in summary.items()
+        name: category_gaps(item) * display_scale for name, item in summary.items()
     }
     maximum = max(np.nanmax(gap), *(np.nanmax(v) for v in within.values()))
-    step = 0.05 * DISPLAY_SCALE
+    step = 0.05 * display_scale
     norm = Normalize(0, max(step, step * np.ceil(maximum / step)))
     cmap = LinearSegmentedColormap.from_list(
         "sensor_gap", ["#F1F6FB", "#91B6D0", "#24476B"]
@@ -230,7 +236,7 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
                 count_box(x + a_width / 2, y, [value], [color], f"A:{category}:{y}")
         else:
             count_box(x + a_width / 2, 5.55, n, list(SENSORS.values()), "A:" + category)
-        ax = axes(x, 6.94, a_width, 1.80)
+        ax = axes(x, 7.15 if wavelength_labels else 6.94, a_width, 1.80)
         for order, (name, color) in enumerate(SENSORS.items()):
             curve(ax, summary[name], category, color, depth=len(SENSORS) - order)
         spectral_axis(ax, i == 0, sparse=True)
@@ -304,7 +310,7 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
             )
             text(x + b_width / 2, 0.47, "pixels" if i == 0 else "polygons",
                  ha="center", va="center", color="#66747e")
-        ax = axes(x, 2.50, b_width, 1.80)
+        ax = axes(x, 2.76 if wavelength_labels else 2.50, b_width, 1.80)
         for order, (category, color) in enumerate(COLORS.items()):
             curve(ax, item, category, color, depth=len(COLORS) - order)
         spectral_axis(ax, i == 0)
@@ -318,8 +324,11 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
     bar.ax.tick_params(labelsize=MIN_FONT, length=2, pad=3)
     bar.outline.set_visible(False)
     if difference_units:
-        bar.set_label("Absolute median difference\n(unitless normalized reflectance ×10,000)",
+        bar.set_label("Absolute median difference\n(unitless normalized reflectance)" if wavelength_labels else
+                      "Absolute median difference\n(unitless normalized reflectance ×10,000)",
                       fontsize=MIN_FONT, labelpad=5, color="#526270")
+    if wavelength_labels:
+        text(PAGE_WIDTH/2, .49, "Wavelength (nm)", ha="center", va="center", color="#526270")
     fig.canvas.draw()
     # Cover text created lazily by Matplotlib, including offsets/tick labels.
     for item in fig.findobj(Text):
@@ -328,9 +337,10 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
     return fig
 
 
-def draw_page_width(summary, output, *, pixel_pooled=False, section_gap_inches=0.0, difference_units=False):
+def draw_page_width(summary, output, *, pixel_pooled=False, section_gap_inches=0.0, difference_units=False, wavelength_labels=False):
     fig = make_page_figure(summary, pixel_pooled=pixel_pooled,
-                           section_gap_inches=section_gap_inches, difference_units=difference_units)
+                           section_gap_inches=section_gap_inches, difference_units=difference_units,
+                           wavelength_labels=wavelength_labels)
     # Deliberately avoid tight cropping: the PDF must remain exactly 7.2 inches wide.
     for ext in ["pdf", "png", "svg"]:
         fig.savefig(output / f"figure_4_pft_spectra.{ext}", dpi=300)

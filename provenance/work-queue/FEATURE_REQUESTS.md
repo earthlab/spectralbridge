@@ -20,6 +20,13 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Figure 4 wavelengths and unit interval (2026-12-15)
+
+- Status: Complete; Owner: Codex; verified 2026-12-15; user-directed.
+- Delivered: `output/pdf/figure4_wavelengths_20261215/` contains both brightness-variant PNG/PDF/SVG with nominal channel-center wavelength labels (nm), 0–1 normalized reflectance, unscaled difference colorbar, retained A/B spacing and updated captions/interpretation. Equal channel positions retained; no spectral interpolation or change of band definitions.
+- Verification: Eight focused tests, Ruff and docs links pass; both PDFs rendered and inspected, minimum 11 pt. Tick labels separated from legends; all frozen pixel medians/IQR/counts unchanged; manifests refreshed.
+- Next: User review; SI inference and source calibration unchanged.
+
 ### Figure 4 spacing, difference units and NIR interpretation (2026-12-14)
 
 - Status: Complete; Owner: Codex; verified 2026-12-14; user-directed.
