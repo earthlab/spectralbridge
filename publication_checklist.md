@@ -15,8 +15,11 @@
   for `earthlab-spectralbridge`, owner `earthlab`, repository `spectralbridge`,
   workflow `release.yml`, environment `pypi`. PyPI confirmed registration and displayed the matching repository, workflow and environment.
 - [x] GitHub Actions settings allow all actions and reusable workflows with read/write workflow permissions.
-- [ ] Rerun release gates against
-  the final revision. The tag `v2.3.0rc1` was absent at review time.
+- [x] All [release jobs](https://github.com/earthlab/spectralbridge/actions/runs/49656966687)
+  passed for [v2.3.0rc1](https://github.com/earthlab/spectralbridge/releases/tag/v2.3.0rc1)
+  at `34a82850`. Both [PyPI files](https://pypi.org/project/earthlab-spectralbridge/2.3.0rc1/#files)
+  matched the GitHub checksums. A clean Python 3.12 installation passed `pip check`
+  and imported version `2.3.0rc1`. Use the published files for independent testing.
 
 ## Previous editorial status (2026-10-19)
 

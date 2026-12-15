@@ -1,4 +1,4 @@
-## [2.3.0rc1] – Unreleased
+## [2.3.0rc1] – 2026-12-15
 
 **Upgrade requirement** — Use Python 3.11.5 or newer. The distribution is
 `earthlab-spectralbridge`. Continue to use `import spectralbridge` in Python.

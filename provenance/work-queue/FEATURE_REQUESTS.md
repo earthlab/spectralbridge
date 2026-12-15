@@ -22,9 +22,10 @@ left incomplete so the next agent can resume immediately.
 
 ### Publish 2.3.0rc1 (2026-12-15)
 
-- Status: Preparing for branch CI. Owner: Codex. Started: 2026-12-15.
+- Status: Published and verified. Owner: Codex. Started: 2026-12-15.
 - Plan: Include the Landsat dependencies used during test collection, verify the preparation commit and run branch CI before tagging. Monitor GitHub and PyPI, and compare published hashes.
-- Next: Tag the tested commit only after all preparation checks pass. Keep the Linux release artifacts together through validation and publication.
+- Results: Branch CI and docs passed on 34a82850. All nine jobs in [the release run](https://github.com/earthlab/spectralbridge/actions/runs/49656966687) passed. Confirmed GitHub prerelease status and matching PyPI downloads, GitHub assets and SHA256SUMS. Fresh Python 3.12 PyPI installation, pip check and version import passed.
+- Next: Collect independent tester feedback before deciding on a stable release. No stable release authorized.
 
 ### Release notes and publishing configuration (2026-12-15)
 

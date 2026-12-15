@@ -20,6 +20,9 @@ agreement with independent sensor observations or field fractional cover.
 The distribution is **`earthlab-spectralbridge`**; the Python import is
 **`spectralbridge`**. Requires Python 3.11.5 or newer. Release CI targets Python 3.11 and 3.12.
 
+To try the [2.3.0rc1 prerelease](https://pypi.org/project/earthlab-spectralbridge/2.3.0rc1/)
+in a virtual environment, run `python -m pip install earthlab-spectralbridge==2.3.0rc1`.
+
 These commands install the checked-out source and run an offline lesson. Use a
 virtual environment so this installation stays separate from other projects:
 
