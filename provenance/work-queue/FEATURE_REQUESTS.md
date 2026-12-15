@@ -24,7 +24,7 @@ left incomplete so the next agent can resume immediately.
 
 In progress. All 93 focused tests, Ruff, metadata, lock and link checks passed.
 Bound double parameters restored exact agreement across all seven tables on
-DuckDB 1.0.0, 1.5.5, 1.5.6 and 2.0.1. Next run branch CI,
+DuckDB 1.0.0, 1.5.5, 1.5.6 and 2.0.1. Branch CI caught a checksum-protected test. Move new checks into a separate module and rerun CI,
 then publish and validate the exact candidate artifacts. Stable remains deferred.
 
 ### First-use review (2026-12-15)
