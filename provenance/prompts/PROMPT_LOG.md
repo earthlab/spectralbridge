@@ -56784,3 +56784,12 @@ Model: GPT-6
 ```text
 do it
 ```
+
+## 2026-12-15 - Branch cleanup and public release documentation
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+can you clean up any unnecessary branches? and make sure the readme and website are up to date?
+```

@@ -1,20 +1,19 @@
 # DOI and Zenodo status
 
-Review date: 2026-10-19
+Release status reviewed 2026-12-15
 
 ## Current repository versus archived release
 
-The repository metadata identifies **2.3.0rc1**. This is a release-candidate
-identity, not proof of a published tag, PyPI release or current Zenodo archive.
-A matching SpectralBridge release DOI has not been confirmed in this audit.
-`CITATION.cff` remains provisional pending author approval. Public API checks
-on this date found only GitHub releases `0.1` and `v1.0.0`, and PyPI returned
-404 for `earthlab-spectralbridge`; no current candidate publication was verified.
+SpectralBridge **2.3.0rc2** is a prerelease on
+[GitHub](https://github.com/earthlab/spectralbridge/releases/tag/v2.3.0rc2)
+and [PyPI](https://pypi.org/project/earthlab-spectralbridge/2.3.0rc2/). A matching
+Zenodo DOI remains unconfirmed. `CITATION.cff` remains provisional pending
+author approval.
 
 The historical pre-rename archive is
 [`earthlab/cross-sensor-cal: Version 1`, DOI 10.5281/zenodo.11167877](https://zenodo.org/records/11167877),
 published 2024-05-09. Cite it for that archived release; do not present it as the
-DOI for SpectralBridge 2.3.0rc1. The current README does not display a DOI badge.
+DOI for SpectralBridge 2.3.0rc2. The current README does not display a DOI badge.
 
 ## Maintainer verification before publication
 

@@ -8,20 +8,27 @@ background, credentials or real data are required.
 If the terms are new, read [why sensors see the same landscape
 differently](concepts/measurements.md) first.
 
-## Already installed from PyPI?
+## Install the PyPI prerelease
 
-After `python -m pip install earthlab-spectralbridge==2.3.0rc2` finishes, run
-the [no-file check](https://github.com/earthlab/spectralbridge#install-and-verify).
+Use Python 3.11.5 or newer in a fresh [virtual environment](env.md).
+The release tests cover Python 3.11.5, the latest 3.11 and 3.12.
+
+```bash
+python -m pip install earthlab-spectralbridge==2.3.0rc2
+python -c "import spectralbridge; print(spectralbridge.__version__)"
+```
+
+Expect `2.3.0rc2`. Try the [no-file check](https://github.com/earthlab/spectralbridge#install-and-verify)
+before downloading examples.
 For numerical analytics, use `python -m pip install 'earthlab-spectralbridge[analytics]==2.3.0rc2'`.
 The commands below assume a source checkout. To keep using the installed
 wheel, download the matching [first lesson](https://github.com/earthlab/spectralbridge/blob/v2.3.0rc2/examples/first_example.py)
 and [offline workflow](https://github.com/earthlab/spectralbridge/blob/v2.3.0rc2/examples/scientific_workflows_offline.py)
 into an `examples` directory and skip the editable install.
 
-## Verify your installation
+## Run the lesson from source
 
-Use Python 3.11.5–3.12. Start from a terminal; these commands create a separate
-environment, install the source checkout and run an offline lesson:
+If you prefer a checkout, use a separate environment for the editable install.
 
 ```bash
 git clone https://github.com/earthlab/spectralbridge.git

@@ -7,10 +7,16 @@
 | Core libs| numpy, pandas, pyarrow, h5py, rasterio, geopandas, ray, duckdb, spectral |
 
 ## Setup (venv)
+
+Choose one environment method. Both install the
+[RC2 prerelease](https://pypi.org/project/earthlab-spectralbridge/2.3.0rc2/).
+On Windows Command Prompt, create the environment with `python -m venv .venv`
+and activate it with `.venv\Scripts\activate`.
+
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install -U pip
-pip install -e .
+python -m pip install -U pip
+python -m pip install earthlab-spectralbridge==2.3.0rc2
 ```
 
 `rioxarray` / `xarray` remain useful optional analysis companions for reading
@@ -21,12 +27,10 @@ dependencies.
 ```bash
 conda create -n spectralbridge python=3.11 -y
 conda activate spectralbridge
-pip install -U pip
-pip install -e .
+python -m pip install -U pip
+python -m pip install earthlab-spectralbridge==2.3.0rc2
 ```
 
-The source-install commands assume you have cloned
-[`earthlab/spectralbridge`](https://github.com/earthlab/spectralbridge) and changed
-into its directory. The distribution name is `earthlab-spectralbridge`, but no
-PyPI project was exposed at that name in the 19 October 2026 audit. See the
-[beginner path](getting-started.md) for setup and a tiny offline example.
+To work from a clone, substitute `python -m pip install -e .` in the repository
+root for the pinned install. See the [beginner path](getting-started.md) for
+the offline example and optional dependencies.

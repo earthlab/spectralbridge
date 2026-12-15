@@ -16,8 +16,9 @@ hide:
         <a class="sb-button sb-button--primary" href="getting-started/">Run your first example</a>
         <a class="sb-button sb-button--secondary" href="vignettes/">Choose a workflow</a>
       </div>
-      <p class="sb-hero__body">Install from a source checkout with <code>python -m pip install -e .</code>;
-      <a href="getting-started/">follow the setup instructions</a>.
+      <p class="sb-hero__body">Try the <a href="https://pypi.org/project/earthlab-spectralbridge/2.3.0rc2/">2.3.0rc2 prerelease</a> with Python 3.11.5 or newer.</p>
+      <p class="sb-hero__body"><code>python -m pip install earthlab-spectralbridge==2.3.0rc2</code></p>
+      <p class="sb-hero__body">
       <a href="api/">API Reference</a> · <a href="dev/software-citation/">How to cite</a> · <a href="ai-transparency/">AI transparency</a></p>
     </div>
     <div class="sb-hero__art">

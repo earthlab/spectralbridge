@@ -20,6 +20,17 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Branch cleanup and public release documentation
+
+Status: Local cleanup and documentation complete. Owner: Codex. Started: 2026-12-15.
+Removed three local branches after verifying ancestry, tree identity or patch
+equivalence. Preserved unique drone work, unrelated history and the pages branch.
+Automatic approval blocked deleting the two merged remote ev branches pending
+explicit confirmation. No open PRs. Updated RC2 installation, analytics and
+citation guidance. All 15 focused tests, strict MkDocs, rendered links and
+441 API checks passed. Next verify Pages deployment and review unique work
+before further cleanup.
+
 ### 2.3.0rc2 publication
 
 Published and verified on 2026-12-15. Bound double parameters restored exact

@@ -4,7 +4,7 @@ This page is the maintainer-facing source of truth for how SpectralBridge
 should be cited, how associated publications are tracked, and how software
 release citations should relate to papers.
 
-Review date: 2026-10-19
+Release status reviewed 2026-12-15
 
 ## Current citation posture
 
@@ -90,11 +90,10 @@ The [submission checklist](https://github.com/earthlab/spectralbridge/blob/main/
 records author actions, including consent, funding, conflicts and AI declarations.
 The source-format check cannot certify those decisions or JOSS acceptance.
 
-Repository version **2.3.0rc1** and the
-[2026-10-13 RC audit](https://github.com/earthlab/spectralbridge/blob/main/provenance/release/2026-10-13/RC_READINESS.md)
-are release preparation evidence. That audit describes its recorded revision and
-artifacts; it does not certify later working-tree changes or demonstrate a public
-release. See [DOI status](doi-zenodo.md) before citing an archive.
+SpectralBridge **2.3.0rc2** is a prerelease on
+[GitHub](https://github.com/earthlab/spectralbridge/releases/tag/v2.3.0rc2)
+and [PyPI](https://pypi.org/project/earthlab-spectralbridge/2.3.0rc2/). Cite the
+version you ran and include its release URL. See [DOI status](doi-zenodo.md) before citing an archive.
 
 ## Maintainer update rules
 

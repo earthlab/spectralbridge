@@ -92,14 +92,14 @@ test whether the implementation and world meet them.
 
 ## Run these methods on your own library
 
-From a source checkout, install the analytics extra for the generic numerical API:
+Install the analytics extra for the numerical API in the RC2 prerelease.
 
 ```bash
-python -m pip install -e '.[analytics]'
+python -m pip install 'earthlab-spectralbridge[analytics]==2.3.0rc2'
 ```
 
-These functions are part of this checkout; a containing PyPI release has not
-been verified. Start with the
+From a source checkout, use `python -m pip install -e '.[analytics]'`.
+Start with the
 [API contracts](../api/scientific-analysis.md#reusable-library-analysis-methods)
 and [offline teaching example](https://github.com/earthlab/spectralbridge/blob/main/examples/spectral_library_methods.py).
 The example connects separability, recognition, feature budgets, paired
