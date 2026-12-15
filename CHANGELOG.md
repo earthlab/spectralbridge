@@ -1,12 +1,20 @@
-## [2.3.0rc1] – 2026-09-08
+## [2.3.0rc1] – Unreleased
 
-### Changed
-
-- SpectralBridge now requires Python 3.11.5 or newer. Upgrade older environments
-  before installing. The refreshed lock drops the affected versions of filelock,
-  Pillow, soupsieve, and tornado.
+**Upgrade requirement** — Use Python 3.11.5 or newer. The distribution is
+`earthlab-spectralbridge`. Continue to use `import spectralbridge` in Python.
 
 ### Added
+
+- Local screening of Harmonized Landsat and Sentinel-2 (HLS) reference pixels
+  from fixed inputs. Patch homogeneity and seeded pixel purity index diagnostics
+  describe spectral consistency and extremeness. They do not establish biological
+  purity or validate cover labels.
+- Optional drone campaign inputs for brightness calibration, camera geometry and
+  processing masks. The pipeline records these inputs for restart checks and
+  applies them to working copies. Camera assignments do not identify the actual
+  contributors to a mosaic.
+- An optional NIWO-derived brightness table for the five-band drone OLI product
+  after translation. The packaged table retains its draft status.
 
 - Verified drone source-encoding recognition at production TIFF/H5 ingestion,
   checksum-bound legacy sidecars and curated source fingerprints; preserve the
@@ -94,6 +102,8 @@
 
 ### Changed
 
+- The refreshed dependency lock drops the affected versions of filelock,
+  Pillow, soupsieve, and tornado that were selected on older interpreters.
 - The PyPI distribution is now named `earthlab-spectralbridge` to avoid a
   normalized-name collision; the SpectralBridge product name, GitHub repository,
   `spectralbridge` import namespace, and `spectralbridge-*` commands are unchanged.
@@ -109,14 +119,17 @@
 - Drone processing remains a separate local-data workflow and supports full or
   polygon extraction; after corrected ENVI it uses affine cross-sensor
   translation while the normal hyperspectral NEON branch uses convolution.
-- Release metadata, artifact tests, and documentation now cover Python
-  3.10–3.12 and pre-release versions.
+- Release checks install the wheel on Python 3.11.5, the latest 3.11 patch,
+  and Python 3.12. The source distribution is tested on Python 3.11.5.
 - ENVI export and pipeline logs now use affirmative, progress-oriented wording (e.g., “creating new ENVI export” instead of “not found or invalid”).
-- CI simplified to four main checks on PRs: `CI / lite`, `CI / unit`, `Docs Drift Check / audit`, and `QA quick check / qa`.
+- CI checks the minimum supported Python version alongside the current
+  3.11 and 3.12 patch releases.
 - Topographic correction now defaults to SCS+C (`use_scs_c=True`) for HyTools/FlexBRDF consistency. To restore legacy cosine-ratio behaviour, call `apply_topo_correct(..., use_scs_c=False)` or use the corresponding CLI flag.
 
 ### Fixed
 
+- Classification fits use reciprocal regularization (`alpha = 1 / C`) when
+  supported by scikit-learn. The public tuning grid and reports retain C units.
 - Matched MicaSense TM/ETM+ and OLI/OLI-2 files are classified with their
   registered sensor identities, making all configured translation pairs
   eligible when the six target product families are complete.

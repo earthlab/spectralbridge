@@ -1,11 +1,11 @@
 {
   "ai_systems": {
     "Cursor Agent": 40,
-    "OpenAI Codex": 494
+    "OpenAI Codex": 500
   },
   "branches": {
     "$(git branch --show-current 2>/dev/null || echo unknown)": 1,
-    "main": 522,
+    "main": 528,
     "unknown": 7,
     "work": 4
   },
@@ -40,7 +40,7 @@
       "Documentation / reporting": 121,
       "Implementation / refactoring": 114,
       "Reproducibility / provenance": 68,
-      "Scientific analysis / figures": 204
+      "Scientific analysis / figures": 205
     }
   },
   "method": {
@@ -176,21 +176,21 @@
   "models": {
     "GPT-5": 36,
     "GPT-5 family (exact deployment identifier not exposed)": 7,
-    "GPT-6": 31,
+    "GPT-6": 37,
     "Not recorded": 460
   },
   "primary_intents": {
     "Audit or investigation": 52,
-    "Execution or verification": 90,
+    "Execution or verification": 92,
     "Implementation or modification": 232,
-    "Other or mixed": 160
+    "Other or mixed": 164
   },
   "primary_topics": {
     "Data and metadata handling": 50,
     "Documentation and website": 27,
     "Drone and UAS workflow": 39,
     "Other": 105,
-    "Publication, packaging, release, and governance": 37,
+    "Publication, packaging, release, and governance": 43,
     "QA and visualization": 94,
     "Scientific pipeline and corrections": 112,
     "Testing and CI": 70
@@ -204,24 +204,24 @@
     "2026-09": 49,
     "2026-10": 86,
     "2026-11": 115,
-    "2026-12": 72
+    "2026-12": 78
   },
   "schema_version": 2,
   "source": {
     "data_through": "2026-12-15",
     "path": "PROMPT_LOG.md",
-    "sha256": "6fdee07d3fdbe87671db1732a734970bc20c3d02313979ca5ce413ae658feb2d"
+    "sha256": "b3abe17c8fbb3b2dec96effc04144b8e386958cf190f182c787cbca690c57b54"
   },
   "summary": {
-    "entries_with_recorded_model": 74,
+    "entries_with_recorded_model": 80,
     "first_prompt_date": "2026-03-21",
     "last_prompt_date": "2026-12-15",
     "maximum_prompt_words": 9193,
-    "mean_prompt_words": 368.0,
-    "median_prompt_words": 29.5,
+    "mean_prompt_words": 363.9,
+    "median_prompt_words": 29.0,
     "minimum_prompt_words": 1,
-    "model_metadata_coverage_pct": 13.9,
-    "prompt_count": 534,
-    "total_prompt_words": 196515
+    "model_metadata_coverage_pct": 14.8,
+    "prompt_count": 540,
+    "total_prompt_words": 196529
   }
 }

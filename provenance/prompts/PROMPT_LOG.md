@@ -56680,3 +56680,57 @@ Model: GPT-6
 ```text
 do it
 ```
+
+## 2026-12-15 - Build and verify release artifacts
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+now step 2
+```
+
+## 2026-12-15 - Release notes and publisher verification
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+do step 3
+```
+
+## 2026-12-15 - Verify signed-in publisher settings
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+OK, logged in. 
+```
+
+## 2026-12-15 - Configure trusted publishing
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+yes
+```
+
+## 2026-12-15 - Continue publisher setup
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+continue
+```
+
+## 2026-12-15 - Prepare and publish the release candidate
+Branch: main
+AI system: OpenAI Codex
+Model: GPT-6
+
+```text
+do next step
+```

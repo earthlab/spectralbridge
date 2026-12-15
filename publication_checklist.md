@@ -3,7 +3,22 @@
 > Living document for preparing the project for packaging and public release. Update
 > the status boxes and notes as tasks are completed.
 
-## Current editorial status (2026-10-19)
+## Release configuration review (2026-12-15)
+
+- [x] Check the [local artifact matrix](provenance/release/2026-12-15/artifact-checks.json)
+  for commit `362b6957`. The macOS checks cover that commit only.
+- [x] Confirm the release workflow uses OIDC, the `pypi` environment and the
+  previously tested distributions. GitHub reports that the environment exists.
+- [x] Protect the [GitHub environment](https://github.com/earthlab/spectralbridge/settings/environments).
+  GitHub confirmed one tag rule (`v*.*.*`) and no allowed branches. Required reviewers remain disabled.
+- [x] Configure the [pending PyPI publisher](https://pypi.org/manage/account/publishing/)
+  for `earthlab-spectralbridge`, owner `earthlab`, repository `spectralbridge`,
+  workflow `release.yml`, environment `pypi`. PyPI confirmed registration and displayed the matching repository, workflow and environment.
+- [x] GitHub Actions settings allow all actions and reusable workflows with read/write workflow permissions.
+- [ ] Rerun release gates against
+  the final revision. The tag `v2.3.0rc1` was absent at review time.
+
+## Previous editorial status (2026-10-19)
 
 The [final publication audit](PUBLICATION_READINESS_AUDIT.md),
 [true blockers](PUBLICATION_BLOCKERS.md) and

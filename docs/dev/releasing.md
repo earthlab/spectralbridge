@@ -4,7 +4,7 @@ SpectralBridge releases use one immutable candidate: build the wheel and sdist
 once, test those exact bytes, attach those bytes to GitHub, and publish the same
 bytes to PyPI. Never rebuild between validation and publication.
 
-Review date: 2026-10-13
+Review date: 2026-12-15
 
 The repository currently targets **2.3.0rc1**. The
 [recorded RC audit](https://github.com/earthlab/spectralbridge/blob/main/provenance/release/2026-10-13/RC_READINESS.md)
@@ -77,15 +77,19 @@ API token.
 
 Before pushing a release tag, a project owner must:
 
-1. create or confirm the `earthlab-spectralbridge` project on PyPI;
-2. in PyPI project settings, add a trusted publisher with:
+1. For a first upload, check the [pending publisher list](https://pypi.org/manage/account/publishing/)
+   in the account that registered `earthlab-spectralbridge`. A pending publisher
+   can create the project on first publication. For an existing project, use
+   its publishing settings.
+2. Verify the GitHub publisher fields:
    - owner: `earthlab`
    - repository: `spectralbridge`
    - workflow: `release.yml`
    - environment: `pypi`;
-3. in the GitHub repository, create the `pypi` deployment environment;
-4. optionally add required reviewers to that environment so publication needs
-   an explicit maintainer approval;
+3. In [GitHub Environments](https://github.com/earthlab/spectralbridge/settings/environments),
+   verify the `pypi` deployment environment.
+4. Confirm deployment protection before tagging. Restrict deployment to release
+   tags and configure a maintainer review if approval is required.
 5. confirm GitHub Actions can create releases and request an OIDC identity token.
 
 The workflow grants `id-token: write` only to the PyPI publication job and
@@ -94,7 +98,9 @@ The workflow grants `id-token: write` only to the PyPI publication job and
 ## Automated release gates
 
 Pushing a matching tag, or deliberately dispatching the workflow with a tag,
-runs these gates in order:
+runs these gates in order. For manual dispatch, select the release tag as
+the workflow ref and supply that same tag as `release_tag`. The `pypi`
+environment permits tags matching `v*.*.*` and excludes branches.
 
 1. check version/tag synchronization;
 2. run Ruff, the full source test suite, generated-evidence checks, link checks,

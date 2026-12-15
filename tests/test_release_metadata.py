@@ -116,6 +116,12 @@ def test_release_workflow_reuses_candidate_for_pypi() -> None:
     assert "packages-dir: release-candidate/dist/" in workflow
 
 
+def test_release_installs_landsat_for_test_collection():
+    workflow = Path(__file__).resolve().parents[1] / ".github/workflows/release.yml"
+    source_gate = workflow.read_text().split("  source-gates:", 1)[1].split("  build:", 1)[0]
+    assert ".[tests,docs,analytics,landsat]" in source_gate
+
+
 def test_supported_python_floor_and_release_matrix():
     import tomllib
 

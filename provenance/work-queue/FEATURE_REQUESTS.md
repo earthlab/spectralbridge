@@ -20,6 +20,26 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Publish 2.3.0rc1 (2026-12-15)
+
+- Status: Preparing for branch CI. Owner: Codex. Started: 2026-12-15.
+- Plan: Include the Landsat dependencies used during test collection, verify the preparation commit and run branch CI before tagging. Monitor GitHub and PyPI, and compare published hashes.
+- Next: Tag the tested commit only after all preparation checks pass. Keep the Linux release artifacts together through validation and publication.
+
+### Release notes and publishing configuration (2026-12-15)
+
+- Status: Configuration verified. Owner: Codex. Started: 2026-12-15.
+- Plan: Update RC notes, restrict deployments to release tags and register the pending publisher.
+- Results: GitHub saved a tag-only `v*.*.*` rule for `pypi`. PyPI confirmed the pending `earthlab-spectralbridge` publisher for `earthlab/spectralbridge`, `release.yml`, environment `pypi`. No release triggered.
+- Next: Review and commit preparation changes and run branch CI before authorizing the prerelease. Manual dispatch must use the release tag as its workflow ref.
+
+### Exact artifact validation (2026-12-15)
+
+- Status: Local artifact checks passed. Owner: Codex. Started: 2026-12-15.
+- Plan: Build 362b6957 once, verify both distributions and exercise the isolated release matrix without publication.
+- Verified Twine strict, pip check, SHA-256 and offline installed smoke on macOS arm64. Wheel passed Python 3.11.5, 3.11.18 and 3.12.16. Sdist passed Python 3.11.5. See provenance/release/2026-12-15/artifact-checks.json and local dist/rc1-362b6957/.
+- Next: Review release notes and publisher configuration. Linux release gates remain separate. No tag or publication.
+
 ### Python 3.11.5 minimum (2026-12-15)
 
 - Status: Complete locally. Owner: Codex. Started: 2026-12-15.
