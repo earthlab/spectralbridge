@@ -389,3 +389,16 @@ def test_explicit_budget_and_unused_metadata_guards():
         a.fit_mesma(e, e, labels, candidates=[(0, 1), (1, 0)], max_components=2)
     with pytest.raises(ValueError, match="aligned"):
         a.fit_ridge_fractions(e, e, groups=[1], alphas=(1,))
+
+
+def test_regularization_preserves_c_units():
+    x, y, ids, _ = fixture()
+    model, report = a._classification_fit(
+        x, y, ids, inner_folds=3, regularization=(0.25, 2.0), seed=4
+    )
+    params = model.named_steps["model"].get_params()
+    assert report["C"] in (0.25, 2.0)
+    if "alpha" in params:
+        assert params["alpha"] == pytest.approx(1 / report["C"])
+    else:
+        assert params["C"] == report["C"]

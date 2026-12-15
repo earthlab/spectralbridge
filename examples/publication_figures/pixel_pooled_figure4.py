@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 from pathlib import Path
 import re
@@ -11,6 +10,7 @@ import numpy as np
 import pandas as pd
 import pyarrow.parquet as pq
 
+from spectralbridge.drone_campaign_inputs import file_sha256
 from figure4_without_drone_brightness import COEFFICIENTS, reverse_gains
 from landsat_pft_panel import BANDS, CATEGORIES, LABEL, ROOT, summarize_spectra
 from page_width_pft_figure import draw_page_width
@@ -23,8 +23,7 @@ DRONE_CACHE = ROOT / "output/source_cache/drone_successful38_20261204/drone_oli_
 
 
 def digest(path):
-    with Path(path).open("rb") as stream:
-        return hashlib.file_digest(stream, "sha256").hexdigest()
+    return file_sha256(path)
 
 
 def pixel_summary(frame):

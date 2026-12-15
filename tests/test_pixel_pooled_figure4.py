@@ -77,3 +77,12 @@ def test_large_pixel_counts_have_readable_nonoverlapping_labels(module):
             assert box.y0 >= -1 and box.y1 <= fig.bbox.height+1
     finally:
         plt.close(fig)
+
+
+def test_digest_matches_sha256_on_python310(module, tmp_path, monkeypatch):
+    import hashlib
+
+    monkeypatch.delattr(hashlib, "file_digest", raising=False)
+    source = tmp_path / "source.bin"
+    source.write_bytes(b"pixel source")
+    assert module.digest(source) == hashlib.sha256(b"pixel source").hexdigest()

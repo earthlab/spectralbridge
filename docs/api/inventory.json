@@ -16904,6 +16904,7 @@
             "examples/publication_figures/figure4_without_drone_brightness.py",
             "examples/publication_figures/manuscript_pft_evidence.py",
             "examples/publication_figures/manuscript_pft_panel.py",
+            "examples/publication_figures/pixel_pooled_figure4.py",
             "examples/publication_figures/split_manuscript_pft_figures.py",
             "examples/run_shade_masked_drone_translations.py",
             "examples/run_unmasked_drone_translation_null.py",
@@ -33173,7 +33174,7 @@
             "spectralbridge.library_analysis.evaluate_identifiability"
           ],
           "kind": "function",
-          "line": 934,
+          "line": 941,
           "methods": [],
           "name": "evaluate_identifiability",
           "parameters": [
@@ -33246,7 +33247,7 @@
           "examples": [],
           "exports": [],
           "kind": "function",
-          "line": 1017,
+          "line": 1024,
           "methods": [],
           "name": "_evaluate",
           "parameters": [
@@ -33343,7 +33344,7 @@
             "spectralbridge.library_analysis.evaluate_feature_budget"
           ],
           "kind": "function",
-          "line": 1122,
+          "line": 1129,
           "methods": [],
           "name": "evaluate_feature_budget",
           "parameters": [
@@ -33446,7 +33447,7 @@
             "spectralbridge.library_analysis.compare_representations"
           ],
           "kind": "function",
-          "line": 1282,
+          "line": 1289,
           "methods": [],
           "name": "compare_representations",
           "parameters": [
@@ -33501,11 +33502,11 @@
           "examples": [],
           "exports": [],
           "kind": "class",
-          "line": 1400,
+          "line": 1407,
           "methods": [
             {
               "docstring": "",
-              "line": 1403,
+              "line": 1410,
               "name": "__init__",
               "parameters": [
                 {
@@ -33532,7 +33533,7 @@
             },
             {
               "docstring": "Predict raw and simplex-projected fraction coordinates for new spectra.\n\nParameters\n----------\nspectra : array-like\n    Finite matrix (N, B) on the training support and scale; fitted training\n    preprocessing is reused, rather than refitted on these targets.\n\nReturns\n-------\ndict\n    raw_prediction and projected_prediction arrays (N, C), plus the\n    corresponding classes vector (C,). Projection enforces geometry,\n    not physical uniqueness or calibrated uncertainty.",
-              "line": 1418,
+              "line": 1425,
               "name": "predict",
               "parameters": [
                 {
@@ -33568,7 +33569,7 @@
             "spectralbridge.library_analysis.fit_ridge_fractions"
           ],
           "kind": "function",
-          "line": 1442,
+          "line": 1449,
           "methods": [],
           "name": "fit_ridge_fractions",
           "parameters": [
@@ -33635,7 +33636,7 @@
             "spectralbridge.library_analysis.fraction_diagnostics"
           ],
           "kind": "function",
-          "line": 1569,
+          "line": 1576,
           "methods": [],
           "name": "fraction_diagnostics",
           "parameters": [
@@ -33714,7 +33715,7 @@
             "spectralbridge.library_analysis.evaluate_library_size"
           ],
           "kind": "function",
-          "line": 1737,
+          "line": 1744,
           "methods": [],
           "name": "evaluate_library_size",
           "parameters": [
@@ -33780,7 +33781,7 @@
         }
       ],
       "path": "src/spectralbridge/library_analysis.py",
-      "sha256": "1de4bbf468d02b400c9b0cf0b2eb88ca3056814c139d808978c798b1326b8261"
+      "sha256": "9048201f3beba04f8dab1fdddf8e9ec73cb0737e7e594348ffdd72adf4f8899a"
     },
     {
       "area": "utilities",
