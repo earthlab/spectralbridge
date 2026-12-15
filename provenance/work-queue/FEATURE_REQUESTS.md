@@ -20,6 +20,14 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Dependabot cleanup (2026-12-15)
+
+- Status: Combined on codex/dependabot-cleanup, pending CI. Owner: Codex. Started: 2026-12-15.
+- Plan: Inspect seven bot PRs, refresh the stale API inventory blocking #273, verify generated files and lock compatibility.
+- Results: #265–269 and #271 passed recorded checks. Reproduced #273's stale inventory on main and regenerated it. API reference and AI transparency checks passed, as did all 13 API reference tests. Both proposed locks and a temporary combined lock passed offline uv lock --check.
+- Integration: Preserved all seven bot commits, resolved adjacent checkout/setup-python changes and retained DuckDB 1.5.6 in the grouped lock. Verified workflow YAML and the combined lock offline.
+- Next: Check integrated CI and merge with a merge commit to retain bot history. Confirm closure of #265–269, #271 and #273.
+
 ### Figure 4 wavelengths and unit interval (2026-12-15)
 
 - Status: Complete; Owner: Codex; verified 2026-12-15; user-directed.
