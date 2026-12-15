@@ -20,6 +20,11 @@
   at `34a82850`. Both [PyPI files](https://pypi.org/project/earthlab-spectralbridge/2.3.0rc1/#files)
   matched the GitHub checksums. A clean Python 3.12 installation passed `pip check`
   and imported version `2.3.0rc1`. Use the published files for independent testing.
+- [x] All [RC2 release jobs](https://github.com/earthlab/spectralbridge/actions/runs/49670487613)
+  passed for [v2.3.0rc2](https://github.com/earthlab/spectralbridge/releases/tag/v2.3.0rc2)
+  at `a324719e`. Both [PyPI files](https://pypi.org/project/earthlab-spectralbridge/2.3.0rc2/#files)
+  matched the release checksums. A clean Python 3.12.8 installation passed
+  `pip check`, the visible-only projection check and the offline lesson.
 
 ## Previous editorial status (2026-10-19)
 

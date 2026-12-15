@@ -22,10 +22,13 @@ left incomplete so the next agent can resume immediately.
 
 ### 2.3.0rc2 publication
 
-In progress. All 93 focused tests, Ruff, metadata, lock and link checks passed.
-Bound double parameters restored exact agreement across all seven tables on
-DuckDB 1.0.0, 1.5.5, 1.5.6 and 2.0.1. Branch CI caught a checksum-protected test. Move new checks into a separate module and rerun CI,
-then publish and validate the exact candidate artifacts. Stable remains deferred.
+Published and verified on 2026-12-15. Bound double parameters restored exact
+agreement across seven tables on DuckDB 1.0.0, 1.5.5, 1.5.6 and 2.0.1.
+Moved the new regressions into test_first_use.py to preserve the archived
+test checksum. CI 49667473665 and release 49670487613 passed on a324719e.
+Both PyPI hashes matched. Clean Python 3.12.8 install, pip check, visible-only
+masking and offline example passed. No RC2 blockers. Next collect independent
+first-use feedback before considering stable 2.3.0.
 
 ### First-use review (2026-12-15)
 
