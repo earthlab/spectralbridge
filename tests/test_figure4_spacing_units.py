@@ -72,7 +72,7 @@ def test_wavelength_labels_and_unit_interval_preserve_data(module):
         summary[name] = SimpleNamespace(median=median, q25=median-.01, q75=median+.01,
             count=pd.Series(123456, index=renderer.CATEGORIES))
     fig = renderer.make_page_figure(summary, pixel_pooled=True, section_gap_inches=.55,
-                                    difference_units=True, wavelength_labels=True)
+                                    difference_units=True, wavelength_labels=True, row_xlabels=True)
     try:
         spectra = [ax for ax in fig.axes if len(ax.lines)>=3 and not ax.images]
         assert len(spectra)==8
@@ -83,8 +83,12 @@ def test_wavelength_labels_and_unit_interval_preserve_data(module):
                 np.testing.assert_allclose(line.get_ydata(), .25)
         assert "10,000" not in fig.axes[-1].get_xlabel()
         assert "unitless normalized reflectance" in fig.axes[-1].get_xlabel()
-        assert any(t.get_text()=="Wavelength (nm)" for t in fig.texts)
+        labels = [t for t in fig.texts if t.get_text()=="Wavelength (nm)"]
+        assert len(labels)==2
         renderer_=fig.canvas.get_renderer()
+        for axes_group, label, legend in [(spectra[:5],labels[0],fig.legends[0]),(spectra[5:],labels[1],fig.legends[1])]:
+            assert label.get_window_extent(renderer_).y0 > legend.get_window_extent(renderer_).y1
+            assert label.get_window_extent(renderer_).y1 < min(t.get_window_extent(renderer_).y0 for ax in axes_group for t in ax.get_xticklabels())
         for axes_group, legend in [(spectra[:5], fig.legends[0]), (spectra[5:], fig.legends[1])]:
             for ax in axes_group:
                 assert min(t.get_window_extent(renderer_).y0 for t in ax.get_xticklabels()) > legend.get_window_extent(renderer_).y1

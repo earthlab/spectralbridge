@@ -30,7 +30,7 @@ PAGE_HEIGHT = 9.5
 MIN_FONT = 11
 
 
-def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, difference_units=False, wavelength_labels=False):
+def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, difference_units=False, wavelength_labels=False, row_xlabels=False):
     """Use physical-inch geometry so font sizes survive full-width placement."""
     plt.rcParams.update(
         {
@@ -47,12 +47,13 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
     if not np.isfinite(section_gap_inches) or section_gap_inches < 0:
         raise ValueError("Section gap must be finite and nonnegative")
     footer = .55 if difference_units else 0.0
-    page_height = PAGE_HEIGHT + section_gap_inches + footer
+    page_height = PAGE_HEIGHT + section_gap_inches + footer + (.7 if row_xlabels else 0)
     display_scale = 1.0 if wavelength_labels else DISPLAY_SCALE
     fig = plt.figure(figsize=(PAGE_WIDTH, page_height), facecolor="white")
 
     def y_position(y):
-        return y + footer + (section_gap_inches if y >= 5.18 else 0.0)
+        label_space = (.35 * (int(y >= 2.5) + int(y >= 6.8))) if row_xlabels else 0
+        return y + footer + (section_gap_inches if y >= 5.18 else 0.0) + label_space
 
     def text(x, y, value, **kwargs):
         kwargs.setdefault("fontsize", MIN_FONT)
@@ -327,7 +328,10 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
         bar.set_label("Absolute median difference\n(unitless normalized reflectance)" if wavelength_labels else
                       "Absolute median difference\n(unitless normalized reflectance ×10,000)",
                       fontsize=MIN_FONT, labelpad=5, color="#526270")
-    if wavelength_labels:
+    if row_xlabels:
+        text(3.95, 6.74, "Wavelength (nm)", ha="center", va="center", color="#526270")
+        text(3.95, 2.37, "Wavelength (nm)", ha="center", va="center", color="#526270")
+    elif wavelength_labels:
         text(PAGE_WIDTH/2, .49, "Wavelength (nm)", ha="center", va="center", color="#526270")
     fig.canvas.draw()
     # Cover text created lazily by Matplotlib, including offsets/tick labels.
@@ -337,10 +341,10 @@ def make_page_figure(summary, *, pixel_pooled=False, section_gap_inches=0.0, dif
     return fig
 
 
-def draw_page_width(summary, output, *, pixel_pooled=False, section_gap_inches=0.0, difference_units=False, wavelength_labels=False):
+def draw_page_width(summary, output, *, pixel_pooled=False, section_gap_inches=0.0, difference_units=False, wavelength_labels=False, row_xlabels=False):
     fig = make_page_figure(summary, pixel_pooled=pixel_pooled,
                            section_gap_inches=section_gap_inches, difference_units=difference_units,
-                           wavelength_labels=wavelength_labels)
+                           wavelength_labels=wavelength_labels, row_xlabels=row_xlabels)
     # Deliberately avoid tight cropping: the PDF must remain exactly 7.2 inches wide.
     for ext in ["pdf", "png", "svg"]:
         fig.savefig(output / f"figure_4_pft_spectra.{ext}", dpi=300)

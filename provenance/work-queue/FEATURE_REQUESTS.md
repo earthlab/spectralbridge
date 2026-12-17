@@ -20,6 +20,13 @@ left incomplete so the next agent can resume immediately.
 
 ## Active Requests
 
+### Figure 4 explicit x-axis labels (2026-12-17)
+
+- Status: Complete; Owner: Codex; verified 2026-12-17; user-directed.
+- Delivered: `output/pdf/figure4_axis_labels_20261217/` has both brightness-variant PDF/PNG/SVG with Wavelength (nm) directly beneath each spectral row, separate from legends/colorbar. Added physical space while retaining 7.2-inch width, >=11 pt type, 0–1 values and pixel summaries.
+- Verified: Three focused tests and Ruff pass, including axis-label/tick/legend separation and text bounds; frozen summaries identical, both PDFs rendered/visually inspected and both label instances verified in PDF text. Transparency/docs checks refreshed.
+- Next: User layout review; prior figure and SI preserved.
+
 ### Branch cleanup and public release documentation
 
 Status: Local cleanup and documentation complete. Owner: Codex. Started: 2026-12-15.

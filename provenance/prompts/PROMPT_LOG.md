@@ -56793,3 +56793,12 @@ Model: GPT-6
 ```text
 can you clean up any unnecessary branches? and make sure the readme and website are up to date?
 ```
+
+## 2026-12-17 - Figure 4 explicit x-axis labels
+Branch: main
+AI system: OpenAI Codex
+Model: Not recorded
+
+```text
+we need an axis label for the x axis that tells us that they're wavelengths
+```
