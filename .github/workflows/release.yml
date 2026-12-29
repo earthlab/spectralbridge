@@ -195,7 +195,7 @@ jobs:
           path: release-candidate
 
       - name: Create or update GitHub release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ needs.resolve-tag.outputs.release_tag }}
           generate_release_notes: true
